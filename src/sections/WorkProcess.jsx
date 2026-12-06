@@ -7,26 +7,36 @@ const steps = [
     title: 'Tiếp nhận & Phân tích',
     description: 'Trao đổi mục tiêu, người dùng, phạm vi và thời gian để làm rõ yêu cầu ngay từ đầu.',
     output: 'Brief & kế hoạch tổng quan',
+    focus: ['Xác định việc cần làm và ưu tiên cho phiên bản đầu.', 'Thống nhất phạm vi, các mốc trao đổi và tiêu chí hoàn thành.'],
+    caption: 'ĐẦU BÀI RÕ RÀNG',
   },
   {
     title: 'Nghiên cứu & Đề xuất',
     description: 'Tìm hiểu nhu cầu sử dụng và yêu cầu kỹ thuật, đề xuất hướng triển khai phù hợp.',
     output: 'Luồng sử dụng & wireframe',
+    focus: ['Phác thảo màn hình và các bước người dùng sẽ đi qua.', 'Cân nhắc giải pháp phù hợp với thời gian và khả năng duy trì.'],
+    caption: 'TỪ Ý TƯỞNG ĐẾN HƯỚNG ĐI',
   },
   {
     title: 'Thực thi & Phát triển',
     description: 'Thiết kế giao diện, lập trình và kết nối các chức năng theo định hướng đã thống nhất.',
     output: 'Bản chạy thử đầu tiên',
+    focus: ['Chia chức năng thành từng phần nhỏ để triển khai và kiểm tra.', 'Chú ý giao diện responsive, trạng thái dữ liệu và xử lý lỗi.'],
+    caption: 'BIẾN Ý TƯỞNG THÀNH SẢN PHẨM',
   },
   {
     title: 'Phản hồi & Tinh chỉnh',
     description: 'Tổng hợp góp ý, kiểm tra các luồng chính và chỉnh sửa để hoàn thiện trải nghiệm.',
     output: 'Phiên bản đã rà soát',
+    focus: ['Đối chiếu bản chạy thử với yêu cầu và tổng hợp góp ý.', 'Thử các tình huống lỗi, thao tác bàn phím và màn hình nhỏ.'],
+    caption: 'THỬ LẠI. HIỂU HƠN. LÀM TỐT HƠN.',
   },
   {
     title: 'Hoàn thiện & Bàn giao',
     description: 'Kiểm tra lần cuối, chuẩn bị mã nguồn, hướng dẫn sử dụng và ghi rõ những giới hạn còn lại.',
     output: 'Sản phẩm & tài liệu bàn giao',
+    focus: ['Hướng dẫn cách chạy, cập nhật và sử dụng các phần chính.', 'Ghi lại phần đã hoàn thành và những điểm cần tiếp tục theo dõi.'],
+    caption: 'SẴN SÀNG CHO BƯỚC TIẾP THEO',
   },
 ];
 
@@ -81,15 +91,26 @@ export default function WorkProcess() {
                 <p className="work-process__chapter" aria-hidden="true">{['DISCOVER', 'EXPLORE', 'CREATE', 'REFINE', 'DELIVER'][index]} / 0{index + 1}</p>
                 <h3 id={`process-title-${index + 1}`}>{step.title}</h3>
                 <p>{step.description}</p>
+                <ul className="work-process__checks">
+                  {step.focus.map(item => <li key={item}>{item}</li>)}
+                </ul>
                 <p className="work-process__output"><ProcessIcon type="output" /><span><strong>Đầu ra:</strong> {step.output}</span></p>
               </div>
               <div className="work-process__art-drift" aria-hidden="true">
+                <svg className="work-process__scene-lines" viewBox="0 0 320 320" fill="none">
+                  <circle cx="160" cy="160" r="130" />
+                  <circle cx="160" cy="160" r="106" strokeDasharray="3 9" />
+                  <path d="M18 100V58h42M260 262h42v-42M139 22h42M139 298h42" />
+                  <circle cx="48" cy="92" r="5" className="work-process__scene-dot" />
+                  <circle cx="277" cy="229" r="7" className="work-process__scene-dot" />
+                </svg>
                 <div className="work-process__art">
                   <div className="work-process__art-float">
                     <div className="work-process__sprite"><img src="image/work-process/illustrations.webp" alt="" width="2172" height="724" loading="lazy" decoding="async" style={{ '--art-index': index }} /></div>
                     <span className="work-process__art-orbit" />
                   </div>
                 </div>
+                <p className="work-process__scene-caption">{step.caption}</p>
               </div>
               </article>
               </div>
