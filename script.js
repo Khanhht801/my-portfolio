@@ -1,3 +1,5 @@
+import { createTechMarquee } from './scripts/tech-marquee.mjs';
+
 let isAppInitialized = false;
 
 export const initApp = () => {
@@ -558,38 +560,13 @@ export const initApp = () => {
   // 10. Tech Stack Marquee — tạo đủ bản sao để luôn phủ kín viewport.
   //    Khoảng dịch được đo từ đầu hai bộ icon liên tiếp nên bao gồm cả `gap`;
   //    cách này tránh cú giật nhỏ do translateX(-50%) bị lệch nửa gap.
+  const techMarquees = new WeakMap();
   const setupMarquee = (track) => {
     if (!track) return;
-
-    track.removeAttribute('data-marquee-ready');
-    track.querySelectorAll('[data-marquee-clone]').forEach((clone) => clone.remove());
-
-    const items = Array.from(track.children);
-    const mask = track.closest('.marquee-mask');
-    if (items.length === 0 || !mask) return;
-
-    const appendItemSet = () => {
-      items.forEach((item, index) => {
-        const clone = item.cloneNode(true);
-        clone.dataset.marqueeClone = 'true';
-        clone.setAttribute('aria-hidden', 'true');
-        if (index === 0) clone.dataset.marqueeSetStart = 'true';
-        track.appendChild(clone);
-      });
-    };
-
-    // Bản sao đầu tiên cho biết chính xác quãng đường của một chu kỳ.
-    appendItemSet();
-    const firstClone = track.querySelector('[data-marquee-set-start]');
-    const cycleWidth = firstClone.offsetLeft - items[0].offsetLeft;
-    if (cycleWidth <= 0) return;
-
-    // Luôn giữ ít nhất một chu kỳ đầy đủ ngoài khung nhìn để không lộ khoảng trống.
-    const requiredWidth = mask.clientWidth + cycleWidth;
-    while (track.scrollWidth < requiredWidth) appendItemSet();
-
-    track.style.setProperty('--marquee-translate', `${-cycleWidth}px`);
-    track.dataset.marqueeReady = 'true';
+    const existing = techMarquees.get(track);
+    if (existing) return existing.refresh();
+    const marquee = createTechMarquee(track);
+    if (marquee) techMarquees.set(track, marquee);
   };
 
   //    Áp dụng cho mọi track đã có sẵn trong DOM
