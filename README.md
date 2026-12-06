@@ -1,98 +1,122 @@
 <!-- Profile: Khanhht801. Maintenance: docs/GITHUB-PROFILE.md -->
 <a href="https://khanhht.tech"><img src="assets/profile/banner.png" alt="Hoàng Thanh Khánh — Fullstack Developer. Không chỉ viết code. Tôi xây trải nghiệm. Banner nền kem, chữ xanh dương, điểm nhấn cam và chân dung từ portfolio khanhht.tech." width="100%"></a>
 
-# Hoàng Thanh Khánh · Khanhht
+<!-- Dùng làm README cho repo profile Khanhht801/Khanhht801 -->
 
-**Junior Fullstack · Web & EdTech**
+<div align="center">
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/intro-static.svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=18&amp;duration=3200&amp;pause=1000&amp;color=3984D6&amp;vCenter=true&amp;repeat=false&amp;width=640&amp;height=40&amp;lines=H%E1%BB%8Dc%20%C4%91i%E1%BB%81u%20m%E1%BB%9Bi.;L%C3%A0m%20%C4%91i%E1%BB%81u%20t%E1%BB%91t.;T%E1%BA%A1o%20%C4%91i%E1%BB%81u%20kh%C3%A1c%20bi%E1%BB%87t." alt="Học điều mới. Làm điều tốt. Tạo điều khác biệt." width="640">
-</picture>
 
-[![Website](https://img.shields.io/badge/Website-0969DA?style=flat-square&logo=googlechrome&logoColor=white)](https://khanhht.tech) [![GitHub](https://img.shields.io/badge/GitHub-0969DA?style=flat-square&logo=github&logoColor=white)](https://github.com/Khanhht801) [![Email](https://img.shields.io/badge/Email-0969DA?style=flat-square&logo=gmail&logoColor=white)](mailto:thanhkhanhhoang801@gmail.com)
+<a href="https://khanhht.tech">
+  <img src="https://readme-typing-svg.demolab.com?font=Be+Vietnam+Pro&weight=600&size=20&pause=1400&color=007BFF&center=true&vCenter=true&width=620&height=40&lines=Học+điều+mới.+Làm+điều+tốt.+Tạo+điều+khác+biệt.;Sinh+viên+Tin+học+ứng+dụng+%F0%9F%8E%93+Cao+đẳng+Lạng+Sơn;Từ+ý+tưởng+đến+sản+phẩm+web+hoàn+chỉnh;Sẵn+sàng+nhận+việc+thực+tập+%2F+Junior+Fullstack" alt="Typing SVG" />
+</a>
 
-## <img src="assets/profile/icons/user.svg" width="22" height="22" alt=""> About
+<br /><br />
 
-Xây ứng dụng web dễ dùng, tập trung vào trải nghiệm học tập.
+[![Portfolio](https://img.shields.io/badge/Portfolio-khanhht.tech-007BFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://khanhht.tech)
+[![CV](https://img.shields.io/badge/Tải%20CV-PDF-292524?style=for-the-badge&logo=readme&logoColor=white)](https://khanhht.tech/CV%20-%20Ho%C3%A0ng%20Thanh%20Kh%C3%A1nh%20-%20Fullstack.pdf)
+[![Email](https://img.shields.io/badge/Email-Liên%20hệ-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thanhkhanhhoang801@gmail.com)
+[![Facebook](https://img.shields.io/badge/Facebook-Khanhht-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1HztyqBM2J/)
 
-- <img src="assets/profile/icons/book.svg" width="18" height="18" alt=""> **Tin học ứng dụng** · Trường Cao đẳng Lạng Sơn
-- <img src="assets/profile/icons/briefcase.svg" width="18" height="18" alt=""> **Xứ Lạng Education** · Nội dung website & thiết kế ấn phẩm
-- <img src="assets/profile/icons/arrow.svg" width="18" height="18" alt=""> **Đang tìm cơ hội** · Thực tập / Junior Fullstack
+<p>
+  <img src="https://img.shields.io/badge/●%20Open%20to-Internship%20%2F%20Junior%20Fullstack-10B981?style=flat-square" alt="Open to work" />
+  <img src="https://komarev.com/ghpvc/?username=Khanhht801&label=Profile%20views&color=007BFF&style=flat-square" alt="Profile views" />
+</p>
 
-## <img src="assets/profile/icons/code.svg" width="22" height="22" alt=""> Tech Stack
+<sub>[Giới thiệu](#-giới-thiệu) · [Công nghệ](#-công-nghệ) · [Dự án](#-dự-án-tiêu-biểu) · [Hành trình](#-hành-trình) · [Quy trình](#-quy-trình-làm-việc) · [Liên hệ](#-liên-hệ)</sub>
 
-<sub>Công nghệ đã xuất hiện trong portfolio và dự án công khai.</sub>
+</div>
 
-| Lĩnh vực | Công nghệ |
-| :--- | :--- |
-| **Programming Languages** | ![JavaScript](https://img.shields.io/badge/JavaScript-0969DA?style=flat-square&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-0969DA?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-0969DA?style=flat-square&logo=python&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-0969DA?style=flat-square&logo=php&logoColor=white) |
-| **Frontend Development** | ![React](https://img.shields.io/badge/React-0969DA?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-0969DA?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0969DA?style=flat-square&logo=tailwindcss&logoColor=white) |
-| **Backend Development** | ![Node.js](https://img.shields.io/badge/Node.js-0969DA?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-0969DA?style=flat-square&logo=express&logoColor=white) |
-| **Database & Storage** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0969DA?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-0969DA?style=flat-square&logo=supabase&logoColor=white) |
-| **DevOps & Cloud** | ![Linux](https://img.shields.io/badge/Linux-0969DA?style=flat-square&logo=linux&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0969DA?style=flat-square&logo=githubactions&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-0969DA?style=flat-square&logo=vite&logoColor=white) |
-| **Development Tools** | ![Git](https://img.shields.io/badge/Git-0969DA?style=flat-square&logo=git&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-0969DA?style=flat-square&logo=figma&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-0969DA?style=flat-square&logo=postman&logoColor=white) |
+<br />
 
-## <img src="assets/profile/icons/grid.svg" width="22" height="22" alt=""> Selected Work
+## 👋 Giới thiệu
 
-| Dự án | Giá trị thực tế | Công nghệ & liên kết |
-| :--- | :--- | :--- |
-| **FutureLearn** | Học tiếng Anh & Toán cho trẻ; phụ huynh theo dõi tiến độ. | `React` `TypeScript` `Supabase`<br>[Code ↗](https://github.com/Khanhht801/future-learn) · [Demo ↗](https://future-learn.khanhht.tech) |
-| **LearnSpace** | Tìm kiếm, chia sẻ & kiểm duyệt tài liệu học tập. | `React` `React Router` `Supabase`<br>[Code ↗](https://github.com/Khanhht801/LearnSpace) · [Demo ↗](https://learn-space.khanhht.tech) |
-| **Portfolio** | Dự án, case study & hành trình phát triển của tôi. | `React` `Tailwind` `Vite`<br>[Code ↗](https://github.com/Khanhht801/my-portfolio) · [Website ↗](https://khanhht.tech) |
+Xin chào, mình là **Hoàng Thanh Khánh** — sinh viên **Tin học ứng dụng** có kinh nghiệm quản lý website và xây dựng dự án web.
 
-## <img src="assets/profile/icons/chart.svg" width="22" height="22" alt=""> GitHub Activity
+Mình thích biến một yêu cầu mơ hồ thành sản phẩm dễ dùng: **làm rõ việc → xây từng phần → chỉnh theo phản hồi → bàn giao rõ ràng**.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg">
-  <img src="assets/profile/stats-light.svg" alt="GitHub Stats: public repositories, stars trên repository không phải fork và followers. Ngày cập nhật nằm trong card." width="720">
-</picture>
+- 🎯 Đang tìm cơ hội **thực tập** hoặc vị trí **Junior Fullstack**
+- 🎓 Tin học ứng dụng · Trường Cao đẳng Lạng Sơn
+- 🏆 GPA **3.7/4.0** · Học bổng Khuyến khích Học tập Xuất sắc **3 học kỳ liên tiếp**
+- 💼 Quản lý website tại Công ty TNHH MTV Xứ Lạng Education
 
-<details>
-<summary>Languages · Streak · Contributions</summary>
+<div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/languages-dark.svg">
-  <img src="assets/profile/languages-light.svg" alt="Most Used Languages: tỷ lệ byte mã nguồn trong repository công khai do tôi sở hữu, loại trừ fork." width="720">
-</picture>
+<img src="https://khanhht.tech/profile/values.svg" alt="Chủ động · Chỉn chu · Thực tế" width="100%" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/streak-dark.svg">
-  <img src="assets/profile/streak-light.svg" alt="Contribution Streak: chuỗi hiện tại, chuỗi dài nhất và tổng đóng góp trong khoảng thời gian ghi trên card." width="720">
-</picture>
+</div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/activity-dark.svg">
-  <img src="assets/profile/activity-light.svg" alt="Contribution Activity Graph: số đóng góp mỗi ngày trong 31 ngày cuối lịch GitHub; chiều cao cột biểu thị số đóng góp." width="720">
-</picture>
+## 🛠️ Công nghệ
 
-<sub>Snapshot hằng ngày. Ngôn ngữ tính theo byte; streak trong cửa sổ lịch hiển thị. [Cách tính dữ liệu](docs/GITHUB-PROFILE.md#cập-nhật-thống-kê).</sub>
+<div align="center">
 
-[Xem hoạt động trên GitHub ↗](https://github.com/Khanhht801?tab=overview)
+**Frontend & UI**
 
-</details>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,html,css,figma&perline=7" alt="Frontend" />
 
-## <img src="assets/profile/icons/book.svg" width="22" height="22" alt=""> Beyond Coding
+**Backend, dữ liệu & công cụ**
 
-Nội dung website · Thiết kế ấn phẩm · Hỗ trợ người dùng
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,cs,php,python,git,linux,postman&perline=9" alt="Backend và công cụ" />
 
-## <img src="assets/profile/icons/mail.svg" width="22" height="22" alt=""> Let's Connect
+<sub>Ngoài ra: SQL Server · Supabase · Canva và các công cụ AI cho thiết kế ấn phẩm</sub>
 
-[thanhkhanhhoang801@gmail.com](mailto:thanhkhanhhoang801@gmail.com) · [Facebook ↗](https://www.facebook.com/share/1HztyqBM2J/)
+</div>
 
-<details>
-<summary>Thông tin chờ bổ sung</summary>
+## 🚀 Dự án tiêu biểu
 
-- **Đang nghiên cứu / AI & ML:** `[BỔ SUNG: công nghệ và dự án thực hành]`
-- **Sở thích:** `[BỔ SUNG: sở thích ngoài lập trình]`
-- **Chia sẻ / cộng đồng / open source:** `[BỔ SUNG: bài viết, hoạt động hoặc đóng góp]`
-- **LinkedIn:** `[BỔ SUNG: URL hồ sơ]`
-- **TikTok:** `[BỔ SUNG: URL kênh]`
+<div align="center">
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <a href="https://future-learn.khanhht.tech"><img src="https://khanhht.tech/image/futurelearn.webp" alt="FutureLearn" width="100%" /></a>
+      <h3>FutureLearn</h3>
+      <p>Nền tảng học tiếng Anh và Toán cho trẻ mầm non, tiểu học; phụ huynh theo dõi tiến độ học của con.</p>
+      <sub><code>Fullstack</code> <code>Web App</code> <code>Giáo dục</code></sub><br /><br />
+      <a href="https://future-learn.khanhht.tech">🔗 Xem dự án</a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://learn-space.khanhht.tech"><img src="https://khanhht.tech/image/learnspace.webp" alt="LearnSpace" width="100%" /></a>
+      <h3>LearnSpace</h3>
+      <p>Không gian khám phá, lưu lại và chia sẻ tài liệu học tập, bắt đầu với kiến thức lập trình.</p>
+      <sub><code>React</code> <code>Supabase</code> <code>Web App</code></sub><br /><br />
+      <a href="https://learn-space.khanhht.tech">🔗 Xem dự án</a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://khanhht.tech"><img src="https://khanhht.tech/image/optimized/portfolio-current.webp" alt="Portfolio cá nhân" width="100%" /></a>
+      <h3>Portfolio cá nhân</h3>
+      <p>Website cá nhân giới thiệu dự án, kinh nghiệm và CV, tối ưu SEO và hiệu năng.</p>
+      <sub><code>React</code> <code>Tailwind</code> <code>Vite</code></sub><br /><br />
+      <a href="https://khanhht.tech">🔗 khanhht.tech</a>
+    </td>
+  </tr>
+</table>
+</div>
 
-</details>
+## 🗺️ Hành trình
 
----
+| Thời gian | Vị trí | Điểm nhấn |
+| :---: | --- | --- |
+| **2025 → nay** | 💼 Nhân viên Văn phòng & Quản lý Website<br /><sub>Công ty TNHH MTV Xứ Lạng Education</sub> | Cập nhật nội dung website và kênh online · thiết kế ấn phẩm bằng Canva và công cụ AI · chăm sóc khách hàng · hỗ trợ vận hành |
+| **2026** | 🧪 FutureLearn — Dự án học thuật<br /><sub>Khoa Điện & CNTT · Cao đẳng Lạng Sơn</sub> | Vai trò Fullstack Developer · thiết kế lộ trình học theo từng chặng cho trẻ nhỏ |
+| **2024 → nay** | 🎓 Tin học ứng dụng<br /><sub>Trường Cao đẳng Lạng Sơn</sub> | GPA 3.7/4.0 · định hướng tốt nghiệp loại Giỏi · học bổng 3 học kỳ liên tiếp |
 
-> **Học điều mới. Làm điều tốt. Tạo điều khác biệt.**
+## 🧭 Quy trình làm việc
 
-<sub>LEARN / BUILD / IMPROVE · [Cách cập nhật profile](docs/GITHUB-PROFILE.md) · [Tài liệu chạy portfolio](docs/PORTFOLIO.md)</sub>
+<div align="center">
+
+`01 Tiếp nhận & Phân tích` ➜ `02 Nghiên cứu & Đề xuất` ➜ `03 Thực thi & Phát triển` ➜ `04 Phản hồi & Tinh chỉnh` ➜ `05 Hoàn thiện & Bàn giao`
+
+**Rõ việc · Rõ tiến độ · Rõ kết quả**
+
+</div>
+
+## 📫 Liên hệ
+
+<div align="center">
+
+*Bạn đang tuyển thực tập sinh, Junior Fullstack hoặc cần trao đổi về dự án web?*
+
+<a href="mailto:thanhkhanhhoang801@gmail.com"><img src="https://khanhht.tech/profile/contact.svg" alt="Gửi email cho Hoàng Thanh Khánh" width="100%" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:93C5FD,50:3B9BFF,100:007BFF&height=120&section=footer" alt="" width="100%" />
+
+</div>
