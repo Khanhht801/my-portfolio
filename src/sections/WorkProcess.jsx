@@ -119,11 +119,19 @@ export default function WorkProcess() {
           </ol>
         </div>
 
-        <div className="work-process__note">
-          <span className="work-process__note-icon"><ProcessIcon type="check" /></span>
-          <p>Trao đổi tiến độ và thống nhất phản hồi <strong>theo từng mốc</strong>, để rõ việc đã làm và bước tiếp theo.</p>
-          <span className="work-process__note-label" aria-hidden="true">RÕ VIỆC.<br />RÕ TIẾN ĐỘ.</span>
-        </div>
+        <aside className="work-process__note" aria-labelledby="process-final-note-title">
+          <div className="work-process__note-copy">
+            <p className="work-process__note-kicker"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h2v2c4-3 7 3 12 0v11c-5 3-8-3-12 0v7H5Z" /></svg> FINAL NOTE<span aria-hidden="true" /></p>
+            <h3 id="process-final-note-title">Rõ việc. <span>Rõ tiến độ.</span> <em>Rõ kết quả.</em></h3>
+            <p className="work-process__note-description">Tôi ưu tiên trao đổi theo từng mốc, cập nhật rõ phần đã hoàn thành và những bước tiếp theo để quá trình làm việc luôn minh bạch, dễ theo dõi và đúng định hướng.</p>
+            <p className="work-process__note-takeaway"><ProcessIcon type="check" /><strong>Mỗi giai đoạn đều có đầu ra rõ ràng.</strong></p>
+          </div>
+          <div className="work-process__note-visual" aria-hidden="true">
+            <div className="work-process__note-illustration"><img src="image/work-process/final-note.webp" alt="" width="1254" height="1254" loading="lazy" decoding="async" /></div>
+            <span className="work-process__note-label">RÕ VIỆC.<br />RÕ TIẾN ĐỘ.<br />RÕ KẾT QUẢ.</span>
+          </div>
+          <svg className="work-process__note-flight" viewBox="0 0 440 160" fill="none" aria-hidden="true"><path d="M8 149C95 75 219 166 325 67" stroke="#f8a21b" strokeWidth="1.5" strokeDasharray="7 7" /><circle cx="8" cy="149" r="5" fill="#ffba3b" /><path d="m318 58 57-24-23 57-9-27Z" fill="#ffad28" /><path d="m318 58 25 6 32-30Z" fill="#ffd477" /><path d="m343 64 9 27 3-39 20-18Z" fill="#ff8a00" /></svg>
+        </aside>
       </div>
     </section>
   );

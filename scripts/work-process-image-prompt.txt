@@ -23,3 +23,24 @@ CONSISTENT icon sizes and camera angle across five cells. No text, no letters,
 no numbers, no labels, no watermark, no card backgrounds, no surrounding UI,
 no floor plane, transparent background. These are decorative isolated
 illustrations. Output exactly five scenes, one per equal square cell.
+
+Final note illustration: image/work-process/final-note.webp
+Generated with built-in imagegen; 1254 x 1254, encoded as WebP quality 85,
+alpha preserved. Text, flight path and surrounding layout are HTML/CSS/SVG.
+
+Prompt:
+Create a single isolated premium soft 3D clay illustration for a Vietnamese
+developer portfolio final note panel. Transparent background, square canvas.
+Main object a slightly tilted upright warm-white clipboard with thick rounded
+golden orange rim, large pastel cobalt-blue clip at top, three blue square
+checkboxes with white checkmarks on the left and short raised pale blue
+horizontal lines on the right. In front of clipboard lower right, a thick
+golden-orange circular archery target with white inner rings and a white arrow
+hitting bullseye, pointing diagonally upper right. Friendly polished tactile
+rounded shapes, soft studio lighting, gentle ambient occlusion, blue #007BFF
+and orange #FFA318 accents, front three-quarter view, clipboard fills central
+75 percent canvas, generous transparent padding around entire scene. Match
+clean playful premium glassmorphism website aesthetics. No text, no letters,
+no numbers, no logos, no UI, no floor or background, no separate floating
+decorations, no paper airplane. Preserve clear cutout silhouette. Output one
+coherent illustration only.
