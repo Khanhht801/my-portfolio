@@ -1,10 +1,10 @@
 /* Shared orange accents complement the primary blue. */
 :root {
-  --accent-orange: #ff6b2b;
-  --accent-orange-light: #ffad4a;
-  --accent-orange-text: #b8420b;
-  --accent-orange-soft: #fff1e8;
-  --accent-orange-border: #ffc6a6;
+  --accent-orange: #FF8A00;
+  --accent-orange-light: #ffb34d;
+  --accent-orange-text: var(--accent-orange);
+  --accent-orange-soft: #fff4e5;
+  --accent-orange-border: #ffd099;
 }
 
 /* Clean Editorial Utility Styles & Animation Tokens */
@@ -474,7 +474,7 @@ section[id] {
   width: 2rem;
   color: var(--accent-orange);
   transform: rotate(-12deg);
-  filter: drop-shadow(0 6px 10px rgba(255, 107, 43, 0.2));
+  filter: drop-shadow(0 6px 10px rgba(255, 138, 0, 0.2));
 }
 
 .hero-floating-badge {
@@ -516,7 +516,7 @@ section[id] {
   flex: 0 0 auto;
   border-radius: 999px;
   background: var(--accent-orange);
-  box-shadow: 0 0 0 4px rgba(255, 198, 166, 0.4);
+  box-shadow: 0 0 0 4px rgba(255, 208, 153, 0.4);
 }
 
 .hero-skill-strip {
@@ -565,7 +565,7 @@ section[id] {
   background: #fff;
   transform: rotate(45deg);
   border: 1.5px solid var(--accent-orange);
-  box-shadow: 0 0 14px rgba(255, 107, 43, 0.65);
+  box-shadow: 0 0 14px rgba(255, 138, 0, 0.65);
 }
 
 .hero-availability {
@@ -581,7 +581,7 @@ section[id] {
 .hero-cv-link {
   color: var(--accent-orange-text);
   border-color: var(--accent-orange);
-  box-shadow: 0 5px 14px rgba(255, 107, 43, 0.12);
+  box-shadow: 0 5px 14px rgba(255, 138, 0, 0.12);
 }
 
 .hero-cv-link svg { color: inherit; }
@@ -590,7 +590,7 @@ section[id] {
   color: var(--accent-orange-text);
   border-color: var(--accent-orange-text);
   background: var(--accent-orange-soft);
-  box-shadow: 0 7px 18px rgba(255, 107, 43, 0.2);
+  box-shadow: 0 7px 18px rgba(255, 138, 0, 0.2);
 }
 
 .hero-cv-link:hover svg { color: inherit; }
@@ -601,7 +601,9 @@ section[id] {
 }
 
 .hero-section .animated-text-gradient {
-  background-image: linear-gradient(135deg, #c44810 0%, var(--accent-orange) 50%, #c44810 100%);
+  color: var(--accent-orange);
+  background-image: none;
+  animation: none;
 }
 
 /* Ở desktop, cho vùng nội dung chiếm trọn chiều cao khả dụng để cột ảnh có
@@ -2038,10 +2040,10 @@ a.case-button--primary:hover { background: #0056cc; box-shadow: 0 14px 25px rgba
 /* Glow pulse on availability badge */
 @keyframes softGlow {
   0%, 100% {
-    box-shadow: 0 0 0 0 rgba(255, 107, 43, 0.25);
+    box-shadow: 0 0 0 0 rgba(255, 138, 0, 0.25);
   }
   50% {
-    box-shadow: 0 0 0 6px rgba(255, 107, 43, 0);
+    box-shadow: 0 0 0 6px rgba(255, 138, 0, 0);
   }
 }
 .badge-glow-pulse {
