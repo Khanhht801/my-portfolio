@@ -24,13 +24,13 @@ export default function Capabilities() {
         <h2 className="section-heading-title font-display font-black text-[#292524] tracking-tight animate-booted" data-anim="animate__zoomIn">
           Công nghệ <span>sử dụng.</span>
         </h2>
-        <p>Các công nghệ, công cụ và nền tảng tôi thường sử dụng trong học tập và phát triển dự án.</p>
+        <p>Công nghệ và công cụ tôi dùng trong học tập và làm dự án.</p>
       </div>
     </header>
     {/* Marquee Row 1: Frontend & UI (phải → trái) */}
     <div className="tech-row-heading">
       <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="1"/><path d="M8 21h8m-4-4v4"/></svg><strong>Frontend &amp; UI</strong></div>
-      <small>XÂY DỰNG GIAO DIỆN &amp; TRẢI NGHIỆM NGƯỜI DÙNG</small>
+      <small>GIAO DIỆN &amp; TRẢI NGHIỆM NGƯỜI DÙNG</small>
     </div>
     <div className="tech-marquee marquee-mask overflow-hidden mb-8" aria-label="Frontend và thiết kế giao diện">
       <div className="marquee-track gap-5 md:gap-6" style={{animationDuration: '22s'}}>
@@ -75,7 +75,7 @@ export default function Capabilities() {
     {/* Marquee Row 2: Backend, database & tools (trái → phải) */}
     <div className="tech-row-heading">
       <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m12 3 10 5-10 5L2 8l10-5Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></svg><strong>Backend &amp; Tools</strong></div>
-      <small>XỬ LÝ DỮ LIỆU, TRIỂN KHAI &amp; QUẢN LÝ DỰ ÁN</small>
+      <small>DỮ LIỆU, TRIỂN KHAI &amp; QUẢN LÝ DỰ ÁN</small>
     </div>
     <div className="tech-marquee marquee-mask overflow-hidden" aria-label="Backend, cơ sở dữ liệu và công cụ">
       <div className="marquee-track marquee-track-reverse gap-5 md:gap-6" style={{animationDuration: '22s'}}>

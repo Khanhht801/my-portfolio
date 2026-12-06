@@ -37,10 +37,10 @@ export default function Experience() {
             <div className="journey-card__content">
               <div className="journey-card__details">
                 <ul className="journey-card__bullets">
-                  <li>Quản lý cập nhật nội dung Website và các kênh online của công ty.</li>
+                  <li>Cập nhật nội dung website và các kênh online của công ty.</li>
                   <li>Thiết kế và chỉnh sửa hình ảnh, ấn phẩm truyền thông bằng Canva và các công cụ AI.</li>
-                  <li>Tư vấn, chăm sóc khách hàng, tiếp nhận và hỗ trợ giải đáp nhu cầu của khách hàng.</li>
-                  <li>Hỗ trợ công việc vận hành, quản lý tài liệu, nhập liệu và tổng hợp thông tin.</li>
+                  <li>Tư vấn, chăm sóc khách hàng và giải đáp nhu cầu của họ.</li>
+                  <li>Hỗ trợ vận hành, quản lý tài liệu, nhập liệu và tổng hợp thông tin.</li>
                 </ul>
                 <ul className="journey-card__tags" aria-label="Kỹ năng sử dụng">
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 6h14M5 18h14"/></svg>Website</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor" stroke="none"/><path d="M14.8 6h-1.7c-1.5 0-2.1.9-2.1 2.3V20m-3-9h7" stroke="white"/></svg>Fanpage</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 3h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H9l-5 3v-3H3V5a2 2 0 0 1 2-2Z"/><path d="M7 8h7l-7 6h7m3-6v6"/></svg>Zalo OA</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Google Maps</li>
@@ -74,7 +74,7 @@ export default function Experience() {
                   <li>Xây dựng nền tảng học tiếng Anh và Toán cho trẻ mầm non, tiểu học.</li>
                   <li>Thiết kế trải nghiệm học tập trực quan và lộ trình học theo từng chặng.</li>
                   <li>Giúp phụ huynh theo dõi tiến độ học tập của con.</li>
-                  <li>Tham gia phát triển ứng dụng với vai trò Fullstack Developer.</li>
+                  <li>Tham gia với vai trò Fullstack Developer.</li>
                 </ul>
                 <ul className="journey-card__tags" aria-label="Lĩnh vực dự án">
                   <li>Fullstack</li><li>Web Application</li><li>Giáo dục</li>
@@ -106,7 +106,7 @@ export default function Experience() {
               <div className="journey-card__details">
                 <ul className="journey-card__bullets">
                   <li>Duy trì GPA <strong>3.7/4.0</strong>, định hướng tốt nghiệp loại Giỏi.</li>
-                  <li>Tập trung vào phát triển web, cơ sở dữ liệu và xây dựng ứng dụng thực tế.</li>
+                  <li>Học phát triển web, cơ sở dữ liệu và xây dựng ứng dụng thực tế.</li>
                   <li>Nhận Học bổng Khuyến khích Học tập Xuất sắc trong 3 học kỳ liên tiếp.</li>
                 </ul>
                 <ul className="journey-card__tags" aria-label="Kiến thức chuyên môn">
@@ -121,9 +121,6 @@ export default function Experience() {
           </article>
         </li>
       </ol>
-    </div>
-    <div className="journey-footer" aria-hidden="true">
-      <span>LEARN</span><i /><span>BUILD</span><i /><span>WORK</span><b>KEEP MOVING FORWARD →</b>
     </div>
   </div>
 </section>

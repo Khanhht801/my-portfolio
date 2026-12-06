@@ -13,7 +13,7 @@
         <span class="project-gallery__eyebrow"><i aria-hidden="true"></i>SELECTED WORK / 05</span>
         <h2 class="section-heading-title">Dự án <span>tiêu biểu.</span></h2>
       </div>
-      <p>Các dự án học tập, ý tưởng sản phẩm và công việc vận hành website của tôi. Khám phá case study và bản demo của FutureLearn và LearnSpace.</p>
+      <p>Các dự án web tôi đã thực hiện, kèm case study và bản demo.</p>
     </header>
 
     <div class="project-gallery__viewport" data-project-viewport>
@@ -89,7 +89,7 @@
           <p>Tổng hợp đơn hàng, tồn kho và hiệu suất bán hàng đa kênh vào một dashboard quản trị.</p>
           <div class="project-tile__footer">
             <span>Fullstack Developer</span>
-            <span class="project-tile__soon" aria-label="Source code đang cập nhật">Source · Soon</span>
+            <span class="project-tile__soon" aria-label="Source code đang cập nhật">Source code · Sắp có</span>
           </div>
         </div>
       </li>
@@ -111,7 +111,7 @@
           <p>Quản lý nội dung khóa học, cập nhật thông tin và hỗ trợ vận hành các kênh trực tuyến.</p>
           <div class="project-tile__footer">
             <span>Web Content &amp; Operations</span>
-            <span class="project-tile__soon" aria-label="Case study đang cập nhật">Case study · Soon</span>
+            <span class="project-tile__soon" aria-label="Case study đang cập nhật">Case study · Sắp có</span>
           </div>
         </div>
       </li>
@@ -130,7 +130,7 @@
         <div class="project-tile__body">
           <div class="project-tile__meta"><span>FRONTEND</span><span>REACT · TAILWIND · JAVASCRIPT</span></div>
           <h3>Portfolio cá nhân Khanhht</h3>
-          <p>Website cá nhân xây dựng bằng React và Tailwind CSS, giới thiệu dự án, kinh nghiệm, học vấn và hồ sơ CV.</p>
+          <p>Website cá nhân bằng React và Tailwind CSS, giới thiệu dự án, kinh nghiệm và CV.</p>
           <div class="project-tile__footer">
             <span>Designer &amp; Developer</span>
             <a class="project-tile__current" href="#hero">Đang xem <span aria-hidden="true">↑</span></a>
@@ -141,7 +141,7 @@
     </div>
 
     <div class="project-gallery__progress" aria-hidden="true">
-      <span>AUTO PLAY · HOVER TO PAUSE</span>
+      <span>TỰ CHẠY · RÊ CHUỘT ĐỂ DỪNG</span>
       <div><i data-project-progress></i></div>
       <strong><b data-project-current>01</b> / 05</strong>
     </div>

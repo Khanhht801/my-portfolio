@@ -41,7 +41,7 @@ export default function Work() {
           <span className="project-gallery__eyebrow"><i aria-hidden="true" />SELECTED WORK / 05</span>
           <h2 className="section-heading-title">Dự án <span>tiêu biểu.</span></h2>
         </div>
-        <p>Các dự án học tập, ý tưởng sản phẩm và công việc vận hành website của tôi. Khám phá case study và bản demo của FutureLearn và LearnSpace.</p>
+        <p>Các dự án web tôi đã thực hiện, kèm case study và bản demo.</p>
       </header>
       <div className="project-gallery__viewport" data-project-viewport="">
         <ul className="project-gallery__track" data-project-track="" aria-label="Danh sách dự án tiêu biểu">
@@ -102,7 +102,7 @@ export default function Work() {
               <p>Tổng hợp đơn hàng, tồn kho và hiệu suất bán hàng đa kênh vào một dashboard quản trị.</p>
               <div className="project-tile__footer">
                 <span>Fullstack Developer</span>
-                <span className="project-tile__soon" aria-label="Source code đang cập nhật">Source · Soon</span>
+                <span className="project-tile__soon" aria-label="Source code đang cập nhật">Source code · Sắp có</span>
               </div>
             </div>
           </li>
@@ -119,7 +119,7 @@ export default function Work() {
               <p>Quản lý nội dung khóa học, cập nhật thông tin và hỗ trợ vận hành các kênh trực tuyến.</p>
               <div className="project-tile__footer">
                 <span>Web Content &amp; Operations</span>
-                <span className="project-tile__soon" aria-label="Case study đang cập nhật">Case study · Soon</span>
+                <span className="project-tile__soon" aria-label="Case study đang cập nhật">Case study · Sắp có</span>
               </div>
             </div>
           </li>
@@ -133,7 +133,7 @@ export default function Work() {
             <div className="project-tile__body">
               <div className="project-tile__meta"><span>FRONTEND</span><span>REACT · TAILWIND · JAVASCRIPT</span></div>
               <h3>Portfolio cá nhân Khanhht</h3>
-              <p>Website cá nhân xây dựng bằng React và Tailwind CSS, giới thiệu dự án, kinh nghiệm, học vấn và hồ sơ CV.</p>
+              <p>Website cá nhân bằng React và Tailwind CSS, giới thiệu dự án, kinh nghiệm và CV.</p>
               <div className="project-tile__footer">
                 <span>Designer &amp; Developer</span>
                 <a className="project-tile__current" href="#hero">Đang xem <span aria-hidden="true">↑</span></a>
@@ -143,7 +143,7 @@ export default function Work() {
         </ul>
       </div>
       <div className="project-gallery__progress" aria-hidden="true">
-        <span>AUTO PLAY · HOVER TO PAUSE</span>
+        <span>TỰ CHẠY · RÊ CHUỘT ĐỂ DỪNG</span>
         <div><i data-project-progress="" /></div>
         <strong><b data-project-current="">01</b> / 05</strong>
       </div>

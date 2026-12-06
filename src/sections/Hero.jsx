@@ -35,14 +35,14 @@ export default function Hero() {
         </div>
         {/* Headline */}
         <h1 className="font-display font-black text-4xl sm:text-5xl lg:text-[52px] leading-[1.08] tracking-tight text-[#292524] mb-4">
-          <span className="text-2xl sm:text-3xl lg:text-[32px] font-bold block mb-1">Mình là{' '}
+          <span className="text-2xl sm:text-3xl lg:text-[32px] font-bold block mb-1">Tôi là{' '}
             <span className="hero-name-accent">Hoàng Thanh Khánh</span>
           </span>
           <span className="block animate-hero-line">Fullstack <span className="animated-text-gradient">Developer</span></span>
         </h1>
         {/* Supporting copy */}
         <p className="hero-description text-base md:text-lg text-[#44403C] font-normal leading-relaxed mb-6 max-w-2xl animate-booted" data-anim="animate__fadeInUp" data-delay="0.15">
-          Tôi là sinh viên ngành Tin học ứng dụng, có kinh nghiệm quản lý website và phát triển các dự án web trong quá trình học. Tôi đang tìm cơ hội thực tập hoặc vị trí Junior Fullstack.
+          Sinh viên Tin học ứng dụng, có kinh nghiệm quản lý website và xây dựng dự án web. Đang tìm cơ hội thực tập hoặc vị trí Junior Fullstack.
         </p>
         {/* CTA Buttons */}
         <div className="flex flex-wrap items-center gap-3 w-full sm:w-auto" data-stagger="">

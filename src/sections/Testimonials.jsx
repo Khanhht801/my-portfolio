@@ -23,7 +23,7 @@ export default function Testimonials() {
     <header className="testimonials-heading reveal-on-scroll is-visible">
       <p className="testimonials-heading__kicker">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M21 11a8 8 0 0 1-8 8H7l-5 3 1.5-6A8 8 0 0 1 3 4a11 11 0 0 1 15 0 8 8 0 0 1 3 7Z" /><path d="M7 10h.01M12 10h.01M17 10h.01" /></svg>
-        <span>ĐÁNH GIÁ TỪ BẠN BÈ &amp; ĐỒNG NGHIỆP</span>
+        <span>NHẬN XÉT</span>
       </p>
       <h2 className="testimonials-heading__title section-heading-title animate-booted" data-anim="animate__fadeInUp">
         Bạn bè &amp; đồng nghiệp<br />
@@ -204,9 +204,6 @@ export default function Testimonials() {
           </div>
         </div>
       </div>
-    </div>
-    <div className="testimonials-marquee" aria-hidden="true">
-      <span>REAL FEEDBACK</span><i /><span>FROM REAL PEOPLE</span><i /><span>BUILT ON TRUST</span>
     </div>
   </div>
 </section>

@@ -34,8 +34,8 @@ export default function Footer() {
     <div className="pt-6 flex flex-col sm:flex-row items-center justify-between text-sm font-mono text-[#B8C5D3] gap-2">
       <p className="text-justify">© 2026 Khanhht. Bản quyền được bảo lưu.</p>
       <p className="text-justify text-[#B8C5D3]/80">
-        Được thiết kế &amp; lập trình với
-        <span className="text-[#FCD34D] drop-shadow-[0_0_6px_rgba(252,211,77,0.5)]">♥</span>
+        Được thiết kế &amp; lập trình với{" "}
+        <span className="text-[#FCD34D] drop-shadow-[0_0_6px_rgba(252,211,77,0.5)]">♥</span>{" "}
         và sự tận tâm.
       </p>
     </div>

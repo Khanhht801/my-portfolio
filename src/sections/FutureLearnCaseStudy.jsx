@@ -70,7 +70,7 @@ export default function FutureLearnCaseStudy({ onClose }) {
           </figure>
           <div className="case-dialog__details">
             <section aria-labelledby="case-problem"><SectionTitle number="01" id="case-problem">Bài toán</SectionTitle><p>Dự án hướng đến hai nhu cầu: giúp trẻ tiếp cận bài học tiếng Anh và Toán qua giao diện trực quan, đồng thời giúp phụ huynh theo dõi tiến độ học tập của con.</p></section>
-            <section aria-labelledby="case-role"><SectionTitle number="02" id="case-role">Đóng góp</SectionTitle><ul className="case-dialog__list"><li>Tham gia phát triển ứng dụng với vai trò Fullstack Developer.</li><li>Tập trung vào trải nghiệm học tập và cách tổ chức thông tin cho trẻ.</li><li>Kết nối nhu cầu học của trẻ với việc theo dõi tiến độ của phụ huynh.</li></ul></section>
+            <section aria-labelledby="case-role"><SectionTitle number="02" id="case-role">Đóng góp</SectionTitle><ul className="case-dialog__list"><li>Tham gia với vai trò Fullstack Developer.</li><li>Tập trung vào trải nghiệm học tập và cách tổ chức thông tin cho trẻ.</li><li>Kết nối nhu cầu học của trẻ với việc theo dõi tiến độ của phụ huynh.</li></ul></section>
           </div>
           <section className="case-dialog__section" aria-labelledby="case-features">
             <SectionTitle number="03" id="case-features">Điểm nổi bật</SectionTitle>

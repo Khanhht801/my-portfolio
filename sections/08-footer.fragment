@@ -40,9 +40,9 @@
     <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-sm font-mono text-[#B8C5D3] gap-2">
       <p class="text-justify">© 2026 Khanhht. Bản quyền được bảo lưu.</p>
       <p class="text-justify text-[#B8C5D3]/80">
-        Được thiết kế &amp; lập trình với
+        Được thiết kế &amp; lập trình với 
         <span class="text-[#FCD34D] drop-shadow-[0_0_6px_rgba(252,211,77,0.5)]">♥</span>
-        và sự tận tâm.
+         và sự tận tâm.
       </p>
     </div>
   </div>

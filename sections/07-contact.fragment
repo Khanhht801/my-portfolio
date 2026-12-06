@@ -26,7 +26,7 @@
         Cùng trao đổi về <span class="contact-title-accent">cơ hội Fullstack.</span>
       </h2>
       <p class="text-justify text-xl sm:text-2xl text-[#44403C] font-normal mb-10 animate-booted" data-anim="animate__fadeInUp" data-delay="0.2">
-        Bạn đang tuyển thực tập sinh, Junior Fullstack hoặc muốn trao đổi về dự án web? Hãy gửi email cho tôi.
+        Bạn đang tuyển thực tập sinh, Junior Fullstack hoặc cần trao đổi về dự án web? Hãy gửi email cho tôi.
       </p>
 
       <div class="flex flex-wrap items-center justify-center gap-4" data-stagger>

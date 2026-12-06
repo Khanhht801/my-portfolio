@@ -82,16 +82,16 @@ export default function About() {
         </blockquote>
         <div className="about-story__copy">
           <p>
-            Tôi học ngành Tin học ứng dụng tại Trường Cao đẳng Lạng Sơn, tập trung vào phát triển web và cơ sở dữ liệu. Qua các dự án như FutureLearn và hệ thống quản lý sinh viên, tôi thực hành xây dựng ứng dụng web.
+            Tôi học Tin học ứng dụng tại Cao đẳng Lạng Sơn, tập trung vào phát triển web và cơ sở dữ liệu, và thực hành qua các dự án như FutureLearn, LearnSpace.
           </p>
           <p>
-            Công việc tại Xứ Lạng Education cho tôi kinh nghiệm cập nhật nội dung website, thiết kế ấn phẩm và hỗ trợ khách hàng. Bạn có thể xem chi tiết ở phần <a className="underline underline-offset-4" href="#experience">kinh nghiệm và học tập</a>.
+            Tại Xứ Lạng Education, tôi phụ trách nội dung website, thiết kế ấn phẩm và hỗ trợ khách hàng. Xem thêm ở phần <a className="underline underline-offset-4" href="#experience">kinh nghiệm và học tập</a>.
           </p>
         </div>
         <ul className="about-values" aria-label="Ba giá trị trong cách tôi làm việc">
           <li><span className="about-values__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></svg></span><strong>Chủ động</strong><small>Tự học và tìm giải pháp</small></li>
-          <li><span className="about-values__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m12 3 10 5-10 5L2 8l10-5Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></svg></span><strong>Chỉn chu</strong><small>Quan tâm đến chất lượng sản phẩm</small></li>
-          <li><span className="about-values__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="m12 12 9-9m-4 0h4v4"/></svg></span><strong>Thực tế</strong><small>Ưu tiên giải pháp dễ dùng và hiệu quả</small></li>
+          <li><span className="about-values__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m12 3 10 5-10 5L2 8l10-5Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></svg></span><strong>Chỉn chu</strong><small>Chú ý từng chi tiết</small></li>
+          <li><span className="about-values__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="m12 12 9-9m-4 0h4v4"/></svg></span><strong>Thực tế</strong><small>Ưu tiên dễ dùng, hiệu quả</small></li>
         </ul>
         <div className="about-story__actions">
           <a className="btn-shimmer about-action about-action--primary group" href="CV - Hoàng Thanh Khánh - Fullstack.pdf?v=1d70854a" target="_blank" rel="noopener noreferrer">
@@ -101,16 +101,13 @@ export default function About() {
             </svg>
           </a>
           <a className="about-action about-action--secondary group" href="#contact">
-            <span>Liên hệ trực tiếp</span>
+            <span>Liên hệ</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
               <path d="M5 12h14m-6-6 6 6-6 6" strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} />
             </svg>
           </a>
         </div>
       </article>
-    </div>
-    <div className="about-marquee" aria-hidden="true">
-      <span>DESIGN WITH PURPOSE</span><i /><span>CODE WITH CLARITY</span><i /><span>BUILD FOR PEOPLE</span>
     </div>
   </div>
 </section>

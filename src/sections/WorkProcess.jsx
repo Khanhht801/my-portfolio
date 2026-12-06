@@ -13,21 +13,21 @@ const steps = [
   },
   {
     title: 'Nghiên cứu & Đề xuất',
-    description: 'Tìm hiểu nhu cầu sử dụng và yêu cầu kỹ thuật, đề xuất hướng triển khai phù hợp.',
+    description: 'Tìm hiểu nhu cầu và yêu cầu kỹ thuật để đề xuất hướng triển khai.',
     output: 'Luồng sử dụng & wireframe',
-    focus: ['Phác thảo màn hình và các bước người dùng sẽ đi qua.', 'Cân nhắc giải pháp phù hợp với thời gian và khả năng duy trì.'],
+    focus: ['Phác thảo màn hình và các bước người dùng sẽ đi qua.', 'Chọn giải pháp phù hợp với thời gian và khả năng duy trì.'],
     caption: 'TỪ Ý TƯỞNG ĐẾN HƯỚNG ĐI',
   },
   {
     title: 'Thực thi & Phát triển',
-    description: 'Thiết kế giao diện, lập trình và kết nối các chức năng theo định hướng đã thống nhất.',
+    description: 'Thiết kế giao diện, lập trình và kết nối chức năng theo hướng đã thống nhất.',
     output: 'Bản chạy thử đầu tiên',
     focus: ['Chia chức năng thành từng phần nhỏ để triển khai và kiểm tra.', 'Chú ý giao diện responsive, trạng thái dữ liệu và xử lý lỗi.'],
     caption: 'BIẾN Ý TƯỞNG THÀNH SẢN PHẨM',
   },
   {
     title: 'Phản hồi & Tinh chỉnh',
-    description: 'Tổng hợp góp ý, kiểm tra các luồng chính và chỉnh sửa để hoàn thiện trải nghiệm.',
+    description: 'Tổng hợp góp ý, kiểm tra luồng chính và chỉnh sửa để hoàn thiện.',
     output: 'Phiên bản đã rà soát',
     focus: ['Đối chiếu bản chạy thử với yêu cầu và tổng hợp góp ý.', 'Thử các tình huống lỗi, thao tác bàn phím và màn hình nhỏ.'],
     caption: 'THỬ LẠI. HIỂU HƠN. LÀM TỐT HƠN.',
@@ -69,7 +69,7 @@ export default function WorkProcess() {
         <header className="work-process__heading">
           <p className="work-process__eyebrow"><ProcessIcon /> WORK PROCESS / 05</p>
           <h2 className="section-heading-title" id="work-process-title">Quy trình <span>làm việc.</span></h2>
-          <p>Từ yêu cầu ban đầu đến sản phẩm hoàn chỉnh, tôi làm việc theo từng bước rõ ràng và linh hoạt.</p>
+          <p>Từ yêu cầu đến sản phẩm hoàn chỉnh, qua năm bước rõ ràng.</p>
         </header>
 
         <div className="work-process__stage">
@@ -124,7 +124,7 @@ export default function WorkProcess() {
           <div className="work-process__note-copy">
             <p className="work-process__note-kicker"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h2v2c4-3 7 3 12 0v11c-5 3-8-3-12 0v7H5Z" /></svg> FINAL NOTE<span aria-hidden="true" /></p>
             <h3 id="process-final-note-title">Rõ việc. <span>Rõ tiến độ.</span> <em>Rõ kết quả.</em></h3>
-            <p className="work-process__note-description">Tôi ưu tiên trao đổi theo từng mốc, cập nhật rõ phần đã hoàn thành và những bước tiếp theo để quá trình làm việc luôn minh bạch, dễ theo dõi và đúng định hướng.</p>
+            <p className="work-process__note-description">Tôi trao đổi theo từng mốc và cập nhật rõ phần đã xong, bước tiếp theo để mọi người dễ theo dõi.</p>
             <p className="work-process__note-takeaway"><ProcessIcon type="check" /><strong>Mỗi giai đoạn đều có đầu ra rõ ràng.</strong></p>
           </div>
           <div className="work-process__note-visual" aria-hidden="true">
