@@ -34,7 +34,7 @@ export default function Work() {
 ============================================================ */}
 <section className="project-gallery" id="work" data-project-marquee="">
   <div className="project-gallery__sticky">
-    <span className="section-corner-index" aria-hidden="true">01</span>
+    <span className="section-corner-index" aria-hidden="true">02</span>
     <div className="project-gallery__inner max-w-site mx-auto px-4 sm:px-6">
       <header className="project-gallery__header">
         <div>
@@ -54,7 +54,7 @@ export default function Work() {
             </figure>
             <div className="project-tile__body">
               <div className="project-tile__meta"><span>FULLSTACK</span><span>WEB APPLICATION</span></div>
-              <h3>FutureLearn</h3>
+              <h3>Future<span className="project-title-accent">Learn</span></h3>
               <p>Nền tảng học tiếng Anh và Toán cho trẻ mầm non, tiểu học, giúp phụ huynh theo dõi tiến độ học tập của con.</p>
               <div className="project-tile__footer">
                 <span>Fullstack Developer</span>
@@ -76,7 +76,7 @@ export default function Work() {
             </figure>
             <div className="project-tile__body">
               <div className="project-tile__meta"><span>WEB APPLICATION</span><span>REACT · SUPABASE</span></div>
-              <h3>LearnSpace</h3>
+              <h3>Learn<span className="project-title-accent">Space</span></h3>
               <p>Không gian khám phá, lưu lại và chia sẻ tài liệu học tập, bắt đầu với kiến thức lập trình.</p>
               <div className="project-tile__footer">
                 <span>Fullstack Developer</span>
@@ -98,7 +98,7 @@ export default function Work() {
             </figure>
             <div className="project-tile__body">
               <div className="project-tile__meta"><span>ANALYTICS</span><span>REACT · TYPESCRIPT · REDIS</span></div>
-              <h3>Thương mại điện tử &amp; phân tích</h3>
+              <h3>Thương mại điện tử <span className="project-title-accent">&amp;</span> phân tích</h3>
               <p>Tổng hợp đơn hàng, tồn kho và hiệu suất bán hàng đa kênh vào một dashboard quản trị.</p>
               <div className="project-tile__footer">
                 <span>Fullstack Developer</span>
@@ -115,7 +115,7 @@ export default function Work() {
             </figure>
             <div className="project-tile__body">
               <div className="project-tile__meta"><span>CMS</span><span>CONTENT · SEO · ANALYTICS</span></div>
-              <h3>Website nội dung &amp; tuyển sinh</h3>
+              <h3>Website <span className="project-title-accent">nội dung &amp; tuyển sinh</span></h3>
               <p>Quản lý nội dung khóa học, cập nhật thông tin và hỗ trợ vận hành các kênh trực tuyến.</p>
               <div className="project-tile__footer">
                 <span>Web Content &amp; Operations</span>
