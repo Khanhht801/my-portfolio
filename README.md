@@ -1,48 +1,117 @@
-# Portfolio React
+<!-- Profile: Khanhht801. Maintenance: docs/GITHUB-PROFILE.md -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/banner-dark.svg">
+  <img src="assets/profile/banner-light.svg" alt="Khanhht — Hoàng Thanh Khánh. Fullstack Developer. Learn. Build. Improve." width="100%">
+</picture>
 
-Cài Node.js và chạy `npm ci` để cài phụ thuộc.
+# Hoàng Thanh Khánh · Khanhht
 
-- `npm run dev`: chạy trang để phát triển tại địa chỉ được Vite hiển thị.
-- `npm test`: kiểm tra các section và tương tác chính.
-- `npm run build`: tạo bản tĩnh trong `dist/`, bao gồm ảnh, CV và CNAME.
-- `npm run build:preview`: tạo bản xem trước có `noindex`, không có sitemap và CNAME; dùng bản này khi đưa lên staging/preview.
-- `npm run preview`: xem thử bản build sau khi chạy `npm run build`.
+**Fullstack Developer · Web Development · Sản phẩm giáo dục**
 
-Các component nằm trong `src/sections/`, dùng lại CSS hiện có. Tệp `script.js` giữ các tương tác cũ và được khởi tạo sau khi React render. Các fragment trong `sections/` được giữ làm bản đối chiếu cho kiểm thử.
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/intro-static.svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=18&amp;duration=3200&amp;pause=1000&amp;color=3984D6&amp;vCenter=true&amp;repeat=false&amp;width=640&amp;height=40&amp;lines=Hello%2C+I+am+Khanhht.;Learning+by+building+useful+web+experiences." alt="Hello, I am Khanhht. Learning by building useful web experiences." width="640">
+</picture>
 
-Work Process nằm sau Công nghệ và trước Nhận xét. `WorkProcess.jsx` giữ nội dung, `work-process.css` quản lý các lớp kính/ambient/responsive, `work-process-motion.mjs` dùng Web Animations API và IntersectionObserver như cơ chế motion hiện có, không thêm dependency. Card và nội dung xuất hiện một lần; đường SVG và máy bay theo scroll tự nhiên, bước đang xem được highlight. Thanh The Journey đã được bỏ; mô tả đầu section không ngắt dòng cố định và tự xuống dòng trên màn hình nhỏ. Tái sử dụng năm minh họa 3D trong ảnh WebP, tải lazy.
+> Không chỉ viết code. Tôi xây trải nghiệm.
 
-Scroll được gộp vào một requestAnimationFrame, chỉ cập nhật khi section gần viewport; hình học đường dẫn được đo lại khi resize hoặc font sẵn sàng. Ambient của ảnh chỉ chạy khi card hiện, chuyển động nền dừng khi section ngoài viewport hoặc tab bị ẩn. Reduced motion bỏ entrance/parallax/ambient/máy bay, giữ nội dung và highlight bước hiện tại; thay đổi preference trong lúc mở trang cũng hủy animation. Cleanup gỡ observer, listener và frame khi unmount. `tests/work-process-motion.test.mjs` kiểm tra các hành vi này với hình học mô phỏng trong JSDOM; không xác nhận FPS, GPU cost hoặc giao diện trình duyệt thực tế. Lần nâng cấp này test/build đạt, nhưng công cụ Chrome lỗi capture nên chưa kiểm tra trực quan desktop/mobile hay đo độ mượt thực tế.
+[Website ↗](https://khanhht.tech) · [GitHub ↗](https://github.com/Khanhht801) · [Email ↗](mailto:thanhkhanhhoang801@gmail.com)
 
-Khi xuất bản, máy chủ tĩnh cần phục vụ nội dung thư mục `dist/` sau bước build. Không phục vụ thư mục gốc của nhánh: `index.html` nguồn gọi `src/main.jsx`, trình duyệt không chạy trực tiếp JSX nên trang sẽ trắng.
+[About](#01--about-me) / [Stack](#02--tech-stack) / [Projects](#03--featured-projects) / [Activity](#04--github-analytics) / [Connect](#06--connect-with-me)
 
-Workflow `.github/workflows/deploy-pages.yml` dùng Node.js 24, chạy `npm ci`, `npm test`, `npm run build`, rồi chỉ upload và deploy `dist/` bằng GitHub Pages Actions. Trong repository trên GitHub, chọn **Settings → Pages → Build and deployment → Source → GitHub Actions** để dùng workflow này; giữ nguyên custom domain `khanhht.tech`. Workflow chạy khi push lên `main` hoặc chọn **Actions → Build and deploy portfolio to GitHub Pages → Run workflow**. Nếu build/test thất bại, job deploy không chạy. Việc thêm file workflow cục bộ không tự thay đổi thiết lập Pages hay xác nhận website đã được triển khai.
+## 01 / About Me
 
-Technical SEO được tạo qua plugin Vite trong `scripts/technical-seo.mjs`, sử dụng domain đã xác nhận trong `CNAME`. Chỉ bản build ở mode `production` với CNAME hợp lệ mới giữ `index, follow`, tạo canonical và đưa trang chủ vào sitemap. Các mục `#work`, `#about` và hộp thoại case study không phải trang riêng. Khi bổ sung trang HTML mới, cần khai báo URL đại diện trong danh sách `pages` của plugin; không tự canonical tất cả trang về trang chủ.
+Tôi là **Hoàng Thanh Khánh**, sinh viên ngành **Tin học ứng dụng tại Trường Cao đẳng Lạng Sơn**. Tôi tập trung vào phát triển web, cơ sở dữ liệu và cách biến một ý tưởng thành ứng dụng dễ sử dụng.
 
-Các mode khác (gồm `preview`, `staging`, development) hoặc khi chưa có CNAME đều dùng `noindex, follow`, không xuất canonical, sitemap và CNAME. robots.txt vẫn cho phép crawling để crawler đọc được yêu cầu noindex; không đặt chỉ thị noindex trong robots.txt. Server dev và `npm run preview` có thêm `X-Robots-Tag: noindex, follow`; server preview cũng thay metadata trong response và trả 404 cho sitemap production, kể cả khi đang xem một bản build production. Đây không phải cơ chế bảo vệ bản sao production được tải lên một hosting preview khác: phải dùng `npm run build:preview` hoặc cấu hình noindex trên hosting đó.
+Tại **Xứ Lạng Education**, tôi có kinh nghiệm cập nhật nội dung website, thiết kế ấn phẩm và hỗ trợ khách hàng. Qua FutureLearn và LearnSpace, tôi thực hành phát triển ứng dụng web trong lĩnh vực giáo dục.
 
-Vite dùng `appType: 'mpa'` để URL không tồn tại trả HTTP 404 thay vì fallback về trang chủ. Hosting thật cũng phải giữ HTTP 404, không cấu hình rewrite mọi đường dẫn về index.html. Sau triển khai, kiểm tra `/`, `/robots.txt`, `/sitemap.xml` và một URL không tồn tại; cấu hình trong repository không tự thay đổi trạng thái HTTP của hosting đang chạy.
+| Focus | Hiện tại |
+| :--- | :--- |
+| **Building** | Portfolio cá nhân; FutureLearn và LearnSpace là các dự án được giới thiệu bên dưới. |
+| **Next iteration** | Hoàn thiện trải nghiệm học và cách thể hiện tiến độ trong FutureLearn. |
+| **Exploring** | `[BỔ SUNG: công nghệ đang nghiên cứu và bài toán muốn giải quyết]` |
+| **Outside the editor** | `[BỔ SUNG: sở thích cá nhân ngoài lập trình]` |
+| **Career direction** | Tìm cơ hội **thực tập / Junior Fullstack Developer**. |
 
-Ảnh chia sẻ mặc định cho trang portfolio nằm tại `public/og/portfolio.png` (PNG, 1200×630), được Vite sao chép thành `/og/portfolio.png` khi build. Ảnh dùng chân dung sẵn có trong dự án, nhận diện nền kem/xanh và chữ tiếng Việt; prompt ImageGen được lưu tại `scripts/og-image-prompt.txt`. Trang chủ là trang nội dung duy nhất và dùng ảnh này; nếu có trang thực sự mới, khai báo ảnh phù hợp ở thuộc tính `image` của trang trong plugin, dùng ảnh mặc định khi chưa có ảnh riêng.
+## 02 / Tech Stack
 
-Open Graph và Twitter Card được tạo trong cùng helper technical SEO từ title/description của từng trang; không khai báo thêm một bộ thẻ ở component React. Production dùng og:url khớp canonical và URL ảnh HTTPS theo CNAME. Dev/preview không tự tạo domain: bỏ og:url và dùng đường dẫn ảnh cục bộ, giữ chính sách noindex. Ảnh có alt, MIME type và kích thước trong metadata; Twitter dùng summary_large_image. Sau triển khai cần kiểm tra URL ảnh bằng bot và trình kiểm tra chia sẻ của nền tảng; việc test HTTP với user-agent của bot cục bộ không xác nhận preview Facebook, LinkedIn hoặc X đã được cập nhật.
+Các công nghệ xuất hiện trong portfolio và mã nguồn dự án công khai; đây không phải thang đánh giá mức độ thành thạo.
 
-Hai tối ưu performance cho ảnh chân dung (26/11/2026): hero dùng WebP 420/840/1086px, slider About dùng WebP 480/768/1024px kèm srcset/sizes theo breakpoint CSS. Giữ eager/high priority cho hero, lazy-loading cho About, aspect ratio và cách crop hiện có. Ảnh gốc được giữ làm nguồn và fallback; khi lỗi ảnh responsive, bỏ srcset trước khi chuyển sang ảnh gốc. Chạy `python scripts/optimize-portraits.py` để tạo lại các biến thể bằng Pillow đã có trong môi trường; không cần thêm dependency vào ứng dụng.
+| Lĩnh vực | Công nghệ |
+| :--- | :--- |
+| **Programming Languages** | ![JavaScript](https://img.shields.io/badge/JavaScript-0969DA?style=flat-square&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-0969DA?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-0969DA?style=flat-square&logo=python&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-0969DA?style=flat-square&logo=php&logoColor=white) |
+| **Frontend Development** | ![React](https://img.shields.io/badge/React-0969DA?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-0969DA?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0969DA?style=flat-square&logo=tailwindcss&logoColor=white) |
+| **Backend Development** | ![Node.js](https://img.shields.io/badge/Node.js-0969DA?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-0969DA?style=flat-square&logo=express&logoColor=white) |
+| **Database & Storage** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0969DA?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-0969DA?style=flat-square&logo=supabase&logoColor=white) |
+| **AI & Machine Learning** | `[BỔ SUNG: công cụ / mô hình và dự án đã thực hành]` |
+| **DevOps & Cloud** | ![Linux](https://img.shields.io/badge/Linux-0969DA?style=flat-square&logo=linux&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0969DA?style=flat-square&logo=githubactions&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-0969DA?style=flat-square&logo=vite&logoColor=white) — build & deploy portfolio bằng GitHub Pages. |
+| **Development Tools** | ![Git](https://img.shields.io/badge/Git-0969DA?style=flat-square&logo=git&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-0969DA?style=flat-square&logo=figma&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-0969DA?style=flat-square&logo=postman&logoColor=white) |
 
-Đo trước/sau trên bản production tại `http://127.0.0.1:5187/` bằng Node v24.22.1 fetch: GET từng tài nguyên, Accept-Encoding identity, không throttling, không có HTTP cache bền vững của trình duyệt. Đây là phép đo dung lượng HTTP, không có viewport hay renderer; không phải waterfall tải trang. Có thể lặp lại với `node scripts/measure-portrait-payload.mjs http://127.0.0.1:5187/` sau khi build và chạy preview ở port đó. Tất cả tài nguyên đo được trả 200 với MIME type đúng.
+## 03 / Featured Projects
 
-| Nhóm tài nguyên | Trước (byte) | Sau, biến thể lớn nhất (byte) | Giảm |
-| --- | ---: | ---: | ---: |
-| Hero | 1.558.185 | 130.786 (1086px) | 91,6% |
-| Tổng năm ảnh About | 4.512.534 | 1.190.270 (1024px/ảnh) | 73,6% |
+| Dự án | Giá trị thực tế | Công nghệ & liên kết |
+| :--- | :--- | :--- |
+| **01 · FutureLearn** | Nền tảng học **tiếng Anh và Toán cho trẻ mầm non, tiểu học**; kết nối trải nghiệm học của trẻ với nhu cầu theo dõi tiến độ của phụ huynh. Dự án học tập, vai trò Fullstack Developer. | `React` `TypeScript` `Supabase` `Vite`<br>[Repository ↗](https://github.com/Khanhht801/future-learn) · [Demo ↗](https://future-learn.khanhht.tech) |
+| **02 · LearnSpace** | Thư viện giúp tìm kiếm và chia sẻ tài liệu học tập; kết hợp **xác thực, lưu trữ và kiểm duyệt tài liệu cộng đồng**. Vai trò Fullstack Developer. | `React` `React Router` `Supabase` `Vite`<br>[Repository ↗](https://github.com/Khanhht801/LearnSpace) · [Demo ↗](https://learn-space.khanhht.tech) |
+| **03 · Personal Portfolio** | Tập hợp **dự án, case study, kinh nghiệm và CV**, giúp người xem hiểu cách tôi học và xây dựng sản phẩm. Giao diện responsive, có kiểm thử tương tác và technical SEO. | `React` `Tailwind CSS` `Vite` `GitHub Pages`<br>[Repository ↗](https://github.com/Khanhht801/my-portfolio) · [Website ↗](https://khanhht.tech) |
 
-Biến thể hero 840px có 98.636 byte; tổng năm ảnh About 768px có 718.626 byte, 480px có 308.702 byte. Lựa chọn thực tế phụ thuộc viewport/DPR của trình duyệt, chưa được đo. Đã xem đối chiếu ảnh thu nhỏ và xác minh giữ alpha trong suốt của hero. Bundle JavaScript sau sửa khoảng 315,81 kB (88,51 kB gzip); nguồn vẫn dùng ba họ Google Fonts với display=swap. Chưa có phép đo rendering đủ để xác định font/JavaScript gây chậm, nên không đổi chúng trong hai tối ưu này.
+## 04 / GitHub Analytics
 
-Giới hạn kiểm chứng: Browser Use không có host kết nối; Computer Use dừng vì không xác định được URL trình duyệt đủ chắc chắn. Chưa xác định phần tử/thời gian LCP, CLS, độ trễ tương tác hoặc kiểm tra trực quan responsive trong trình duyệt thật. Kiểm thử tự động xác nhận cấu trúc, responsive attributes, chuyển ảnh, menu, hộp thoại, focus và fallback; chúng không thay thế số đo trình duyệt. Không có kết luận đạt Core Web Vitals hoặc INP người dùng thực tế.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/stats-dark.svg">
+  <img src="assets/profile/stats-light.svg" alt="GitHub Stats: public repositories, stars trên repository không phải fork và followers. Ngày cập nhật nằm trong card." width="720">
+</picture>
 
-JSON-LD: trang chủ portfolio tập trung vào một cá nhân, nên dùng `ProfilePage` với `mainEntity` là `Person`, theo [hướng dẫn Google](https://developers.google.com/search/docs/appearance/structured-data/profile-page) và định nghĩa [ProfilePage](https://schema.org/ProfilePage), [Person](https://schema.org/Person). Khối `portfolio-profile-schema` được tạo trong helper technical SEO hiện có, chỉ cho production có canonical và được phép index. Dev/staging/preview hoặc khi thiếu CNAME không xuất khối này; response preview cũng gỡ khối có sẵn từ bản production để tránh giữ schema nhầm môi trường. Biến đổi lặp lại thay thế khối được quản lý, không tạo thêm bản trùng.
+<details>
+<summary>Explore the data · Languages, streak & contribution activity</summary>
 
-Dữ liệu hiện có: tên lấy từ meta author và khớp H1; biệt danh Khanhht có trên navbar; sameAs dùng liên kết GitHub được hiển thị ở phần liên hệ; image dùng đúng chân dung hero, không dùng ảnh OG mặc định. URL lấy từ canonical, không tự đặt domain. Không khai báo Review, điểm đánh giá, Product/Offer, Organization/LocalBusiness, giá, địa chỉ, chứng nhận hoặc số liệu tương tác. Chưa có dữ liệu xác nhận ngày tạo/sửa hồ sơ, nên không thêm dateCreated/dateModified; không dùng ngày build để thay thế.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/languages-dark.svg">
+  <img src="assets/profile/languages-light.svg" alt="Most Used Languages: tỷ lệ byte mã nguồn trong repository công khai do tôi sở hữu, loại trừ fork." width="720">
+</picture>
 
-Kiểm chứng cục bộ gồm JSON.parse, các trường bắt buộc ProfilePage.mainEntity và Person.name, tính khớp với HTML render, URL ảnh có thể phục vụ qua HTTP, và chính sách không có schema ở môi trường noindex. Đây không phải kết quả của Schema Markup Validator hoặc Google Rich Results Test: chưa chạy hai validator đó. Schema đúng cú pháp và đủ trường kiểm tra không tự bảo đảm đủ điều kiện hoặc được Google hiển thị rich result. Sau khi xuất bản dist cần kiểm tra truy cập Googlebot, Rich Results Test và URL Inspection/Search Console; kết quả trên Google chưa được xác minh. Xem thêm [chính sách structured data của Google](https://developers.google.com/search/docs/appearance/structured-data/sd-policies).
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/streak-dark.svg">
+  <img src="assets/profile/streak-light.svg" alt="Contribution Streak: chuỗi hiện tại, chuỗi dài nhất và tổng đóng góp trong khoảng thời gian ghi trên card." width="720">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/activity-dark.svg">
+  <img src="assets/profile/activity-light.svg" alt="Contribution Activity Graph: số đóng góp mỗi ngày trong 31 ngày cuối lịch GitHub; chiều cao cột biểu thị số đóng góp." width="720">
+</picture>
+
+Dữ liệu là snapshot từ GitHub công khai, cập nhật qua workflow hằng ngày. Ngôn ngữ được tính theo dung lượng mã nguồn, không đại diện cho năng lực. Streak dài nhất chỉ tính trong cửa sổ lịch hiển thị; ngày cuối chưa có đóng góp được phép chờ hoàn tất. Lịch GitHub có thể bao gồm số đóng góp riêng tư nếu chủ tài khoản bật chia sẻ tổng số.
+
+[Xem hoạt động trên GitHub ↗](https://github.com/Khanhht801?tab=overview)
+
+</details>
+
+## 05 / Beyond Coding
+
+Công việc tại Xứ Lạng Education giúp tôi thực hành quản lý nội dung website, thiết kế ấn phẩm và hỗ trợ người dùng. Các dự án giáo dục là nơi tôi kết nối kỹ thuật với cách người học tìm kiếm và tiếp cận kiến thức.
+
+| Không gian phát triển | Nội dung để bổ sung |
+| :--- | :--- |
+| **Nghiên cứu & thử nghiệm** | `[BỔ SUNG: chủ đề, bản thử nghiệm hoặc ghi chép công khai]` |
+| **Chia sẻ & sáng tạo nội dung** | `[BỔ SUNG: bài viết, video hoặc kênh công nghệ]` |
+| **Giảng dạy & cộng đồng** | `[BỔ SUNG: workshop, tài liệu hướng dẫn hoặc hoạt động đã tham gia]` |
+| **Open source** | `[BỔ SUNG: pull request, issue hoặc dự án cộng đồng đã đóng góp]` |
+
+## 06 / Connect With Me
+
+Tôi đang tìm cơ hội thực tập hoặc vị trí Junior Fullstack, đặc biệt với các sản phẩm web có giá trị sử dụng rõ ràng.
+
+| Nền tảng | Kết nối |
+| :--- | :--- |
+| **GitHub** | [@Khanhht801](https://github.com/Khanhht801) |
+| **Website** | [khanhht.tech](https://khanhht.tech) |
+| **Email** | [thanhkhanhhoang801@gmail.com](mailto:thanhkhanhhoang801@gmail.com) |
+| **Facebook** | [Trang liên hệ hiện có](https://www.facebook.com/share/1HztyqBM2J/) |
+| **LinkedIn** | `[BỔ SUNG: URL hồ sơ LinkedIn]` |
+| **TikTok** | `[BỔ SUNG: URL kênh TikTok]` |
+
+---
+
+> **Học điều mới. Làm điều tốt. Tạo điều khác biệt.**
+
+<sub>LEARN / BUILD / IMPROVE · [Cách cập nhật profile](docs/GITHUB-PROFILE.md) · [Tài liệu chạy portfolio](docs/PORTFOLIO.md)</sub>

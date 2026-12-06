@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+<title id="title">Khanhht / Developer workspace</title>
+<desc id="desc">Hoàng Thanh Khánh, Fullstack Developer. Learn, build, improve. Web experiences with purpose.</desc>
+<rect x="1" y="1" width="958" height="358" rx="24" fill="#F6F8FA" stroke="#D1D9E0"/>
+<path d="M1 58H959M650 58V359" stroke="#D1D9E0"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+<circle cx="30" cy="30" r="5" fill="#0969DA"/><circle cx="49" cy="30" r="5" fill="#D1D9E0"/><circle cx="68" cy="30" r="5" fill="#D1D9E0"/>
+<text x="98" y="35" font-size="13" fill="#59636E">khanhht / developer-workspace</text>
+<text x="42" y="108" font-size="14" fill="#0969DA">PROFILE / 01</text>
+<text x="38" y="186" font-size="70" font-weight="700" letter-spacing="-4" fill="#1F2328">Khanhht<tspan fill="#0969DA">_</tspan></text>
+<text x="42" y="227" font-size="21" fill="#1F2328">Fullstack Developer</text>
+<text x="42" y="268" font-size="16" fill="#59636E">Web experiences with purpose.</text>
+<text x="42" y="326" font-size="12" fill="#0969DA">LEARN / BUILD / IMPROVE</text>
+<text x="684" y="108" font-size="13" fill="#59636E">WORKSPACE MAP</text>
+<rect x="683" y="131" width="242" height="56" rx="10" fill="#F6F8FA" stroke="#D1D9E0"/>
+<rect x="683" y="198" width="242" height="56" rx="10" fill="#F6F8FA" stroke="#D1D9E0"/>
+<rect x="683" y="265" width="242" height="56" rx="10" fill="#F6F8FA" stroke="#D1D9E0"/>
+<text x="700" y="165" font-size="15" fill="#1F2328"><tspan fill="#0969DA">01</tspan> / interface</text>
+<text x="700" y="232" font-size="15" fill="#1F2328"><tspan fill="#0969DA">02</tspan> / application</text>
+<text x="700" y="299" font-size="15" fill="#1F2328"><tspan fill="#0969DA">03</tspan> / data</text>
+</g></svg>
