@@ -78,7 +78,7 @@ export default function About() {
         <blockquote className="about-story__quote animate-booted" data-anim="animate__fadeInRight" data-delay="0.08">
           <span>Học điều mới.</span>
           <span className="about-story__quote-accent">Làm điều tốt.</span>
-          <span>Tạo điều khác biệt.</span>
+          <span className="about-story__quote-highlight">Tạo điều khác biệt.</span>
         </blockquote>
         <div className="about-story__copy">
           <p>
@@ -89,9 +89,9 @@ export default function About() {
           </p>
         </div>
         <ul className="about-values" aria-label="Ba giá trị trong cách tôi làm việc">
-          <li><span>01</span><strong>Chủ động</strong><small>Tự học và tìm giải pháp</small></li>
-          <li><span>02</span><strong>Chỉn chu</strong><small>Quan tâm đến chất lượng sản phẩm</small></li>
-          <li><span>03</span><strong>Thực tế</strong><small>Ưu tiên giải pháp dễ dùng và hiệu quả</small></li>
+          <li><span className="about-values__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></svg></span><strong>Chủ động</strong><small>Tự học và tìm giải pháp</small></li>
+          <li><span className="about-values__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m12 3 10 5-10 5L2 8l10-5Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></svg></span><strong>Chỉn chu</strong><small>Quan tâm đến chất lượng sản phẩm</small></li>
+          <li><span className="about-values__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="m12 12 9-9m-4 0h4v4"/></svg></span><strong>Thực tế</strong><small>Ưu tiên giải pháp dễ dùng và hiệu quả</small></li>
         </ul>
         <div className="about-story__actions">
           <a className="btn-shimmer about-action about-action--primary group" href="CV - Hoàng Thanh Khánh - Fullstack.pdf?v=1d70854a" target="_blank" rel="noopener noreferrer">
