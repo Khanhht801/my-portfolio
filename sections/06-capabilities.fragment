@@ -1,12 +1,13 @@
 <!-- ============================================================
      06. TECH STACK (Marquee rows)
-     - Hai hàng marquee: Frontend/Backend (phải → trái) và DB/DevOps (trái → phải)
+     - Two marquee rows: Frontend & UI / Backend & Tools
      - Logo công nghệ: Devicon v2.17.0, ghim phiên bản qua jsDelivr
      - Selector JS phụ thuộc:
          + .marquee-track, .marquee-mask, .marquee-track-reverse (style.css + script.js
            duplicate các item để loop liền mạch)
 ============================================================ -->
 <section class="tech-section bg-[#FFFBF5] py-14 border-b border-[#E7E5E4] relative overflow-hidden" id="capabilities">
+  <span class="tech-section__index section-corner-index" aria-hidden="true">04</span>
   <div class="absolute inset-0 opacity-[0.35] pointer-events-none" aria-hidden="true"
     style="background-image: radial-gradient(circle, #E7E5E4 1px, transparent 1px); background-size: 22px 22px;">
   </div>
@@ -17,25 +18,25 @@
     class="absolute bottom-10 right-10 w-[300px] h-[300px] rounded-full bg-gradient-to-tl from-[#F59E0B]/10 to-transparent blur-3xl pointer-events-none"
     aria-hidden="true"></div>
 
-  <div class="max-w-[1100px] mx-auto px-6 relative z-10">
+  <div class="tech-section__inner max-w-site mx-auto px-6 relative z-10">
     <header class="tech-section-header">
       <div class="tech-section-heading">
-        <span class="tech-section-kicker"><i aria-hidden="true"></i>CAPABILITIES / 04</span>
+        <span class="tech-section-kicker"><i aria-hidden="true"></i>TECH STACK</span>
         <h2 class="section-heading-title font-display font-black text-[#292524] tracking-tight animate-booted"
           data-anim="animate__zoomIn">
           Công nghệ <span>sử dụng.</span>
         </h2>
+        <p>Các công nghệ, công cụ và nền tảng tôi thường sử dụng trong học tập và phát triển dự án.</p>
       </div>
     </header>
 
-    <!-- Marquee Row 1: Frontend & Backend (phải → trái) -->
+    <!-- Marquee Row 1: Frontend & UI (phải → trái) -->
     <div class="tech-row-heading">
-      <div><span>01</span><strong>Frontend &amp; Backend</strong></div>
-      <small>BUILD THE PRODUCT · HOVER TO PAUSE</small>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="1"/><path d="M8 21h8m-4-4v4"/></svg><strong>Frontend &amp; UI</strong></div>
+      <small>XÂY DỰNG GIAO DIỆN &amp; TRẢI NGHIỆM NGƯỜI DÙNG</small>
     </div>
-    <div class="tech-marquee marquee-mask overflow-hidden mb-8" aria-label="Frontend và Backend">
+    <div class="tech-marquee marquee-mask overflow-hidden mb-8" aria-label="Frontend và thiết kế giao diện">
       <div class="marquee-track gap-5 md:gap-6" style="animation-duration: 22s;">
-
         <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #61dafb; --tech-tint: #effcff;">
           <div class="tech-icon-card">
             <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg"
@@ -43,7 +44,6 @@
           </div>
           <span class="tech-icon-label">React</span>
         </div>
-
         <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #292524; --tech-tint: #f5f5f4;">
           <div class="tech-icon-card">
             <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nextjs/nextjs-original.svg"
@@ -51,7 +51,6 @@
           </div>
           <span class="tech-icon-label">Next.js</span>
         </div>
-
         <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #3178c6; --tech-tint: #eff7ff;">
           <div class="tech-icon-card">
             <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg"
@@ -59,7 +58,6 @@
           </div>
           <span class="tech-icon-label">TypeScript</span>
         </div>
-
         <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #38bdf8; --tech-tint: #effbff;">
           <div class="tech-icon-card">
             <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg"
@@ -67,7 +65,6 @@
           </div>
           <span class="tech-icon-label">Tailwind</span>
         </div>
-
         <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #e34f26; --tech-tint: #fff5f1;">
           <div class="tech-icon-card">
             <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/html5/html5-original.svg"
@@ -75,82 +72,6 @@
           </div>
           <span class="tech-icon-label">HTML5</span>
         </div>
-
-        <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #5fa04e; --tech-tint: #f2faef;">
-          <div class="tech-icon-card">
-            <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg"
-              width="34" height="34" alt="" aria-hidden="true" loading="lazy" decoding="async">
-          </div>
-          <span class="tech-icon-label">Node.js</span>
-        </div>
-
-        <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #292524; --tech-tint: #f5f5f4;">
-          <div class="tech-icon-card">
-            <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/express/express-original.svg"
-              width="34" height="34" alt="" aria-hidden="true" loading="lazy" decoding="async">
-          </div>
-          <span class="tech-icon-label">Express</span>
-        </div>
-
-        <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #cc292b; --tech-tint: #fff2f2;">
-          <div class="tech-icon-card">
-            <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg"
-              width="34" height="34" alt="" aria-hidden="true" loading="lazy" decoding="async">
-          </div>
-          <span class="tech-icon-label">SQL Server</span>
-        </div>
-
-      </div>
-    </div>
-
-    <!-- Marquee Row 2: Database, languages & tools (trái → phải) -->
-    <div class="tech-row-heading">
-      <div><span>02</span><strong>Database &amp; Tools</strong></div>
-      <small>SHIP &amp; MAINTAIN · HOVER TO PAUSE</small>
-    </div>
-    <div class="tech-marquee marquee-mask overflow-hidden" aria-label="Database, ngôn ngữ và công cụ">
-      <div class="marquee-track marquee-track-reverse gap-5 md:gap-6" style="animation-duration: 22s;">
-
-        <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #336791; --tech-tint: #f0f7fb;">
-          <div class="tech-icon-card">
-            <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg"
-              width="34" height="34" alt="" aria-hidden="true" loading="lazy" decoding="async">
-          </div>
-          <span class="tech-icon-label">PostgreSQL</span>
-        </div>
-
-        <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #68217a; --tech-tint: #faf1fc;">
-          <div class="tech-icon-card">
-            <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/csharp/csharp-original.svg"
-              width="34" height="34" alt="" aria-hidden="true" loading="lazy" decoding="async">
-          </div>
-          <span class="tech-icon-label">C#</span>
-        </div>
-
-        <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #777bb3; --tech-tint: #f4f4fb;">
-          <div class="tech-icon-card">
-            <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/php/php-original.svg"
-              width="34" height="34" alt="" aria-hidden="true" loading="lazy" decoding="async">
-          </div>
-          <span class="tech-icon-label">PHP</span>
-        </div>
-
-        <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #3776ab; --tech-tint: #eff7fc;">
-          <div class="tech-icon-card">
-            <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg"
-              width="34" height="34" alt="" aria-hidden="true" loading="lazy" decoding="async">
-          </div>
-          <span class="tech-icon-label">Python</span>
-        </div>
-
-        <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #f05032; --tech-tint: #fff3ef;">
-          <div class="tech-icon-card">
-            <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg"
-              width="34" height="34" alt="" aria-hidden="true" loading="lazy" decoding="async">
-          </div>
-          <span class="tech-icon-label">Git</span>
-        </div>
-
         <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #a259ff; --tech-tint: #f8f2ff;">
           <div class="tech-icon-card">
             <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/figma/figma-original.svg"
@@ -158,7 +79,72 @@
           </div>
           <span class="tech-icon-label">Figma</span>
         </div>
+      </div>
+    </div>
 
+    <!-- Marquee Row 2: Backend, database & tools (trái → phải) -->
+    <div class="tech-row-heading">
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 10 5-10 5L2 8l10-5Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></svg><strong>Backend &amp; Tools</strong></div>
+      <small>XỬ LÝ DỮ LIỆU, TRIỂN KHAI &amp; QUẢN LÝ DỰ ÁN</small>
+    </div>
+    <div class="tech-marquee marquee-mask overflow-hidden" aria-label="Backend, cơ sở dữ liệu và công cụ">
+      <div class="marquee-track marquee-track-reverse gap-5 md:gap-6" style="animation-duration: 22s;">
+        <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #5fa04e; --tech-tint: #f2faef;">
+          <div class="tech-icon-card">
+            <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg"
+              width="34" height="34" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          </div>
+          <span class="tech-icon-label">Node.js</span>
+        </div>
+        <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #292524; --tech-tint: #f5f5f4;">
+          <div class="tech-icon-card">
+            <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/express/express-original.svg"
+              width="34" height="34" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          </div>
+          <span class="tech-icon-label">Express</span>
+        </div>
+        <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #cc292b; --tech-tint: #fff2f2;">
+          <div class="tech-icon-card">
+            <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg"
+              width="34" height="34" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          </div>
+          <span class="tech-icon-label">SQL Server</span>
+        </div>
+        <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #336791; --tech-tint: #f0f7fb;">
+          <div class="tech-icon-card">
+            <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg"
+              width="34" height="34" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          </div>
+          <span class="tech-icon-label">PostgreSQL</span>
+        </div>
+        <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #68217a; --tech-tint: #faf1fc;">
+          <div class="tech-icon-card">
+            <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/csharp/csharp-original.svg"
+              width="34" height="34" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          </div>
+          <span class="tech-icon-label">C#</span>
+        </div>
+        <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #777bb3; --tech-tint: #f4f4fb;">
+          <div class="tech-icon-card">
+            <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/php/php-original.svg"
+              width="34" height="34" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          </div>
+          <span class="tech-icon-label">PHP</span>
+        </div>
+        <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #3776ab; --tech-tint: #eff7fc;">
+          <div class="tech-icon-card">
+            <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg"
+              width="34" height="34" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          </div>
+          <span class="tech-icon-label">Python</span>
+        </div>
+        <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #f05032; --tech-tint: #fff3ef;">
+          <div class="tech-icon-card">
+            <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg"
+              width="34" height="34" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          </div>
+          <span class="tech-icon-label">Git</span>
+        </div>
         <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #292524; --tech-tint: #f5f5f4;">
           <div class="tech-icon-card">
             <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/linux/linux-original.svg"
@@ -166,7 +152,6 @@
           </div>
           <span class="tech-icon-label">Linux</span>
         </div>
-
         <div class="tech-stack-item group flex flex-col items-center shrink-0 w-20" style="--tech-color: #f37036; --tech-tint: #fff4ef;">
           <div class="tech-icon-card">
             <img class="tech-icon-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postman/postman-original.svg"
@@ -174,7 +159,6 @@
           </div>
           <span class="tech-icon-label">Postman</span>
         </div>
-
       </div>
     </div>
   </div>
