@@ -7,11 +7,37 @@
 ============================================================ */
 
 .testimonials-section {
-  background-color: #fffcf8;
+  background-color: #fafdff;
   background-image:
     radial-gradient(circle at 18% 22%, rgba(0, 123, 255, 0.07), transparent 45%),
-    radial-gradient(circle at 82% 78%, rgba(245, 158, 11, 0.06), transparent 45%);
+    radial-gradient(circle at 82% 78%, rgba(0, 123, 255, 0.04), transparent 45%);
   padding-block: clamp(2.5rem, 4vw, 4rem);
+}
+
+.testimonials-section::before,
+.testimonials-section::after {
+  content: '';
+  position: absolute;
+  width: clamp(20rem, 45vw, 42rem);
+  height: 16rem;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.testimonials-section::before {
+  top: -10rem;
+  left: -10rem;
+  background: linear-gradient(135deg, #cce6ff, #91c6ff);
+  box-shadow: 0 2rem 0 #e3f1ff;
+  transform: rotate(-25deg);
+}
+
+.testimonials-section::after {
+  bottom: -13rem;
+  right: -9rem;
+  background: linear-gradient(120deg, var(--accent-orange-light), var(--accent-orange));
+  box-shadow: 0 -1rem 0 var(--accent-orange-soft);
+  transform: rotate(-20deg);
 }
 
 .testimonials-section__orb {
@@ -31,7 +57,7 @@
 .testimonials-section__orb--right {
   bottom: -12%;
   right: -8%;
-  background: radial-gradient(circle, rgba(245, 158, 11, 0.16), transparent 70%);
+  background: radial-gradient(circle, rgba(255, 138, 0, 0.1), transparent 70%);
 }
 
 .testimonials-section__index {
@@ -58,17 +84,61 @@
   margin-bottom: clamp(2rem, 5vw, 3.5rem);
 }
 
+.testimonials-heading__kicker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-bottom: 1.1rem;
+  color: #007bff;
+  font-size: clamp(0.6rem, 1.1vw, 0.8rem);
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.testimonials-heading__kicker svg { width: 1.25rem; height: 1.25rem; flex: 0 0 auto; }
+.testimonials-heading__kicker::before,
+.testimonials-heading__kicker::after { content: ''; width: clamp(1rem, 3vw, 3rem); height: 1px; background: #007bff; }
+
 .testimonials-heading__title {
   font-family: 'Hanken Grotesk', 'Inter', sans-serif;
   font-weight: 800;
   font-size: clamp(2rem, 5.5vw, 3.4rem);
   line-height: 1.1;
   letter-spacing: -0.02em;
-  color: #292524;
+  color: #14213d;
   margin-bottom: 0.85rem;
 }
 .testimonials-heading__title span {
+  position: relative;
+  display: inline-block;
   color: #007bff;
+}
+
+.testimonials-heading__title span::after {
+  content: '';
+  position: absolute;
+  bottom: -0.35em;
+  left: 8%;
+  right: 2%;
+  height: 0.22em;
+  border-top: 0.1em solid var(--accent-orange);
+  border-radius: 50%;
+  transform: rotate(-1deg);
+}
+
+.testimonials-heading__title span::before {
+  content: '';
+  position: absolute;
+  top: 0.05em;
+  right: -0.8em;
+  width: 0.6em;
+  height: 0.7em;
+  background:
+    linear-gradient(140deg, transparent 40%, var(--accent-orange) 42% 56%, transparent 58%) 0 0 / 75% 48% no-repeat,
+    linear-gradient(var(--accent-orange-light), var(--accent-orange-light)) 100% 50% / 85% 5px no-repeat,
+    linear-gradient(30deg, transparent 40%, var(--accent-orange) 42% 56%, transparent 58%) 0 100% / 80% 40% no-repeat;
+  pointer-events: none;
 }
 
 /* ===== Grid 3 cột cuộn dọc ===== */
@@ -79,8 +149,8 @@
   max-height: clamp(560px, 70vh, 760px);
   overflow: hidden;
   /* Mask top + bottom: card lướt vào/ra mượt mà */
-  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 12%, #000 88%, transparent 100%);
-  mask-image: linear-gradient(to bottom, transparent 0%, #000 12%, #000 88%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 3%, #000 96%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 3%, #000 96%, transparent 100%);
 }
 
 .testimonials-column {
@@ -138,16 +208,36 @@
 
 /* ===== Card ===== */
 .testimonial-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   background: #ffffff;
-  border: 1px solid #e7e5e4;
-  border-radius: 1.25rem;
-  padding: 1.6rem 1.5rem;
-  box-shadow: 0 12px 28px -16px rgba(0, 123, 255, 0.18),
-              0 2px 6px rgba(41, 37, 36, 0.04);
+  border: 1px solid #edf4ff;
+  border-radius: 1.5rem;
+  padding: 1.1rem 1.4rem;
+  box-shadow: 0 3px 2px rgba(0, 105, 230, 0.1), 0 12px 24px rgba(0, 105, 230, 0.06);
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
   display: flex;
   flex-direction: column;
-  gap: 1.1rem;
+  gap: 0.7rem;
+}
+
+.testimonial-card::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  right: -0.5rem;
+  bottom: -0.7rem;
+  width: 44%;
+  height: 3.5rem;
+  border-radius: 100% 0 0 0;
+  background: linear-gradient(120deg, #fafdff, #cce5ff);
+  transform: rotate(-12deg);
+  pointer-events: none;
+}
+
+.testimonial-card:nth-child(odd)::after {
+  background: linear-gradient(120deg, #fffdf9, #ffe7bf);
 }
 
 .testimonial-card:hover {
@@ -159,26 +249,24 @@
 
 .testimonial-card__text {
   font-size: 0.95rem;
-  line-height: 1.6;
-  color: #44403c;
+  line-height: 1.5;
+  color: #14213d;
   font-weight: 500;
   letter-spacing: -0.005em;
-  text-align: justify;
-  text-justify: inter-word;
-  hyphens: auto;
+  text-align: left;
   /* Mở đầu bằng dấu nháy đôi để tạo điểm nhấn thị giác */
   position: relative;
 }
 .testimonial-card__text::before {
-  content: '"';
-  position: absolute;
-  top: -1.4rem;
-  left: -0.2rem;
+  content: '\201C';
+  display: block;
+  height: 1.1rem;
+  margin-bottom: 0.35rem;
   font-family: 'Hanken Grotesk', sans-serif;
-  font-size: 3.6rem;
+  font-size: 2.75rem;
   font-weight: 800;
-  color: rgba(0, 123, 255, 0.18);
-  line-height: 1;
+  color: #007bff;
+  line-height: 0.85;
   pointer-events: none;
 }
 
@@ -186,8 +274,8 @@
   display: flex;
   align-items: center;
   gap: 0.75rem;
-  border-top: 1px solid #f5f0eb;
-  padding-top: 0.95rem;
+  border-top: 1px solid #dce4ef;
+  padding-top: 0.75rem;
 }
 .testimonial-card__avatar {
   width: 2.5rem;
@@ -207,12 +295,12 @@
 .testimonial-card__author strong {
   font-size: 0.86rem;
   font-weight: 700;
-  color: #292524;
+  color: #14213d;
   letter-spacing: -0.005em;
 }
 .testimonial-card__author small {
   font-size: 0.75rem;
-  color: #78716c;
+  color: #53627c;
   margin-top: 0.1rem;
 }
 

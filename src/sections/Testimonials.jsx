@@ -18,12 +18,15 @@ export default function Testimonials() {
 <section className="testimonials-section relative overflow-hidden border-b border-[#E7E5E4]" id="testimonials">
   <div className="testimonials-section__orb testimonials-section__orb--left" aria-hidden="true" />
   <div className="testimonials-section__orb testimonials-section__orb--right" aria-hidden="true" />
-  <span className="testimonials-section__index section-corner-index" aria-hidden="true">05</span>
   <div className="max-w-site mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
     <header className="testimonials-heading reveal-on-scroll is-visible">
+      <p className="testimonials-heading__kicker">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M21 11a8 8 0 0 1-8 8H7l-5 3 1.5-6A8 8 0 0 1 3 4a11 11 0 0 1 15 0 8 8 0 0 1 3 7Z" /><path d="M7 10h.01M12 10h.01M17 10h.01" /></svg>
+        <span>ĐÁNH GIÁ TỪ BẠN BÈ &amp; ĐỒNG NGHIỆP</span>
+      </p>
       <h2 className="testimonials-heading__title section-heading-title animate-booted" data-anim="animate__fadeInUp">
         Bạn bè &amp; đồng nghiệp<br />
-        <span>nói gì về tôi.</span>
+        <span>nói gì về tôi?</span>
       </h2>
     </header>
     {/* Mask gradient + 3 cột cuộn dọc */}
