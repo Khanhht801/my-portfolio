@@ -2421,16 +2421,14 @@ article p.text-base {
   padding-block: 1.35rem;
 }
 
-.tech-marquee .tech-stack-item { width: clamp(6rem, 8vw, 7.5rem); }
-
 .tech-icon-card {
   display: flex;
-  width: 5rem;
-  height: 5rem;
+  width: 3.5rem;
+  height: 3.5rem;
   align-items: center;
   justify-content: center;
   border: 1px solid #f0f5fc;
-  border-radius: 1.2rem;
+  border-radius: 1rem;
   background: rgba(255, 255, 255, 0.88);
   box-shadow: 0 8px 20px rgba(0, 65, 150, 0.05);
   transition: transform 220ms ease, border-color 220ms ease, background-color 220ms ease, box-shadow 220ms ease;
@@ -2438,8 +2436,8 @@ article p.text-base {
 
 .tech-icon-logo {
   display: block;
-  width: 3rem;
-  height: 3rem;
+  width: 2.125rem;
+  height: 2.125rem;
   object-fit: contain;
   transition: transform 220ms ease;
 }
@@ -2447,7 +2445,7 @@ article p.text-base {
 .tech-icon-label {
   margin-top: 0.625rem;
   color: #142a4c;
-  font-size: 0.9rem;
+  font-size: 0.75rem;
   font-weight: 600;
   line-height: 1rem;
   text-align: center;
