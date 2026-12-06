@@ -40,7 +40,7 @@ export default function Testimonials() {
             <article className="testimonial-card">
               <p className="testimonial-card__text">Khánh có khả năng tiếp thu công nghệ khá nhanh, đặc biệt là các kiến thức về lập trình và phát triển web. Bạn ấy luôn chủ động tìm hiểu thêm khi gặp vấn đề mới.</p>
               <footer className="testimonial-card__author">
-                <img loading="lazy" width={40} height={40} alt="Minh Anh" src="image/testimonials/minh-anh.png" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
+                <img loading="lazy" width={40} height={40} alt="Minh Anh" src="image/testimonials/minh-anh.webp" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
                 <div>
                   <strong>Minh Anh</strong>
                   <small>Bạn học</small>
@@ -50,7 +50,7 @@ export default function Testimonials() {
             <article className="testimonial-card">
               <p className="testimonial-card__text">Khánh có trách nhiệm với công việc được giao và luôn cố gắng hoàn thành đúng yêu cầu. Các sản phẩm website và nội dung đều được bạn ấy kiểm tra khá kỹ trước khi hoàn thiện.</p>
               <footer className="testimonial-card__author">
-                <img loading="lazy" width={40} height={40} alt="Tran Hien" src="image/testimonials/tran-hien.png" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
+                <img loading="lazy" width={40} height={40} alt="Tran Hien" src="image/testimonials/tran-hien.webp" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
                 <div>
                   <strong>Tran Hien</strong>
                   <small>Bạn học</small>
@@ -60,7 +60,7 @@ export default function Testimonials() {
             <article className="testimonial-card">
               <p className="testimonial-card__text">Khánh có khả năng tự học tốt và biết cách tìm kiếm giải pháp khi gặp khó khăn trong quá trình lập trình. Qua từng dự án, kỹ năng của bạn ấy tiến bộ khá rõ.</p>
               <footer className="testimonial-card__author">
-                <img loading="lazy" width={40} height={40} alt="Lang Thanh Thinh" src="image/testimonials/lang-thanh-thinh.png" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
+                <img loading="lazy" width={40} height={40} alt="Lang Thanh Thinh" src="image/testimonials/lang-thanh-thinh.webp" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
                 <div>
                   <strong>Lang Thanh Thinh</strong>
                   <small>Bạn học</small>
@@ -70,7 +70,7 @@ export default function Testimonials() {
             <article className="testimonial-card">
               <p className="testimonial-card__text">Trong công việc, Khánh thường chủ động cập nhật nội dung website và các kênh online. Bạn ấy cũng tiếp thu góp ý nhanh và biết cách cải thiện sản phẩm sau mỗi lần chỉnh sửa.</p>
               <footer className="testimonial-card__author">
-                <img loading="lazy" width={40} height={40} alt="Trang Nguyen" src="image/testimonials/trang-nguyen.png" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
+                <img loading="lazy" width={40} height={40} alt="Trang Nguyen" src="image/testimonials/trang-nguyen.webp" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
                 <div>
                   <strong>Trang Nguyen</strong>
                   <small>Đồng nghiệp</small>
@@ -80,7 +80,7 @@ export default function Testimonials() {
             <article className="testimonial-card">
               <p className="testimonial-card__text">Khánh có khả năng kết hợp giữa tư duy công nghệ và thiết kế. Những sản phẩm bạn ấy thực hiện thường chú ý cả về giao diện lẫn trải nghiệm người dùng.</p>
               <footer className="testimonial-card__author">
-                <img loading="lazy" width={40} height={40} alt="Thu Ha" src="image/testimonials/thu-ha-colleague.png" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
+                <img loading="lazy" width={40} height={40} alt="Thu Ha" src="image/testimonials/thu-ha-colleague.webp" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
                 <div>
                   <strong>Thu Ha</strong>
                   <small>Đồng nghiệp</small>
@@ -97,7 +97,7 @@ export default function Testimonials() {
             <article className="testimonial-card">
               <p className="testimonial-card__text">Khánh đảm nhiệm tốt vai trò lớp phó học tập, thường xuyên theo dõi tình hình học tập và hỗ trợ các công việc chung của lớp.</p>
               <footer className="testimonial-card__author">
-                <img loading="lazy" width={40} height={40} alt="Mai Linh" src="image/testimonials/mai-linh.png" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
+                <img loading="lazy" width={40} height={40} alt="Mai Linh" src="image/testimonials/mai-linh.webp" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
                 <div>
                   <strong>Mai Linh</strong>
                   <small>Bạn học</small>
@@ -107,7 +107,7 @@ export default function Testimonials() {
             <article className="testimonial-card">
               <p className="testimonial-card__text">Khánh có tinh thần học hỏi tốt và luôn chủ động bổ sung kiến thức ngoài chương trình học. Đặc biệt là các kiến thức liên quan đến lập trình web và công nghệ mới.</p>
               <footer className="testimonial-card__author">
-                <img loading="lazy" width={40} height={40} alt="Minh Thanh" src="image/testimonials/minh-thanh.png" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
+                <img loading="lazy" width={40} height={40} alt="Minh Thanh" src="image/testimonials/minh-thanh.webp" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
                 <div>
                   <strong>Minh Thanh</strong>
                   <small>Bạn học</small>
@@ -117,7 +117,7 @@ export default function Testimonials() {
             <article className="testimonial-card">
               <p className="testimonial-card__text">Khánh làm việc khá cẩn thận với các nội dung trên website và fanpage. Bạn ấy luôn chú ý đến cách trình bày và tính chính xác của thông tin.</p>
               <footer className="testimonial-card__author">
-                <img loading="lazy" width={40} height={40} alt="Phuong Ngan Nguyen" src="image/testimonials/phuong-ngan-nguyen.png" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
+                <img loading="lazy" width={40} height={40} alt="Phuong Ngan Nguyen" src="image/testimonials/phuong-ngan-nguyen.webp" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
                 <div>
                   <strong>Phuong Ngan Nguyen</strong>
                   <small>Đồng nghiệp</small>
@@ -127,7 +127,7 @@ export default function Testimonials() {
             <article className="testimonial-card">
               <p className="testimonial-card__text">Khánh có khả năng tự triển khai một số công việc trên website và chủ động tìm hiểu cách xử lý khi gặp lỗi. Đây là điểm mình đánh giá cao trong quá trình làm việc cùng bạn.</p>
               <footer className="testimonial-card__author">
-                <img loading="lazy" width={40} height={40} alt="Hoang Nam" src="image/testimonials/hoang-nam.png" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
+                <img loading="lazy" width={40} height={40} alt="Hoang Nam" src="image/testimonials/hoang-nam.webp" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
                 <div>
                   <strong>Hoang Nam</strong>
                   <small>Bạn học</small>
@@ -137,7 +137,7 @@ export default function Testimonials() {
             <article className="testimonial-card">
               <p className="testimonial-card__text">Với các bài tập và dự án lập trình, Khánh luôn cố gắng hoàn thiện sản phẩm thay vì chỉ dừng ở mức chạy được. Bạn ấy cũng khá tích cực thử nghiệm những cách làm mới.</p>
               <footer className="testimonial-card__author">
-                <img loading="lazy" width={40} height={40} alt="Gia Bao" src="image/testimonials/gia-bao.png" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
+                <img loading="lazy" width={40} height={40} alt="Gia Bao" src="image/testimonials/gia-bao.webp" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
                 <div>
                   <strong>Gia Bao</strong>
                   <small>Bạn học</small>
@@ -154,7 +154,7 @@ export default function Testimonials() {
             <article className="testimonial-card">
               <p className="testimonial-card__text">Khánh tiếp thu kiến thức mới khá nhanh và có sự tiến bộ rõ rệt trong quá trình học. Bạn ấy cũng thường hỗ trợ các bạn khác khi làm bài tập hoặc gặp vấn đề trong môn học.</p>
               <footer className="testimonial-card__author">
-                <img loading="lazy" width={40} height={40} alt="Yen Nhi" src="image/testimonials/yen-nhi.png" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
+                <img loading="lazy" width={40} height={40} alt="Yen Nhi" src="image/testimonials/yen-nhi.webp" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
                 <div>
                   <strong>Yen Nhi</strong>
                   <small>Bạn học</small>
@@ -164,7 +164,7 @@ export default function Testimonials() {
             <article className="testimonial-card">
               <p className="testimonial-card__text">Khánh có khả năng quản lý và cập nhật nội dung trên các kênh online khá tốt. Những công việc được giao đều được theo dõi và hoàn thành tương đối đầy đủ.</p>
               <footer className="testimonial-card__author">
-                <img loading="lazy" width={40} height={40} alt="Lieu Thanh Tung" src="image/testimonials/lieu-thanh-tung.png" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
+                <img loading="lazy" width={40} height={40} alt="Lieu Thanh Tung" src="image/testimonials/lieu-thanh-tung.webp" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
                 <div>
                   <strong>Lieu Thanh Tung</strong>
                   <small>Đồng nghiệp</small>
@@ -174,7 +174,7 @@ export default function Testimonials() {
             <article className="testimonial-card">
               <p className="testimonial-card__text">Khánh có tư duy khá tốt trong việc xây dựng và cải thiện giao diện website. Bạn ấy luôn quan tâm đến cả tính thẩm mỹ và khả năng sử dụng thực tế.</p>
               <footer className="testimonial-card__author">
-                <img loading="lazy" width={40} height={40} alt="Minh Khang" src="image/testimonials/minh-khang.png" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
+                <img loading="lazy" width={40} height={40} alt="Minh Khang" src="image/testimonials/minh-khang.webp" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
                 <div>
                   <strong>Minh Khang</strong>
                   <small>Bạn học</small>
@@ -184,7 +184,7 @@ export default function Testimonials() {
             <article className="testimonial-card">
               <p className="testimonial-card__text">Khánh có tinh thần trách nhiệm tốt trong học tập cũng như các hoạt động chung của lớp. Vai trò lớp phó học tập giúp bạn ấy có nhiều cơ hội rèn luyện khả năng tổ chức và phối hợp công việc.</p>
               <footer className="testimonial-card__author">
-                <img loading="lazy" width={40} height={40} alt="Thu Ha" src="image/testimonials/thu-ha-classmate.png" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
+                <img loading="lazy" width={40} height={40} alt="Thu Ha" src="image/testimonials/thu-ha-classmate.webp" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
                 <div>
                   <strong>Thu Ha</strong>
                   <small>Bạn học</small>
@@ -194,7 +194,7 @@ export default function Testimonials() {
             <article className="testimonial-card">
               <p className="testimonial-card__text">Khánh có tinh thần học hỏi và trách nhiệm tốt trong công việc. Bạn ấy tiếp thu góp ý nhanh, chủ động cải thiện kỹ năng và có sự tiến bộ rõ ràng qua từng giai đoạn.</p>
               <footer className="testimonial-card__author">
-                <img loading="lazy" width={40} height={40} alt="Dung Nguyen" src="image/testimonials/dung-nguyen.png" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
+                <img loading="lazy" width={40} height={40} alt="Dung Nguyen" src="image/testimonials/dung-nguyen.webp" className="testimonial-card__avatar" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/2.jpg') event.currentTarget.src = 'image/2.jpg'; }} />
                 <div>
                   <strong>Dung Nguyen</strong>
                   <small>Quản lý</small>

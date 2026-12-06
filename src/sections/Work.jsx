@@ -48,7 +48,7 @@ export default function Work() {
           {/* PROJECT 01 */}
           <li className="project-tile">
             <figure className="project-tile__media">
-              <img src="image/futurelearn.png" alt="Ảnh minh họa dự án FutureLearn" width={1200} height={675} loading="lazy" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/logo.jpg') event.currentTarget.src = 'image/logo.jpg'; }} />
+              <img src="image/futurelearn.webp" alt="Ảnh minh họa dự án FutureLearn" width={1200} height={675} loading="lazy" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/logo.webp') event.currentTarget.src = 'image/logo.webp'; }} />
               <span className="project-tile__number" aria-hidden="true">01</span>
               <div className="project-tile__badges"><span>ACADEMIC</span><span>2026</span></div>
             </figure>
@@ -70,7 +70,7 @@ export default function Work() {
           {/* PROJECT 02 */}
           <li className="project-tile">
             <figure className="project-tile__media">
-              <img src="image/learnspace.webp" alt="Giao diện trang chủ LearnSpace với thư viện học tập và linh vật chú gà" width={1200} height={675} loading="lazy" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/logo.jpg') event.currentTarget.src = 'image/logo.jpg'; }} />
+              <img src="image/learnspace.webp" alt="Giao diện trang chủ LearnSpace với thư viện học tập và linh vật chú gà" width={1200} height={675} loading="lazy" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/logo.webp') event.currentTarget.src = 'image/logo.webp'; }} />
               <span className="project-tile__number" aria-hidden="true">02</span>
               <div className="project-tile__badges"><span>EDUCATION</span><span>2026</span></div>
             </figure>
@@ -92,7 +92,7 @@ export default function Work() {
           {/* PROJECT 03 */}
           <li className="project-tile project-tile--dark">
             <figure className="project-tile__media">
-              <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=85" alt="Thanh toán trực tuyến đại diện cho dự án thương mại điện tử" width={1200} height={675} loading="lazy" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/logo.jpg') event.currentTarget.src = 'image/logo.jpg'; }} />
+              <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=85" alt="Thanh toán trực tuyến đại diện cho dự án thương mại điện tử" width={1200} height={675} loading="lazy" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/logo.webp') event.currentTarget.src = 'image/logo.webp'; }} />
               <span className="project-tile__number" aria-hidden="true">03</span>
               <div className="project-tile__badges"><span>CASE STUDY</span><span>2026</span></div>
             </figure>
@@ -109,7 +109,7 @@ export default function Work() {
           {/* PROJECT 04 */}
           <li className="project-tile">
             <figure className="project-tile__media">
-              <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85" alt="Không gian làm việc đại diện cho dự án vận hành website" width={1200} height={675} loading="lazy" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/logo.jpg') event.currentTarget.src = 'image/logo.jpg'; }} />
+              <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85" alt="Không gian làm việc đại diện cho dự án vận hành website" width={1200} height={675} loading="lazy" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/logo.webp') event.currentTarget.src = 'image/logo.webp'; }} />
               <span className="project-tile__number" aria-hidden="true">04</span>
               <div className="project-tile__badges"><span>OPERATIONS</span><span>2025</span></div>
             </figure>
@@ -126,7 +126,7 @@ export default function Work() {
           {/* PROJECT 05 */}
           <li className="project-tile project-tile--blue">
             <figure className="project-tile__media">
-              <img src="image/optimized/portfolio-current.webp" alt="Giao diện trang portfolio cá nhân Khanhht" width={1200} height={675} loading="lazy" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/logo.jpg') event.currentTarget.src = 'image/logo.jpg'; }} />
+              <img src="image/optimized/portfolio-current.webp" alt="Giao diện trang portfolio cá nhân Khanhht" width={1200} height={675} loading="lazy" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/logo.webp') event.currentTarget.src = 'image/logo.webp'; }} />
               <span className="project-tile__number" aria-hidden="true">05</span>
               <div className="project-tile__badges"><span>PERSONAL</span><span>2026</span></div>
             </figure>

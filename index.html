@@ -64,15 +64,14 @@
     <!-- Preconnect font + preload font critical -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Non-blocking Google Fonts (font-display: swap); noscript keeps them without JS -->
     <link
-      rel="preload"
-      as="style"
-      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Hanken+Grotesk:wght@700;800&family=JetBrains+Mono:wght@500;700&display=swap"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Hanken+Grotesk:wght@700;800&family=JetBrains+Mono:wght@500;700&display=swap"
       rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Hanken+Grotesk:wght@700;800&family=JetBrains+Mono:wght@500;700&display=swap"
+      media="print"
+      onload="this.media='all'"
     />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Hanken+Grotesk:wght@700;800&family=JetBrains+Mono:wght@500;700&display=swap" /></noscript>
 
     <!-- Critical inline style -->
     <style>

@@ -1,6 +1,6 @@
 import React, { useLayoutEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
-import futurelearnImage from '../../image/futurelearn.png';
+import futurelearnImage from '../../image/futurelearn.webp';
 import mathDashboard from '../../image/case-study/futurelearn-math-dashboard.webp';
 import englishDashboard from '../../image/case-study/futurelearn-english-dashboard.webp';
 
