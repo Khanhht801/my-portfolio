@@ -3,8 +3,7 @@
      - CTA liên hệ + các nút email / GitHub / Facebook
      - Không phụ thuộc JS ngoài .reveal-on-scroll.is-visible
 ============================================================ -->
-<section class="border-b border-[#292524] relative overflow-hidden py-16" id="contact"
-  style="background: linear-gradient(135deg, #FFFBF5 0%, #FFF8F0 50%, #DBEAFE/40 100%);">
+<section class="contact-section border-b border-[#292524] relative overflow-hidden py-16" id="contact">
   <span class="section-corner-index" aria-hidden="true">06</span>
   <!-- Decorative shapes -->
   <div
@@ -17,14 +16,14 @@
   <div class="max-w-site mx-auto px-6 relative z-10">
     <div class="max-w-3xl mx-auto text-center flex flex-col items-center reveal-on-scroll is-visible">
       <div
-        class="inline-flex items-center justify-center gap-2 font-mono text-xs uppercase tracking-widest text-[#292524] font-semibold mb-4 caret animate-booted" data-anim="animate__fadeInDown">
+        class="contact-kicker inline-flex items-center justify-center gap-2 font-mono text-xs uppercase tracking-widest text-[#292524] font-semibold mb-4 caret animate-booted" data-anim="animate__fadeInDown">
         <span class="w-2 h-0.5 bg-[#292524] rounded-full"></span>
         LIÊN HỆ
         <span class="w-2 h-0.5 bg-[#292524] rounded-full"></span>
       </div>
       <h2
-        class="section-heading-title font-display font-black text-4xl sm:text-5xl md:text-6xl text-[#007BFF] tracking-tight leading-[1.08] mb-4 animate-booted" data-anim="animate__zoomIn" data-delay="0.1">
-        Cùng trao đổi về cơ hội Fullstack.
+        class="contact-title section-heading-title font-display font-black text-4xl sm:text-5xl md:text-6xl text-[#007BFF] tracking-tight leading-[1.08] mb-4 animate-booted" data-anim="animate__zoomIn" data-delay="0.1">
+        Cùng trao đổi về <span class="contact-title-accent">cơ hội Fullstack.</span>
       </h2>
       <p class="text-justify text-xl sm:text-2xl text-[#44403C] font-normal mb-10 animate-booted" data-anim="animate__fadeInUp" data-delay="0.2">
         Bạn đang tuyển thực tập sinh, Junior Fullstack hoặc muốn trao đổi về dự án web? Hãy gửi email cho tôi.
@@ -32,7 +31,7 @@
 
       <div class="flex flex-wrap items-center justify-center gap-4 mb-14" data-stagger>
         <!-- Email -->
-        <a class="btn-shimmer group animate-booted inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl bg-[#007BFF] text-white font-sans font-medium text-lg hover:bg-[#0056CC] active:bg-[#0056CC] shadow-md hover:shadow-lg transition-all focus:ring-2 focus:ring-[#007BFF]"
+        <a class="contact-email btn-shimmer group animate-booted inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl bg-[#007BFF] text-white font-sans font-medium text-lg hover:bg-[#0056CC] active:bg-[#0056CC] shadow-md hover:shadow-lg transition-all focus:ring-2 focus:ring-[#007BFF]"
           data-anim="animate__fadeInUp" data-delay="0"
           href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=thanhkhanhhoang801@gmail.com"
           rel="noopener noreferrer" target="_blank">
@@ -46,7 +45,7 @@
         </a>
 
         <!-- GitHub -->
-        <a class="group animate-booted inline-flex items-center gap-2 px-6 py-4 rounded-xl bg-white/80 backdrop-blur-md border border-[#E7E5E4] text-[#292524] font-sans font-medium text-base hover:bg-white hover:border-[#007BFF] hover:text-[#007BFF] transition-all shadow-sm hover:shadow-md"
+        <a class="contact-social group animate-booted inline-flex items-center gap-2 px-6 py-4 rounded-xl bg-white/80 backdrop-blur-md border border-[#E7E5E4] text-[#292524] font-sans font-medium text-base hover:bg-white hover:border-[#007BFF] hover:text-[#007BFF] transition-all shadow-sm hover:shadow-md"
           data-anim="animate__fadeInUp" data-delay="0.1" href="https://github.com/Khanhht801" rel="noopener noreferrer" target="_blank">
           <svg aria-hidden="true" class="w-5 h-5 text-[#292524]" fill="currentColor" viewBox="0 0 24 24">
             <path
@@ -59,7 +58,7 @@
         </a>
 
         <!-- Facebook -->
-        <a class="group animate-booted inline-flex items-center gap-2 px-6 py-4 rounded-xl bg-white/80 backdrop-blur-md border border-[#E7E5E4] text-[#292524] font-sans font-medium text-base hover:bg-white hover:border-[#007BFF] hover:text-[#007BFF] transition-all shadow-sm hover:shadow-md"
+        <a class="contact-social group animate-booted inline-flex items-center gap-2 px-6 py-4 rounded-xl bg-white/80 backdrop-blur-md border border-[#E7E5E4] text-[#292524] font-sans font-medium text-base hover:bg-white hover:border-[#007BFF] hover:text-[#007BFF] transition-all shadow-sm hover:shadow-md"
           data-anim="animate__fadeInUp" data-delay="0.2" href="https://www.facebook.com/share/1HztyqBM2J/" rel="noopener noreferrer" target="_blank">
           <svg aria-hidden="true" class="w-5 h-5 text-[#1877F2]" fill="currentColor" viewBox="0 0 24 24">
             <path
@@ -72,7 +71,7 @@
       </div>
 
       <div
-        class="pt-8 border-t border-[#E7E5E4] w-full flex flex-col sm:flex-row sm:items-center justify-between text-xs font-mono text-[#78716C] gap-2">
+        class="contact-meta pt-8 border-t border-[#E7E5E4] w-full flex flex-col sm:flex-row sm:items-center justify-between text-xs font-mono text-[#78716C] gap-2">
         <div class="flex items-center justify-center gap-2">
           <span class="w-2 h-2 rounded-full bg-[#10B981] animate-pulse"></span>
           <span class="">Đang mở nhận phỏng vấn cho các vị trí đợt 2026/2027</span>

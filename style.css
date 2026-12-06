@@ -2927,6 +2927,91 @@ article p.text-base {
   }
 }
 
+/* Contact: cool white surfaces and a warm email action. */
+.contact-section {
+  border-bottom-color: #d8e5f5;
+  background: radial-gradient(ellipse at 10% 10%, #e6f3ff, transparent 50%), #fafdff;
+}
+
+.contact-section::before,
+.contact-section::after {
+  content: '';
+  position: absolute;
+  width: clamp(20rem, 45vw, 40rem);
+  height: 17rem;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.contact-section::before {
+  top: -12rem;
+  left: -10rem;
+  background: linear-gradient(135deg, #9bd4ff, #cce7ff);
+  box-shadow: 0 1.5rem 0 #e3f1ff;
+  transform: rotate(-25deg);
+}
+
+.contact-section::after {
+  bottom: -14rem;
+  right: -8rem;
+  background: linear-gradient(120deg, var(--accent-orange-light), var(--accent-orange));
+  box-shadow: 0 -1rem 0 var(--accent-orange-soft);
+  transform: rotate(-20deg);
+}
+
+.contact-section .contact-kicker { color: #007bff; }
+.contact-kicker > span { background: #007bff; }
+.contact-kicker.caret::after { color: #007bff; }
+.contact-section .contact-title { color: #101c33; }
+
+.contact-title-accent {
+  position: relative;
+  display: inline-block;
+  color: #007bff;
+}
+
+.contact-title-accent::after {
+  content: '';
+  position: absolute;
+  bottom: -0.22em;
+  right: 0;
+  left: 50%;
+  height: 0.2em;
+  border-top: 0.09em solid var(--accent-orange);
+  border-radius: 50%;
+}
+
+.contact-title-accent::before {
+  content: '';
+  position: absolute;
+  top: -0.4em;
+  right: -0.35em;
+  width: 0.6em;
+  height: 0.6em;
+  background:
+    linear-gradient(var(--accent-orange), var(--accent-orange)) 0 0 / 4px 45% no-repeat,
+    linear-gradient(135deg, transparent 43%, var(--accent-orange) 44% 55%, transparent 56%) 50% 30% / 60% 70% no-repeat,
+    linear-gradient(var(--accent-orange), var(--accent-orange)) 100% 100% / 45% 4px no-repeat;
+  transform: rotate(12deg);
+  pointer-events: none;
+}
+
+.contact-section .contact-email {
+  background: var(--accent-orange);
+  box-shadow: 0 10px 24px rgba(255, 138, 0, 0.2);
+}
+
+.contact-section .contact-email:hover {
+  background: #ff9d24;
+  box-shadow: 0 12px 28px rgba(255, 138, 0, 0.3);
+}
+
+.contact-section .contact-email:active { background: var(--accent-orange); }
+.contact-section .contact-email:focus-visible { outline: 2px solid var(--accent-orange); outline-offset: 4px; --tw-ring-color: var(--accent-orange); }
+.contact-section .contact-social { border-color: #d8e1ef; background: rgba(255, 255, 255, 0.9); color: #101c33; }
+.contact-section .contact-social:hover { border-color: #007bff; color: #007bff; }
+.contact-section .contact-meta { border-top-color: #c4d8f1; color: #53627c; }
+
 /* Honor motion preferences for every decorative loop and smooth-scroll utility. */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto !important; }
