@@ -58,14 +58,8 @@ export default function WorkProcess() {
         <header className="work-process__heading">
           <p className="work-process__eyebrow"><ProcessIcon /> WORK PROCESS / 05</p>
           <h2 className="section-heading-title" id="work-process-title">Quy trình <span>làm việc.</span></h2>
-          <p>Từ yêu cầu ban đầu đến sản phẩm hoàn chỉnh,<br className="work-process__desktop-break" /> tôi làm việc theo từng bước rõ ràng và linh hoạt.</p>
+          <p>Từ yêu cầu ban đầu đến sản phẩm hoàn chỉnh, tôi làm việc theo từng bước rõ ràng và linh hoạt.</p>
         </header>
-
-        <nav className="work-process__progress" aria-label="Tiến trình quy trình làm việc">
-          <span className="work-process__progress-caption" aria-hidden="true">THE JOURNEY</span>
-          {steps.map((step, index) => <a key={step.title} href={`#process-step-${index + 1}`} data-process-link="" aria-label={`Bước ${index + 1}: ${step.title}`}>{String(index + 1).padStart(2, '0')}</a>)}
-          <span className="work-process__progress-line" aria-hidden="true"><i /></span>
-        </nav>
 
         <div className="work-process__stage">
           <svg className="work-process__route" aria-hidden="true" preserveAspectRatio="none">

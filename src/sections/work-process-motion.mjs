@@ -6,7 +6,6 @@ export function initWorkProcessMotion(section) {
   if (!section) return () => {};
   const stage = section.querySelector('.work-process__stage');
   const cards = [...section.querySelectorAll('.work-process__step')];
-  const links = [...section.querySelectorAll('[data-process-link]')];
   const track = section.querySelector('.work-process__route-track');
   const route = section.querySelector('.work-process__route-draw');
   const plane = section.querySelector('.work-process__plane');
@@ -65,13 +64,7 @@ export function initWorkProcessMotion(section) {
     if (closest !== active) {
       active = closest;
       cards.forEach((card, index) => card.classList.toggle('is-active', index === active));
-      links.forEach((link, index) => {
-        if (index === active) link.setAttribute('aria-current', 'step');
-        else link.removeAttribute('aria-current');
-        link.classList.toggle('is-complete', index < active);
-      });
     }
-    section.style.setProperty('--journey-progress', progress);
     route.style.strokeDashoffset = preference.matches ? '0' : `${length * (1 - progress)}`;
     if (preference.matches) return;
 
@@ -125,7 +118,7 @@ export function initWorkProcessMotion(section) {
     });
   }, { threshold: .12, rootMargin: '0px 0px -4% 0px' }) : null;
 
-  // Without both APIs, leave all content visible and retain progress navigation.
+  // Without both APIs, leave all content visible and retain active-step feedback.
   if (cardObserver && !preference.matches && typeof cards[0].animate === 'function') {
     cards.forEach((card, index) => {
       const direction = index % 2 ? 1 : -1;

@@ -3,7 +3,7 @@ import { JSDOM } from 'jsdom';
 import { initWorkProcessMotion } from '../src/sections/work-process-motion.mjs';
 
 function setup({ reduced = false, apis = true } = {}) {
-  const dom = new JSDOM(`<section><nav>${Array.from({ length: 5 }, (_, i) => `<a data-process-link href="#s${i}">${i + 1}</a>`).join('')}</nav>
+  const dom = new JSDOM(`<section>
     <div class="work-process__stage"><svg class="work-process__route"><path class="work-process__route-track"/><path class="work-process__route-draw"/></svg><span class="work-process__plane"></span>
     <ol>${Array.from({ length: 5 }, (_, i) => `<li id="s${i}" class="work-process__step" tabindex="-1"><article class="work-process__surface"><span class="work-process__sweep"></span><span class="work-process__number"></span><div class="work-process__copy"><h3>Step ${i + 1}</h3><p>Description</p><p>Output</p></div><div class="work-process__art"></div></article></li>`).join('')}</ol></div></section>`, { pretendToBeVisual: true });
   const { window } = dom;
@@ -68,7 +68,7 @@ function setup({ reduced = false, apis = true } = {}) {
   observer.callback([{ target: cards[0], isIntersecting: false }, { target: cards[0], isIntersecting: true }]);
   assert.equal(animations.length, count, 'Re-entering a card does not replay the entrance or sweep');
   env.scroll(-650);
-  assert.equal(section.querySelector('[aria-current="step"]').textContent, '3', 'Progress follows the nearest step');
+  assert.ok(cards[2].classList.contains('is-active'), 'The nearest step remains highlighted');
   const offset = Number(env.route.style.strokeDashoffset);
   assert.ok(offset > 0 && offset < 2000);
   assert.match(section.querySelector('.work-process__plane').style.transform, /translate3d/);
@@ -112,7 +112,7 @@ function setup({ reduced = false, apis = true } = {}) {
   const env = setup({ reduced: true });
   assert.equal(env.animations.length, 0, 'Reduced motion at load never hides content');
   env.enter(); env.scroll(-650);
-  assert.equal(env.section.querySelector('[aria-current="step"]').textContent, '3');
+  assert.ok(env.cards[2].classList.contains('is-active'));
   assert.equal(env.cards[0].style.getPropertyValue('--image-y'), '');
   assert.equal(env.route.style.strokeDashoffset, '0');
   env.cleanup(); env.dom.window.close();
@@ -121,7 +121,7 @@ function setup({ reduced = false, apis = true } = {}) {
   const env = setup({ apis: false });
   env.flush(); env.scroll(-650);
   assert.equal(env.animations.length, 0);
-  assert.equal(env.section.querySelector('[aria-current="step"]').textContent, '3', 'Fallback retains useful progress without animation APIs');
+  assert.ok(env.cards[2].classList.contains('is-active'), 'Fallback retains active-step feedback without animation APIs');
   env.cleanup(); env.dom.window.close();
 }
 console.log('Work Process entrances, scroll path, progress, focus, visibility, reduced-motion and cleanup checks passed.');
