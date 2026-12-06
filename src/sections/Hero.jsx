@@ -25,7 +25,7 @@ export default function Hero() {
           <span className="hero-hello-badge" aria-hidden="true">
             <span /> Xin chào!
           </span>
-          <div className="badge-glow-pulse inline-flex items-center gap-2 px-2.5 py-1 bg-[#10B981]/10 border border-[#10B981]/30 rounded-xl text-[#10B981] font-mono text-xs font-semibold">
+          <div className="hero-availability badge-glow-pulse inline-flex items-center gap-2 px-2.5 py-1 bg-[#10B981]/10 border border-[#10B981]/30 rounded-xl text-[#10B981] font-mono text-xs font-semibold">
             <span className="relative flex h-2 w-2">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#10B981] opacity-75" />
               <span className="relative inline-flex rounded-full h-2 w-2 bg-[#10B981]" />
@@ -53,9 +53,9 @@ export default function Hero() {
               </path>
             </svg>
           </a>
-          <a className="animate-booted group w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-white/80 backdrop-blur-sm border border-[#E7E5E4] text-[#292524] font-sans font-medium text-base hover:bg-white hover:border-[#007BFF] hover:text-[#007BFF] transition-all shadow-sm hover:shadow-md focus:ring-2 focus:ring-[#292524]" data-anim="animate__fadeInUp" data-delay="0.15" href="CV - Hoàng Thanh Khánh - Fullstack.pdf?v=1d70854a" target="_blank" rel="noopener noreferrer">
+          <a className="hero-cv-link animate-booted group w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-white/80 backdrop-blur-sm border border-[#E7E5E4] text-[#292524] font-sans font-medium text-base hover:bg-white hover:border-[#007BFF] hover:text-[#007BFF] transition-all shadow-sm hover:shadow-md focus:ring-2 focus:ring-[#292524]" data-anim="animate__fadeInUp" data-delay="0.15" href="CV - Hoàng Thanh Khánh - Fullstack.pdf?v=1d70854a" target="_blank" rel="noopener noreferrer">
             <span className="">Xem CV</span>
-            <svg aria-hidden="true" className="w-4 h-4 text-[#78716C] group-hover:text-[#007BFF] transition-transform group-hover:-translate-y-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <svg aria-hidden="true" className="w-4 h-4 text-[#78716C] transition-transform group-hover:-translate-y-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path d="M15 3h6v6m0-6L10 14m10-2v6a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h6" strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} />
             </svg>
           </a>

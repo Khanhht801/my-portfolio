@@ -1,3 +1,12 @@
+/* Shared orange accents complement the primary blue. */
+:root {
+  --accent-orange: #ff6b2b;
+  --accent-orange-light: #ffad4a;
+  --accent-orange-text: #b8420b;
+  --accent-orange-soft: #fff1e8;
+  --accent-orange-border: #ffc6a6;
+}
+
 /* Clean Editorial Utility Styles & Animation Tokens */
 html {
   scroll-behavior: smooth;
@@ -85,7 +94,7 @@ body.menu-open {
   left: 1rem;
   height: 2px;
   border-radius: 999px;
-  background: #007bff;
+  background: linear-gradient(90deg, var(--accent-orange), var(--accent-orange-light));
   content: '';
   transform: scaleX(0);
   transform-origin: right center;
@@ -395,7 +404,7 @@ section[id] {
   font-weight: 700;
   letter-spacing: 0.02em;
   transform: rotate(-1.5deg);
-  box-shadow: 3px 3px 0 rgba(0, 123, 255, 0.18);
+  box-shadow: 3px 3px 0 var(--accent-orange-border);
 }
 
 .hero-hello-badge span {
@@ -419,7 +428,7 @@ section[id] {
   left: 0;
   height: 0.12em;
   border-radius: 999px;
-  background: #007bff;
+  background: linear-gradient(90deg, var(--accent-orange), var(--accent-orange-light));
   transform: rotate(-1deg);
   opacity: 0.8;
 }
@@ -438,9 +447,23 @@ section[id] {
   position: absolute;
   inset: 9% -3% 1% 8%;
   z-index: 0;
-  border: 2px solid rgba(0, 123, 255, 0.32);
+  border: 2px solid var(--accent-orange-border);
+  border-right-color: var(--accent-orange);
+  border-bottom-color: var(--accent-orange);
   border-radius: 48% 52% 44% 56% / 55% 46% 54% 45%;
   transform: rotate(8deg);
+}
+
+.hero-portrait-ring::after {
+  content: '';
+  position: absolute;
+  top: 15%;
+  right: 10%;
+  width: 0.8rem;
+  height: 0.8rem;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: var(--accent-orange);
 }
 
 .hero-portrait-spark {
@@ -449,9 +472,9 @@ section[id] {
   left: -9%;
   z-index: 15;
   width: 2rem;
-  color: #007bff;
+  color: var(--accent-orange);
   transform: rotate(-12deg);
-  filter: drop-shadow(0 6px 10px rgba(0, 123, 255, 0.2));
+  filter: drop-shadow(0 6px 10px rgba(255, 107, 43, 0.2));
 }
 
 .hero-floating-badge {
@@ -492,8 +515,8 @@ section[id] {
   height: 0.5rem;
   flex: 0 0 auto;
   border-radius: 999px;
-  background: #86efac;
-  box-shadow: 0 0 0 4px rgba(134, 239, 172, 0.2);
+  background: var(--accent-orange);
+  box-shadow: 0 0 0 4px rgba(255, 198, 166, 0.4);
 }
 
 .hero-skill-strip {
@@ -504,6 +527,20 @@ section[id] {
   box-shadow: 0 -10px 30px rgba(0, 123, 255, 0.2);
   color: #fff;
 }
+
+.hero-skill-strip::before,
+.hero-skill-strip::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  width: clamp(2rem, 5.5vw, 4rem);
+  height: 0.3rem;
+  border-radius: 999px;
+  background: var(--accent-orange);
+}
+
+.hero-skill-strip::before { left: 3.5%; }
+.hero-skill-strip::after { right: 3.5%; }
 
 .hero-skill-strip__inner {
   display: flex;
@@ -527,7 +564,44 @@ section[id] {
   flex: 0 0 auto;
   background: #fff;
   transform: rotate(45deg);
-  box-shadow: 0 0 14px rgba(255, 255, 255, 0.7);
+  border: 1.5px solid var(--accent-orange);
+  box-shadow: 0 0 14px rgba(255, 107, 43, 0.65);
+}
+
+.hero-availability {
+  color: var(--accent-orange-text);
+  background: var(--accent-orange-soft);
+  border-color: var(--accent-orange-border);
+}
+
+.hero-availability > span > span {
+  background: var(--accent-orange);
+}
+
+.hero-cv-link {
+  color: var(--accent-orange-text);
+  border-color: var(--accent-orange);
+  box-shadow: 0 5px 14px rgba(255, 107, 43, 0.12);
+}
+
+.hero-cv-link svg { color: inherit; }
+
+.hero-cv-link:hover {
+  color: var(--accent-orange-text);
+  border-color: var(--accent-orange-text);
+  background: var(--accent-orange-soft);
+  box-shadow: 0 7px 18px rgba(255, 107, 43, 0.2);
+}
+
+.hero-cv-link:hover svg { color: inherit; }
+
+.hero-cv-link:focus-visible {
+  outline: 2px solid var(--accent-orange-text);
+  outline-offset: 3px;
+}
+
+.hero-section .animated-text-gradient {
+  background-image: linear-gradient(135deg, #c44810 0%, var(--accent-orange) 50%, #c44810 100%);
 }
 
 /* Ở desktop, cho vùng nội dung chiếm trọn chiều cao khả dụng để cột ảnh có
@@ -1964,10 +2038,10 @@ a.case-button--primary:hover { background: #0056cc; box-shadow: 0 14px 25px rgba
 /* Glow pulse on availability badge */
 @keyframes softGlow {
   0%, 100% {
-    box-shadow: 0 0 0 0 rgba(40, 167, 69, 0.35);
+    box-shadow: 0 0 0 0 rgba(255, 107, 43, 0.25);
   }
   50% {
-    box-shadow: 0 0 0 6px rgba(40, 167, 69, 0);
+    box-shadow: 0 0 0 6px rgba(255, 107, 43, 0);
   }
 }
 .badge-glow-pulse {
