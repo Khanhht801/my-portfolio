@@ -28,3 +28,15 @@ export const sweep = () => ({
   frames: [{ transform: 'translateX(-160%) skewX(-24deg)', opacity: 0 }, { opacity: .65, offset: .35 }, { transform: 'translateX(220%) skewX(-24deg)', opacity: 0 }],
   options: { duration: 1150, delay: 200, easing: 'ease-in-out' },
 });
+
+// Light horizontal slide for labels and rows. Compositor-only (opacity/transform).
+export const slideIn = (direction = -1, order = 0) => ({
+  frames: [{ opacity: 0, transform: `translate3d(${direction * 28}px,0,0)` }, { opacity: 1, transform: 'none' }],
+  options: { duration: 700, delay: order * 80, easing: ease, fill: 'backwards' },
+});
+
+// Small pop for chips, badges and list items.
+export const scaleIn = (order = 0) => ({
+  frames: [{ opacity: 0, transform: 'translateY(10px) scale(.92)' }, { opacity: 1, transform: 'none' }],
+  options: { duration: 600, delay: order * 70, easing: 'cubic-bezier(.3,1.3,.5,1)', fill: 'backwards' },
+});
