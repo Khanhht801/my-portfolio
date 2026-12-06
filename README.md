@@ -1,5 +1,5 @@
 <!-- Profile: Khanhht801. Maintenance: docs/GITHUB-PROFILE.md -->
-<a href="https://khanhht.tech"><img src="assets/profile/banner.png" alt="Hoàng Thanh Khánh — Fullstack Developer. Không chỉ viết code. Tôi xây trải nghiệm. Banner nền kem, chữ xanh dương, điểm nhấn cam và chân dung từ portfolio khanhht.tech." width="100%"></a>
+<a href="https://khanhht.tech"><img src="https://raw.githubusercontent.com/Khanhht801/Khanhht801/ee7ddb6755f9ce9463b6a9eb8a5a15f3fa3dca7b/assets/profile/banner.png" alt="Hoàng Thanh Khánh — Fullstack Developer. Không chỉ viết code. Tôi xây trải nghiệm. Banner nền kem, chữ xanh dương, điểm nhấn cam và chân dung từ portfolio khanhht.tech." width="100%"></a>
 
 <!-- Dùng làm README cho repo profile Khanhht801/Khanhht801 -->
 
@@ -41,7 +41,7 @@ Mình thích biến một yêu cầu mơ hồ thành sản phẩm dễ dùng: **
 
 <div align="center">
 
-<img src="https://khanhht.tech/profile/values.svg" alt="Chủ động · Chỉn chu · Thực tế" width="100%" />
+<strong>Chủ động · Chỉn chu · Thực tế</strong>
 
 </div>
 
@@ -115,7 +115,7 @@ Mình thích biến một yêu cầu mơ hồ thành sản phẩm dễ dùng: **
 
 *Bạn đang tuyển thực tập sinh, Junior Fullstack hoặc cần trao đổi về dự án web?*
 
-<a href="mailto:thanhkhanhhoang801@gmail.com"><img src="https://khanhht.tech/profile/contact.svg" alt="Gửi email cho Hoàng Thanh Khánh" width="100%" /></a>
+<a href="mailto:thanhkhanhhoang801@gmail.com"><strong>Gửi email cho Hoàng Thanh Khánh →</strong></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:93C5FD,50:3B9BFF,100:007BFF&height=120&section=footer" alt="" width="100%" />
 
