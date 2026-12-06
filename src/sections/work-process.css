@@ -20,7 +20,7 @@
 .work-process__spark { position: absolute; width: 18px; height: 18px; border: 3px solid #ffab35; border-radius: 4px; transform: rotate(25deg); animation: process-spark-drift 11s ease-in-out infinite alternate; }
 .work-process__spark--one { top: 18%; left: 5%; }
 .work-process__spark--two { top: 65%; right: 4%; width: 12px; height: 12px; animation-delay: -4s; }
-.work-process__inner { max-width: 1440px; margin-inline: auto; }
+.work-process__inner { max-width: 76rem; margin-inline: auto; }
 .work-process__heading { margin-bottom: 3rem; text-align: center; }
 .work-process__eyebrow { display: flex; align-items: center; justify-content: center; gap: .6rem; margin: 0 0 1rem; color: var(--process-blue); font: 700 .8rem/1.5 'JetBrains Mono', monospace; letter-spacing: .04em; }
 .work-process__eyebrow::before, .work-process__eyebrow::after { content: ''; width: 2.5rem; height: 1px; background: currentColor; }
