@@ -380,6 +380,22 @@ section[id] {
   transform: translateY(calc(0.5rem - 24px));
 }
 
+.hero-portrait-stage::before {
+  content: '';
+  position: absolute;
+  z-index: 11;
+  left: -12%;
+  bottom: 9%;
+  width: 112%;
+  height: 34%;
+  border: 3px solid transparent;
+  border-left-color: var(--accent-orange);
+  border-bottom-color: var(--accent-orange);
+  border-radius: 50%;
+  transform: rotate(16deg);
+  pointer-events: none;
+}
+
 .hero-description {
   text-align: justify;
 }
