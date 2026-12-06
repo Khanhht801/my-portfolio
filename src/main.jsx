@@ -1,5 +1,6 @@
 import React from 'react';
 import { createRoot, hydrateRoot } from 'react-dom/client';
+import '../tailwind.css';
 import '../style.css';
 import '../about.css';
 import '../experience.css';

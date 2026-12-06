@@ -985,7 +985,7 @@ section[id] {
 
 .project-tile:hover .project-tile__media img { transform: scale(1.035); }
 
-.project-tile__media img[src="image/futurelearn.png"] {
+.project-tile__media img[src="image/futurelearn.webp"] {
   position: relative;
   top: -12px;
   height: calc(100% + 12px);

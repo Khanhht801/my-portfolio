@@ -47,7 +47,7 @@ export default function Experience() {
                 </ul>
               </div>
               <figure className="journey-card__media">
-                <img src="image/kn1.jpg" alt="Không gian văn phòng đại diện cho công việc quản lý website" width={1000} height={750} loading="lazy" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/logo.jpg') event.currentTarget.src = 'image/logo.jpg'; }} />
+                <img src="image/kn1.webp" alt="Không gian văn phòng đại diện cho công việc quản lý website" width={1000} height={750} loading="lazy" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/logo.webp') event.currentTarget.src = 'image/logo.webp'; }} />
                 <figcaption><span />Website operations</figcaption>
               </figure>
             </div>
@@ -81,7 +81,7 @@ export default function Experience() {
                 </ul>
               </div>
               <figure className="journey-card__media">
-                <img src="image/futurelearn.png" alt="Giao diện nền tảng học tập FutureLearn" width={1000} height={750} loading="lazy" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/logo.jpg') event.currentTarget.src = 'image/logo.jpg'; }} />
+                <img src="image/futurelearn.webp" alt="Giao diện nền tảng học tập FutureLearn" width={1000} height={750} loading="lazy" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/logo.webp') event.currentTarget.src = 'image/logo.webp'; }} />
                 <figcaption><span />FUTURELEARN</figcaption>
               </figure>
             </div>
@@ -114,7 +114,7 @@ export default function Experience() {
                 </ul>
               </div>
               <figure className="journey-card__media">
-                <img src="image/kn3.jpg" alt="Sinh viên học tập đại diện cho hành trình học thuật" width={1000} height={750} loading="lazy" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/logo.jpg') event.currentTarget.src = 'image/logo.jpg'; }} />
+                <img src="image/kn3.webp" alt="Sinh viên học tập đại diện cho hành trình học thuật" width={1000} height={750} loading="lazy" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/logo.webp') event.currentTarget.src = 'image/logo.webp'; }} />
                 <figcaption><span />Academic journey</figcaption>
               </figure>
             </div>

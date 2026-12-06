@@ -19,10 +19,11 @@ assert.doesNotMatch(
   /<script[^>]+auto-reload\.js/,
   'The development-only auto-reload client must not be shipped to GitHub Pages.',
 );
+assert.doesNotMatch(index, /<link[^>]+tailwind\.css/, 'Tailwind must be imported by the Vite entry, not a separate <link> that can fail alone.');
 assert.match(
-  index,
-  /href="tailwind\.css\?v=[^"]+"/,
-  'Compiled Tailwind CSS must be linked with a cache-busting version.',
+  readFileSync(new URL('../src/main.jsx', import.meta.url), 'utf8'),
+  /import '\.\.\/tailwind\.css';\s*import '\.\.\/style\.css';/,
+  'Compiled Tailwind CSS must load before the custom styles.',
 );
 assert.match(index, /src="\.\/src\/main\.jsx"/, 'The React entry must be loaded.');
 assert.match(app, /useLayoutEffect\(\(\) => \{\s*initApp\(\);\s*return initPageMotion\(\);/, 'Interactions and shared page motion must initialize after React renders.');

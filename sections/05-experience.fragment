@@ -45,9 +45,9 @@
                 </ul>
               </div>
               <figure class="journey-card__media">
-                <img src="image/kn1.jpg"
+                <img src="image/kn1.webp"
                   alt="Không gian văn phòng đại diện cho công việc quản lý website" width="1000" height="750" loading="lazy"
-                  onerror="this.onerror=null;this.src='image/logo.jpg';">
+                  onerror="this.onerror=null;this.src='image/logo.webp';">
                 <figcaption><span></span>Website operations</figcaption>
               </figure>
             </div>
@@ -83,9 +83,9 @@
                 </ul>
               </div>
               <figure class="journey-card__media">
-                <img src="image/futurelearn.png"
+                <img src="image/futurelearn.webp"
                   alt="Giao diện nền tảng học tập FutureLearn" width="1000" height="750" loading="lazy"
-                  onerror="this.onerror=null;this.src='image/logo.jpg';">
+                  onerror="this.onerror=null;this.src='image/logo.webp';">
                 <figcaption><span></span>FUTURELEARN</figcaption>
               </figure>
             </div>
@@ -120,9 +120,9 @@
                 </ul>
               </div>
               <figure class="journey-card__media">
-                <img src="image/kn3.jpg"
+                <img src="image/kn3.webp"
                   alt="Sinh viên học tập đại diện cho hành trình học thuật" width="1000" height="750" loading="lazy"
-                  onerror="this.onerror=null;this.src='image/logo.jpg';">
+                  onerror="this.onerror=null;this.src='image/logo.webp';">
                 <figcaption><span></span>Academic journey</figcaption>
               </figure>
             </div>
