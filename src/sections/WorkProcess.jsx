@@ -1,4 +1,5 @@
-import React from 'react';
+import React, { useLayoutEffect, useRef } from 'react';
+import { initWorkProcessMotion } from './work-process-motion.mjs';
 import './work-process.css';
 
 const steps = [
@@ -40,9 +41,19 @@ function ProcessIcon({ type = 'layers' }) {
 }
 
 export default function WorkProcess() {
+  const sectionRef = useRef(null);
+  useLayoutEffect(() => initWorkProcessMotion(sectionRef.current), []);
   return (
-    <section className="work-process" id="work-process" aria-labelledby="work-process-title">
+    <section ref={sectionRef} className="work-process" id="work-process" aria-labelledby="work-process-title">
       <div className="work-process__wash" aria-hidden="true" />
+      <div className="work-process__ambience" aria-hidden="true">
+        <i className="work-process__orb work-process__orb--one" />
+        <i className="work-process__orb work-process__orb--two" />
+        <i className="work-process__orb work-process__orb--three" />
+        <svg className="work-process__waves" viewBox="0 0 1200 1800" preserveAspectRatio="none"><path d="M-100 60C650 300-300 540 300 850S1400 1200 800 1800" /><path d="M-140 95C610 335-340 575 260 885S1360 1235 760 1835" /></svg>
+        <i className="work-process__spark work-process__spark--one" />
+        <i className="work-process__spark work-process__spark--two" />
+      </div>
       <div className="work-process__inner">
         <header className="work-process__heading">
           <p className="work-process__eyebrow"><ProcessIcon /> WORK PROCESS / 05</p>
@@ -50,22 +61,48 @@ export default function WorkProcess() {
           <p>Từ yêu cầu ban đầu đến sản phẩm hoàn chỉnh,<br className="work-process__desktop-break" /> tôi làm việc theo từng bước rõ ràng và linh hoạt.</p>
         </header>
 
-        <ol className="work-process__steps" aria-label="Năm bước từ tiếp nhận yêu cầu đến bàn giao">
+        <nav className="work-process__progress" aria-label="Tiến trình quy trình làm việc">
+          <span className="work-process__progress-caption" aria-hidden="true">THE JOURNEY</span>
+          {steps.map((step, index) => <a key={step.title} href={`#process-step-${index + 1}`} data-process-link="" aria-label={`Bước ${index + 1}: ${step.title}`}>{String(index + 1).padStart(2, '0')}</a>)}
+          <span className="work-process__progress-line" aria-hidden="true"><i /></span>
+        </nav>
+
+        <div className="work-process__stage">
+          <svg className="work-process__route" aria-hidden="true" preserveAspectRatio="none">
+            <path className="work-process__route-track" />
+            <path className="work-process__route-draw" />
+          </svg>
+          <span className="work-process__plane" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M4 22 44 5 29 44l-8-16Z" fill="#ffad28" /><path d="m4 22 17 6L44 5Z" fill="#ffd477" /><path d="m21 28 8 16 1-25L44 5Z" fill="#ff8a00" /><path d="m21 28 9-9L44 5" fill="none" stroke="#fff1c9" strokeWidth="1.5" /></svg>
+          </span>
+          <ol className="work-process__steps" aria-label="Năm bước từ tiếp nhận yêu cầu đến bàn giao">
           {steps.map((step, index) => (
-            <li className={`work-process__step${index === 2 ? ' work-process__step--featured' : ''}`} key={step.title}>
+            <li id={`process-step-${index + 1}`} tabIndex={-1} className={`work-process__step${index === 2 ? ' work-process__step--featured' : ''}`} key={step.title}>
               <span className="work-process__node" aria-hidden="true" />
+              <div className="work-process__card-motion">
+              <article className="work-process__surface" aria-labelledby={`process-title-${index + 1}`}>
+              <span className="work-process__sweep-window" aria-hidden="true"><span className="work-process__sweep" /></span>
               <span className="work-process__number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
               <div className="work-process__copy">
-                <h3>{step.title}</h3>
+                <p className="work-process__chapter" aria-hidden="true">{['DISCOVER', 'EXPLORE', 'CREATE', 'REFINE', 'DELIVER'][index]} / 0{index + 1}</p>
+                <h3 id={`process-title-${index + 1}`}>{step.title}</h3>
                 <p>{step.description}</p>
                 <p className="work-process__output"><ProcessIcon type="output" /><span><strong>Đầu ra:</strong> {step.output}</span></p>
               </div>
-              <div className="work-process__art" aria-hidden="true">
-                <img src="image/work-process/illustrations.webp" alt="" width="2172" height="724" loading="lazy" decoding="async" style={{ '--art-index': index }} />
+              <div className="work-process__art-drift" aria-hidden="true">
+                <div className="work-process__art">
+                  <div className="work-process__art-float">
+                    <div className="work-process__sprite"><img src="image/work-process/illustrations.webp" alt="" width="2172" height="724" loading="lazy" decoding="async" style={{ '--art-index': index }} /></div>
+                    <span className="work-process__art-orbit" />
+                  </div>
+                </div>
+              </div>
+              </article>
               </div>
             </li>
           ))}
-        </ol>
+          </ol>
+        </div>
 
         <div className="work-process__note">
           <span className="work-process__note-icon"><ProcessIcon type="check" /></span>
