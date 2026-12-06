@@ -42,7 +42,7 @@
 .work-process__step:last-child { margin-bottom: 0; }
 .work-process__step:focus-visible { outline: 2px solid #0056cc; outline-offset: 8px; border-radius: 2rem; }
 .work-process__card-motion { perspective: 1100px; transform: translate3d(0, var(--card-y, 0px), 0) rotateX(var(--card-tilt, 0deg)); }
-.work-process__surface { position: relative; isolation: isolate; display: grid; grid-template-columns: 4.5rem minmax(0, 1.15fr) minmax(260px, .9fr); align-items: center; gap: clamp(1.5rem, 3vw, 3rem); min-height: clamp(460px, 70svh, 760px); padding: clamp(2rem, 4vw, 4rem); border: 1px solid #ffffffed; border-radius: 2.5rem; background: linear-gradient(125deg, #ffffffdf, #f4f8ffd9 50%, #d7e9ffb3); box-shadow: 0 20px 45px -16px #3c6dad40, inset 0 1px 0 #fff, inset 0 -1px 0 #a5c8ff66; }
+.work-process__surface { position: relative; isolation: isolate; display: grid; grid-template-columns: 4.5rem minmax(0, 1.15fr) minmax(260px, .9fr); align-items: center; gap: clamp(1.5rem, 3vw, 3rem); min-height: clamp(260px, calc(70svh - 200px), 560px); padding: clamp(1.5rem, 2vw, 2rem); border: 1px solid #ffffffed; border-radius: 2.5rem; background: linear-gradient(125deg, #ffffffdf, #f4f8ffd9 50%, #d7e9ffb3); box-shadow: 0 20px 45px -16px #3c6dad40, inset 0 1px 0 #fff, inset 0 -1px 0 #a5c8ff66; }
 .work-process__surface::before { content: ''; position: absolute; z-index: -1; inset: 9px -7px -9px 9px; border: 1px solid #ffffffa6; border-radius: inherit; background: linear-gradient(115deg, #fff4, #bddcff35); }
 .work-process__surface::after { content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; box-shadow: inset 1px 1px 0 #fff, inset -1px -1px 0 #a6cfff66; }
 .work-process__step:nth-child(even) .work-process__surface { grid-template-columns: 4.5rem minmax(260px, .9fr) minmax(0, 1.15fr); }
@@ -64,7 +64,7 @@
 .work-process__checks li::before { content: ''; position: absolute; left: 0; top: .65em; width: .4rem; height: .4rem; border-radius: 50%; background: #e68b12; }
 .work-process__output { display: flex; align-items: center; gap: .55rem; width: fit-content; max-width: 100%; margin: 1rem 0 0; padding: .5rem .85rem; border: 1px solid #fff; border-radius: 1.5rem; background: #ffffffb3; box-shadow: 0 3px 10px #4164a510; font-size: .8rem; line-height: 1.6; }
 .work-process__output svg { color: #bc6500; width: 1.15rem; height: 1.15rem; }
-.work-process__art-drift { position: relative; width: 100%; max-width: 420px; justify-self: center; perspective: 700px; transform: translate3d(0, var(--image-y, 0px), 0); }
+.work-process__art-drift { position: relative; width: 100%; max-width: 290px; justify-self: center; perspective: 700px; transform: translate3d(0, var(--image-y, 0px), 0); }
 .work-process__art-drift::before { content: ''; position: absolute; inset: 8% -8% 5%; z-index: -1; border-radius: 50%; background: radial-gradient(ellipse, #b5d8ff88, #fff3 55%, transparent 72%); }
 .work-process__art { position: relative; height: auto; aspect-ratio: .9; pointer-events: none; }
 .work-process svg.work-process__scene-lines { position: absolute; top: 2%; left: -6%; width: 112%; height: auto; stroke: #699fe74d; stroke-width: 1; pointer-events: none; }
@@ -91,7 +91,7 @@
 @keyframes process-spark-drift { from { transform: translateY(0) rotate(25deg); } to { transform: translateY(-24px) rotate(75deg); } }
 @keyframes process-wave-breathe { from { transform: translateX(-8px) scaleX(.99); } to { transform: translateX(8px) scaleX(1.02); } }
 @media (max-width: 1100px) and (min-width: 768px) {
-  .work-process__surface, .work-process__step:nth-child(even) .work-process__surface { grid-template-columns: 3rem minmax(0, 1fr) minmax(190px, .8fr); padding: 2rem 1.5rem; gap: 1.25rem; min-height: clamp(440px, 70svh, 680px); }
+  .work-process__surface, .work-process__step:nth-child(even) .work-process__surface { grid-template-columns: 3rem minmax(0, 1fr) minmax(190px, .8fr); padding: 1.5rem; gap: 1.25rem; min-height: clamp(240px, calc(70svh - 200px), 480px); }
   .work-process__step:nth-child(even) .work-process__surface { grid-template-columns: 3rem minmax(190px, .8fr) minmax(0, 1fr); }
   .work-process__copy h3 { font-size: clamp(1.6rem, 3vw, 2rem); }
   .work-process__number { width: 3rem; height: 3rem; }
