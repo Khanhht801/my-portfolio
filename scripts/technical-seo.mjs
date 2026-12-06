@@ -14,6 +14,9 @@ const portfolioProfile = {
   alternateName: 'Khanhht',
   image: '/image/optimized/hero-840.webp',
   sameAs: ['https://github.com/Khanhht801'],
+  // Both values are stated in the visible Hero/Capabilities copy.
+  jobTitle: 'Fullstack Developer',
+  knowsAbout: ['React', 'Next.js', 'PHP', 'Python', 'MySQL'],
 };
 
 // The only document is the portfolio home page; its cover is also the fallback.
@@ -92,6 +95,8 @@ function pageHtml(html, canonical, image = defaultShareImage, profile) {
         alternateName: profile.alternateName,
         url: canonical,
         image: new URL(profile.image, canonical).href,
+        jobTitle: profile.jobTitle,
+        knowsAbout: profile.knowsAbout,
         sameAs: profile.sameAs,
       },
     };
@@ -101,6 +106,31 @@ function pageHtml(html, canonical, image = defaultShareImage, profile) {
   }
   return clean.replace('</head>', `${tags.join('\n    ')}\n  </head>`);
 }
+
+// GitHub Pages serves /404.html with HTTP 404 for unknown URLs. Self-contained
+// (inline CSS, absolute links) so it renders correctly at any depth, and noindex.
+const notFoundPage = `<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, follow" />
+    <title>Không tìm thấy trang | Hoàng Thanh Khánh</title>
+    <style>
+      body{margin:0;min-height:100vh;display:grid;place-items:center;background:#FFFBF5;color:#292524;font-family:system-ui,sans-serif;text-align:center}
+      h1{font-size:2rem;margin:0 0 .5rem}p{margin:0 0 1.5rem;color:#44403C}
+      a{display:inline-block;padding:.75rem 1.5rem;border-radius:.75rem;background:#007BFF;color:#fff;text-decoration:none;font-weight:600}
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>404 — Không tìm thấy trang</h1>
+      <p>Trang bạn tìm không tồn tại hoặc đã được di chuyển.</p>
+      <a href="/">Về trang chủ</a>
+    </main>
+  </body>
+</html>
+`;
 
 function crawlFiles(urls, origin) {
   return {
@@ -139,6 +169,7 @@ export function technicalSeo({ command, mode }) {
       for (const [fileName, source] of Object.entries(crawlFiles(urls, origin))) {
         this.emitFile({ type: 'asset', fileName, source });
       }
+      this.emitFile({ type: 'asset', fileName: '404.html', source: notFoundPage });
       // Preview artifacts must not bind the production custom domain.
       if (indexable) this.emitFile({ type: 'asset', fileName: 'CNAME', source: `${domain}\n` });
     },
