@@ -69,6 +69,18 @@ export default function Hero() {
             <div className="relative aspect-[3/4] overflow-visible bg-transparent">
               <div className="hero-portrait-blob" aria-hidden="true" />
               <div className="hero-portrait-ring" aria-hidden="true" />
+              <svg className="hero-portrait-swoosh" aria-hidden="true" viewBox="0 0 600 240" fill="none" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="hero-swoosh-orange" x1="0%" y1="0%" x2="100%" y2="65%">
+                    <stop offset="0%" stopColor="currentColor" stopOpacity="0" />
+                    <stop offset="12%" stopColor="currentColor" />
+                    <stop offset="38%" stopColor="currentColor" />
+                    <stop offset="76%" stopColor="currentColor" stopOpacity="0.25" />
+                    <stop offset="100%" stopColor="currentColor" stopOpacity="0" />
+                  </linearGradient>
+                </defs>
+                <path d="M55 10C-25 100 80 210 305 225C405 234 480 220 565 188" stroke="url(#hero-swoosh-orange)" strokeWidth="3" strokeLinecap="round" vectorEffect="non-scaling-stroke" />
+              </svg>
               <svg className="hero-portrait-spark" aria-hidden="true" viewBox="0 0 48 48" fill="none">
                 <path d="M24 2c1.4 13.7 8.3 20.6 22 22-13.7 1.4-20.6 8.3-22 22C22.6 32.3 15.7 25.4 2 24 15.7 22.6 22.6 15.7 24 2Z" fill="currentColor" />
               </svg>
