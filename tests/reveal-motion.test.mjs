@@ -20,8 +20,9 @@ class Observer {
   disconnect() { this.disconnected = true; }
 }
 window.IntersectionObserver = globalThis.IntersectionObserver = Observer;
-let motionChange;
-const reducedMotion = { matches: false, addEventListener(type, listener) { motionChange = listener; }, removeEventListener() {} };
+const motionListeners = new Set();
+const motionChange = event => motionListeners.forEach(listener => listener(event));
+const reducedMotion = { matches: false, addEventListener(type, listener) { motionListeners.add(listener); }, removeEventListener(type, listener) { motionListeners.delete(listener); } };
 window.matchMedia = query => query.includes('reduced-motion') ? reducedMotion : { matches: false, addEventListener() {}, removeEventListener() {} };
 window.HTMLElement.prototype.getAnimations = () => [];
 const animations = new Map();

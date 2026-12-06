@@ -1,5 +1,7 @@
 import { useLayoutEffect } from 'react';
 import { initApp } from '../script.js';
+import { initPageMotion } from './motion/page.mjs';
+import './motion/ambient.css';
 import Navbar from './sections/Navbar.jsx';
 import Hero from './sections/Hero.jsx';
 import Work from './sections/Work.jsx';
@@ -12,7 +14,10 @@ import Contact from './sections/Contact.jsx';
 import Footer from './sections/Footer.jsx';
 
 export default function App() {
-  useLayoutEffect(() => { initApp(); }, []);
+  useLayoutEffect(() => {
+    initApp();
+    return initPageMotion();
+  }, []);
   return (
     <>
       <div aria-hidden="true" id="scroll-progress" />
