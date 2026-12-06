@@ -27,6 +27,7 @@ Sau khi chép, mở **Actions → Refresh GitHub profile analytics → Run workf
 - README dùng `<picture>` để chọn hình theo theme, Markdown cho nội dung và `<details>` để thu gọn thống kê phụ. Không có CSS hoặc JavaScript tùy chỉnh trong README.
 - Typing animation chạy một lượt; người bật reduced motion nhận `intro-static.svg`. Nội dung tương đương vẫn có ở alt text và phần giới thiệu. Không thêm snake vì animation này ít bổ sung thông tin cho định hướng tối giản hiện tại.
 - Typing dùng triết lý tiếng Việt trên portfolio: “Học điều mới. Làm điều tốt. Tạo điều khác biệt.” Slogan “Không chỉ viết code. Tôi xây trải nghiệm.” nằm trên banner, không lặp thêm ngay dưới ảnh.
+- README hiện dùng `assets/profile/intro-typing.svg` thay dịch vụ Typing SVG bên ngoài: bốn câu, mỗi câu năm giây, chạy một lượt rồi giữ câu cuối. SVG dùng SMIL, không JavaScript/CSS/font ngoài. Khi chỉnh câu trong SVG, cập nhật cả alt text; người bật reduced motion nhận `intro-static.svg`. Khi xuất bản, chép cả hai SVG sang repository profile. URL banner đang trỏ cố định tới phiên bản đã tạo; khi đổi banner, cập nhật URL theo commit chứa ảnh mới.
 
 ## Cập nhật thống kê
 

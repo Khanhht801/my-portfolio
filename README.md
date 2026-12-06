@@ -7,7 +7,10 @@
 
 
 <a href="https://khanhht.tech">
-  <img src="https://readme-typing-svg.demolab.com?font=Be+Vietnam+Pro&weight=600&size=20&pause=1400&color=007BFF&center=true&vCenter=true&width=620&height=40&lines=Học+điều+mới.+Làm+điều+tốt.+Tạo+điều+khác+biệt.;Sinh+viên+Tin+học+ứng+dụng+%F0%9F%8E%93+Cao+đẳng+Lạng+Sơn;Từ+ý+tưởng+đến+sản+phẩm+web+hoàn+chỉnh;Sẵn+sàng+nhận+việc+thực+tập+%2F+Junior+Fullstack" alt="Typing SVG" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Khanhht801/Khanhht801/main/assets/profile/intro-static.svg?v=vi-1">
+    <img src="https://raw.githubusercontent.com/Khanhht801/Khanhht801/main/assets/profile/intro-typing.svg" alt="Học điều mới. Làm điều tốt. Tạo điều khác biệt. Tin học ứng dụng · Cao đẳng Lạng Sơn. Sẵn sàng thực tập / Junior Fullstack." width="760" height="52" />
+  </picture>
 </a>
 
 <br /><br />

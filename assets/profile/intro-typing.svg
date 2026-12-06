@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="52" viewBox="0 0 760 52" role="img" aria-labelledby="title desc">
+  <title id="title">Hoàng Thanh Khánh · Fullstack Developer</title>
+  <desc id="desc">Học điều mới. Làm điều tốt. Tạo điều khác biệt. / Tin học ứng dụng · Cao đẳng Lạng Sơn / Từ ý tưởng đến sản phẩm web hoàn chỉnh / Sẵn sàng thực tập / Junior Fullstack. Hiệu ứng chạy một lượt trong 20 giây.</desc>
+  <!-- Four five-second phrases; final phrase remains visible. No scripts, CSS or external fonts. -->
+  <g font-family="Consolas, DejaVu Sans Mono, monospace" font-size="20" font-weight="600" fill="#3984D6">
+  <g opacity="1">
+    <animate attributeName="opacity" values="1;0;0" keyTimes="0;0.25;1" calcMode="discrete" dur="20s" fill="freeze"/>
+    <clipPath id="line-0"><rect x="116.8" y="0" width="0" height="52"><animate attributeName="width" values="0.0;526.4;526.4;0.0;0.0" keyTimes="0;0.15;0.225;0.249;1" dur="20s" fill="freeze"/></rect></clipPath>
+    <text x="116.8" y="33" clip-path="url(#line-0)" textLength="526.4" lengthAdjust="spacing">Học điều mới. Làm điều tốt. Tạo điều khác biệt.</text>
+    <rect x="116.8" y="14" width="2" height="24" rx="1"><animate attributeName="x" values="116.8;643.2;643.2;116.8;116.8" keyTimes="0;0.15;0.225;0.249;1" dur="20s" fill="freeze"/><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="20" fill="freeze"/></rect>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.25;0.5;1" calcMode="discrete" dur="20s" fill="freeze"/>
+    <clipPath id="line-1"><rect x="178.4" y="0" width="0" height="52"><animate attributeName="width" values="0.0;0.0;403.2;403.2;0.0;0.0" keyTimes="0;0.25;0.4;0.475;0.499;1" dur="20s" fill="freeze"/></rect></clipPath>
+    <text x="178.4" y="33" clip-path="url(#line-1)" textLength="403.2" lengthAdjust="spacing">Tin học ứng dụng · Cao đẳng Lạng Sơn</text>
+    <rect x="178.4" y="14" width="2" height="24" rx="1"><animate attributeName="x" values="178.4;178.4;581.6;581.6;178.4;178.4" keyTimes="0;0.25;0.4;0.475;0.499;1" dur="20s" fill="freeze"/><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="20" fill="freeze"/></rect>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.5;0.75;1" calcMode="discrete" dur="20s" fill="freeze"/>
+    <clipPath id="line-2"><rect x="167.2" y="0" width="0" height="52"><animate attributeName="width" values="0.0;0.0;425.6;425.6;0.0;0.0" keyTimes="0;0.5;0.65;0.725;0.749;1" dur="20s" fill="freeze"/></rect></clipPath>
+    <text x="167.2" y="33" clip-path="url(#line-2)" textLength="425.6" lengthAdjust="spacing">Từ ý tưởng đến sản phẩm web hoàn chỉnh</text>
+    <rect x="167.2" y="14" width="2" height="24" rx="1"><animate attributeName="x" values="167.2;167.2;592.8;592.8;167.2;167.2" keyTimes="0;0.5;0.65;0.725;0.749;1" dur="20s" fill="freeze"/><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="20" fill="freeze"/></rect>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1;1" keyTimes="0;0.75;1" calcMode="discrete" dur="20s" fill="freeze"/>
+    <clipPath id="line-3"><rect x="178.4" y="0" width="0" height="52"><animate attributeName="width" values="0.0;0.0;403.2;403.2" keyTimes="0;0.75;0.9;1" dur="20s" fill="freeze"/></rect></clipPath>
+    <text x="178.4" y="33" clip-path="url(#line-3)" textLength="403.2" lengthAdjust="spacing">Sẵn sàng thực tập / Junior Fullstack</text>
+    <rect x="178.4" y="14" width="2" height="24" rx="1"><animate attributeName="x" values="178.4;178.4;581.6;581.6" keyTimes="0;0.75;0.9;1" dur="20s" fill="freeze"/><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="20" fill="freeze"/></rect>
+  </g>
+  </g>
+</svg>
