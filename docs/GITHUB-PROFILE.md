@@ -17,11 +17,12 @@ Sau khi chép, mở **Actions → Refresh GitHub profile analytics → Run workf
 
 ## Nội dung và nhận diện
 
-- Tìm `[BỔ SUNG:` trong README để thêm LinkedIn, TikTok, sở thích, nghiên cứu AI và hoạt động cộng đồng. Chỉ thêm thông tin có thật; xóa hàng không phù hợp khi xuất bản.
+- Mở mục thu gọn **Thông tin chờ bổ sung**, tìm `[BỔ SUNG:` để thêm LinkedIn, TikTok, sở thích, nghiên cứu AI và hoạt động cộng đồng. Chỉ thêm thông tin có thật; xóa hàng không phù hợp khi xuất bản.
 - Cập nhật mô tả và liên kết ở bảng Featured Projects khi sản phẩm thay đổi. Không dùng số người dùng, thành tích hoặc tỷ lệ tăng trưởng chưa xác minh.
 - Tên, vai trò, trường học, kinh nghiệm và email được lấy từ `src/sections/About.jsx`, `Hero.jsx`, `Experience.jsx`, `Contact.jsx` và `Footer.jsx`.
 - Vai trò, giá trị dự án được đối chiếu với các case study trong `src/sections/`. Công nghệ FutureLearn và LearnSpace được kiểm tra thêm qua `package.json` trong repository công khai tương ứng.
-- Banner có hai phiên bản `banner-light.svg`, `banner-dark.svg`. Sửa cả hai khi đổi tên hoặc slogan. SVG dùng font hệ thống, không nhúng font, script hay ảnh ngoài.
+- Banner đang dùng là `assets/profile/banner.png`, tạo bằng công cụ ImageGen tích hợp: nền navy, nhấn xanh lam, chữ trắng, bố cục 3:1. Ảnh dùng chung cho Light/Dark Mode; tên thật và chức danh vẫn có dạng văn bản bên dưới. Prompt đầy đủ nằm tại `assets/profile/banner-prompt.txt`. Hai banner SVG cũ được giữ làm phương án dự phòng, hiện không được README tải.
+- Icon nét mảnh nằm trong `assets/profile/icons/`, dùng SVG cục bộ không có script hoặc font ngoài. Khi thêm mục, tái sử dụng icon có sẵn và luôn giữ nhãn văn bản bên cạnh.
 - Màu: xanh `#0969DA` / `#58A6FF`, nền trung tính và chữ trung tính. Badge cùng một kiểu `flat-square`, logo trắng. Các biến thể sáng/tối là các sắc độ cùng hệ màu.
 - README dùng `<picture>` để chọn hình theo theme, Markdown cho nội dung và `<details>` để thu gọn thống kê phụ. Không có CSS hoặc JavaScript tùy chỉnh trong README.
 - Typing animation chạy một lượt; người bật reduced motion nhận `intro-static.svg`. Nội dung tương đương vẫn có ở alt text và phần giới thiệu. Không thêm snake vì animation này ít bổ sung thông tin cho định hướng tối giản hiện tại.
@@ -67,7 +68,7 @@ Chỉ còn hai nhà cung cấp hình bên ngoài khi xem README: **Shields.io** 
 
 Tài liệu vận hành ứng dụng React trước đây được giữ nguyên tại [PORTFOLIO.md](PORTFOLIO.md).
 
-## Kết quả kiểm tra khi bàn giao
+## Kết quả kiểm tra phiên bản đầu
 
 - GitHub Markdown API render README thành công (HTTP 200); liên kết cục bộ, alt text và 11 SVG qua kiểm tra cú pháp XML.
 - Tất cả URL HTTPS được nhúng trong README trả 200 tại thời điểm kiểm tra, gồm repository, demo, badge, typing và Facebook. Đây là trạng thái tại một thời điểm, không bảo đảm dịch vụ luôn hoạt động; mailto được đối chiếu với thông tin trong source, chưa gửi thư.
@@ -75,3 +76,9 @@ Tài liệu vận hành ứng dụng React trước đây được giữ nguyên
 - Đã xem screenshot Chrome headless cho bản sáng/tối ở viewport desktop 1000px, dùng HTML do GitHub Markdown API render với CSS mô phỏng để preview cục bộ. Đây chưa phải screenshot trang profile thật trên github.com.
 - Bản kiểm tra 390px bằng CLI bị cắt theo viewport tối thiểu của trình duyệt; lần thử kiểm tra viewport qua cổng debug bị hệ thống duyệt tự động chặn. Chưa xác minh mobile 390px. Cần kiểm tra trực tiếp trên GitHub sau khi chép file.
 - Workflow đã được tạo và kiểm tra nội dung cục bộ, chưa chạy trên GitHub Actions vì chưa push hoặc thay đổi repository profile từ xa.
+
+## Bản rút gọn với banner ImageGen
+
+Giảm khoảng 54% lượng từ trong README theo phép đếm bỏ thẻ HTML và URL. About còn một câu và ba dòng; mô tả dự án ngắn hơn, thông tin chờ bổ sung nằm trong mục thu gọn. Thêm tám icon SVG cục bộ, ba badge liên hệ và banner `banner.png` (2172×724, khoảng 1,6 MB), được tạo bằng ImageGen tích hợp. Prompt đầy đủ được lưu cạnh ảnh tại `banner-prompt.txt`.
+
+Đã kiểm tra lại liên kết cục bộ, cú pháp SVG, badge mới trả HTTP 200 và GitHub Markdown API render thành công. Đã xem preview desktop sáng/tối bằng Chrome headless với CSS mô phỏng GitHub. Phần kiểm chứng mobile và profile thật trên GitHub vẫn cần thực hiện sau khi đưa file lên.
