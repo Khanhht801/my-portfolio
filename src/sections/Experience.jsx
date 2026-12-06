@@ -27,11 +27,11 @@ export default function Experience() {
           <div className="journey-item__rail" aria-hidden="true"><span className="journey-item__node timeline-node-active"><i /></span></div>
           <article className="journey-card">
             <div className="journey-card__topline">
-              <span className="journey-card__type"><i />KINH NGHIỆM LÀM VIỆC</span>
+              <span className="journey-card__type"><svg className="journey-card__type-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12a24 24 0 0 0 18 0m-9 0v3"/></svg>KINH NGHIỆM LÀM VIỆC</span>
               <span className="journey-card__number">01 / 03</span>
             </div>
             <div className="journey-card__heading">
-              <h3>Nhân viên Văn phòng &amp; Quản lý Website</h3>
+              <h3>Nhân viên Văn phòng &amp; Quản lý <span className="journey-card__title-accent">Website</span></h3>
               <p>Công ty TNHH MTV Xứ Lạng Education</p>
             </div>
             <div className="journey-card__content">
@@ -43,7 +43,7 @@ export default function Experience() {
                   <li>Hỗ trợ công việc vận hành, quản lý tài liệu, nhập liệu và tổng hợp thông tin.</li>
                 </ul>
                 <ul className="journey-card__tags" aria-label="Kỹ năng sử dụng">
-                  <li>Website</li><li>Fanpage</li><li>Zalo OA</li><li>Google Maps</li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 6h14M5 18h14"/></svg>Website</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor" stroke="none"/><path d="M14.8 6h-1.7c-1.5 0-2.1.9-2.1 2.3V20m-3-9h7" stroke="white"/></svg>Fanpage</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 3h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H9l-5 3v-3H3V5a2 2 0 0 1 2-2Z"/><path d="M7 8h7l-7 6h7m3-6v6"/></svg>Zalo OA</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Google Maps</li>
                 </ul>
               </div>
               <figure className="journey-card__media">
@@ -61,7 +61,7 @@ export default function Experience() {
           <div className="journey-item__rail" aria-hidden="true"><span className="journey-item__node"><i /></span></div>
           <article className="journey-card">
             <div className="journey-card__topline">
-              <span className="journey-card__type"><i />DỰ ÁN HỌC THUẬT</span>
+              <span className="journey-card__type"><svg className="journey-card__type-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="13" rx="2"/><path d="m9 7-3 3 3 3m6-6 3 3-3 3M2 21h20l-2-5H4l-2 5Z"/></svg>DỰ ÁN HỌC THUẬT</span>
               <span className="journey-card__number">02 / 03</span>
             </div>
             <div className="journey-card__heading">
@@ -95,7 +95,7 @@ export default function Experience() {
           <div className="journey-item__rail" aria-hidden="true"><span className="journey-item__node"><i /></span></div>
           <article className="journey-card">
             <div className="journey-card__topline">
-              <span className="journey-card__type"><i />HỌC THUẬT</span>
+              <span className="journey-card__type"><svg className="journey-card__type-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v6c4 3 8 3 12 0v-6m4-2v8"/></svg>HỌC THUẬT</span>
               <span className="journey-card__number">03 / 03</span>
             </div>
             <div className="journey-card__heading">
