@@ -21,11 +21,12 @@ Sau khi chép, mở **Actions → Refresh GitHub profile analytics → Run workf
 - Cập nhật mô tả và liên kết ở bảng Featured Projects khi sản phẩm thay đổi. Không dùng số người dùng, thành tích hoặc tỷ lệ tăng trưởng chưa xác minh.
 - Tên, vai trò, trường học, kinh nghiệm và email được lấy từ `src/sections/About.jsx`, `Hero.jsx`, `Experience.jsx`, `Contact.jsx` và `Footer.jsx`.
 - Vai trò, giá trị dự án được đối chiếu với các case study trong `src/sections/`. Công nghệ FutureLearn và LearnSpace được kiểm tra thêm qua `package.json` trong repository công khai tương ứng.
-- Banner đang dùng là `assets/profile/banner.png`, tạo bằng công cụ ImageGen tích hợp: nền navy, nhấn xanh lam, chữ trắng, bố cục 3:1. Ảnh dùng chung cho Light/Dark Mode; tên thật và chức danh vẫn có dạng văn bản bên dưới. Prompt đầy đủ nằm tại `assets/profile/banner-prompt.txt`. Hai banner SVG cũ được giữ làm phương án dự phòng, hiện không được README tải.
+- Banner đang dùng là `assets/profile/banner.png`, tạo bằng ImageGen tích hợp với ảnh tham chiếu `public/og/portfolio.png` và chân dung `image/chandung2remove.png`. Nhận diện theo website: nền kem `#FFFBF5`, xanh `#007BFF`, chữ than `#292524`, điểm nhấn cam `#FF8A00`, kiểu chữ grotesk đậm và hình nền organic sau chân dung. Ảnh 3:1 dùng chung cho Light/Dark Mode và liên kết tới website. Prompt đầy đủ nằm tại `assets/profile/banner-prompt.txt`. Hai banner SVG cũ được giữ làm phương án dự phòng, hiện không được README tải.
 - Icon nét mảnh nằm trong `assets/profile/icons/`, dùng SVG cục bộ không có script hoặc font ngoài. Khi thêm mục, tái sử dụng icon có sẵn và luôn giữ nhãn văn bản bên cạnh.
 - Màu: xanh `#0969DA` / `#58A6FF`, nền trung tính và chữ trung tính. Badge cùng một kiểu `flat-square`, logo trắng. Các biến thể sáng/tối là các sắc độ cùng hệ màu.
 - README dùng `<picture>` để chọn hình theo theme, Markdown cho nội dung và `<details>` để thu gọn thống kê phụ. Không có CSS hoặc JavaScript tùy chỉnh trong README.
 - Typing animation chạy một lượt; người bật reduced motion nhận `intro-static.svg`. Nội dung tương đương vẫn có ở alt text và phần giới thiệu. Không thêm snake vì animation này ít bổ sung thông tin cho định hướng tối giản hiện tại.
+- Typing dùng triết lý tiếng Việt trên portfolio: “Học điều mới. Làm điều tốt. Tạo điều khác biệt.” Slogan “Không chỉ viết code. Tôi xây trải nghiệm.” nằm trên banner, không lặp thêm ngay dưới ảnh.
 
 ## Cập nhật thống kê
 
@@ -77,8 +78,12 @@ Tài liệu vận hành ứng dụng React trước đây được giữ nguyên
 - Bản kiểm tra 390px bằng CLI bị cắt theo viewport tối thiểu của trình duyệt; lần thử kiểm tra viewport qua cổng debug bị hệ thống duyệt tự động chặn. Chưa xác minh mobile 390px. Cần kiểm tra trực tiếp trên GitHub sau khi chép file.
 - Workflow đã được tạo và kiểm tra nội dung cục bộ, chưa chạy trên GitHub Actions vì chưa push hoặc thay đổi repository profile từ xa.
 
-## Bản rút gọn với banner ImageGen
+## Bản rút gọn với banner ImageGen ban đầu
 
 Giảm khoảng 54% lượng từ trong README theo phép đếm bỏ thẻ HTML và URL. About còn một câu và ba dòng; mô tả dự án ngắn hơn, thông tin chờ bổ sung nằm trong mục thu gọn. Thêm tám icon SVG cục bộ, ba badge liên hệ và banner `banner.png` (2172×724, khoảng 1,6 MB), được tạo bằng ImageGen tích hợp. Prompt đầy đủ được lưu cạnh ảnh tại `banner-prompt.txt`.
 
 Đã kiểm tra lại liên kết cục bộ, cú pháp SVG, badge mới trả HTTP 200 và GitHub Markdown API render thành công. Đã xem preview desktop sáng/tối bằng Chrome headless với CSS mô phỏng GitHub. Phần kiểm chứng mobile và profile thật trên GitHub vẫn cần thực hiện sau khi đưa file lên.
+
+## Banner đồng bộ portfolio
+
+Đã thay banner navy bằng banner kem/xanh/cam có chân dung thật, dựa trên Hero, CSS và ảnh OG của portfolio hiện tại. Giữ bố cục README rút gọn; Việt hóa typing và ảnh fallback, bỏ câu slogan lặp, thêm liên kết website trên banner. Khi đổi nhận diện, cập nhật ảnh tham chiếu và prompt trước khi tạo lại banner; không tự thay chân dung bằng người khác hoặc thêm thông tin cá nhân chưa xác minh.

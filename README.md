@@ -1,5 +1,5 @@
 <!-- Profile: Khanhht801. Maintenance: docs/GITHUB-PROFILE.md -->
-<img src="assets/profile/banner.png" alt="Khanhht — Fullstack Developer. Learn / Build / Improve. Banner công nghệ xanh lam với các lớp giao diện, giáo dục và dữ liệu." width="100%">
+<a href="https://khanhht.tech"><img src="assets/profile/banner.png" alt="Hoàng Thanh Khánh — Fullstack Developer. Không chỉ viết code. Tôi xây trải nghiệm. Banner nền kem, chữ xanh dương, điểm nhấn cam và chân dung từ portfolio khanhht.tech." width="100%"></a>
 
 # Hoàng Thanh Khánh · Khanhht
 
@@ -7,10 +7,8 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/intro-static.svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=18&amp;duration=3200&amp;pause=1000&amp;color=3984D6&amp;vCenter=true&amp;repeat=false&amp;width=640&amp;height=40&amp;lines=Hello%2C+I+am+Khanhht.;Learning+by+building+useful+web+experiences." alt="Hello, I am Khanhht. Learning by building useful web experiences." width="640">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=18&amp;duration=3200&amp;pause=1000&amp;color=3984D6&amp;vCenter=true&amp;repeat=false&amp;width=640&amp;height=40&amp;lines=H%E1%BB%8Dc%20%C4%91i%E1%BB%81u%20m%E1%BB%9Bi.;L%C3%A0m%20%C4%91i%E1%BB%81u%20t%E1%BB%91t.;T%E1%BA%A1o%20%C4%91i%E1%BB%81u%20kh%C3%A1c%20bi%E1%BB%87t." alt="Học điều mới. Làm điều tốt. Tạo điều khác biệt." width="640">
 </picture>
-
-> Không chỉ viết code. Tôi xây trải nghiệm.
 
 [![Website](https://img.shields.io/badge/Website-0969DA?style=flat-square&logo=googlechrome&logoColor=white)](https://khanhht.tech) [![GitHub](https://img.shields.io/badge/GitHub-0969DA?style=flat-square&logo=github&logoColor=white)](https://github.com/Khanhht801) [![Email](https://img.shields.io/badge/Email-0969DA?style=flat-square&logo=gmail&logoColor=white)](mailto:thanhkhanhhoang801@gmail.com)
 
