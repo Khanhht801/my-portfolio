@@ -1,0 +1,18 @@
+/* Shared ambient motion. Add the class to decorative elements; keep the look
+   (size, colour) in the section's own CSS. The section must get `.is-in-view`
+   from createSectionMotion — animations stay paused otherwise. */
+.fx-orb, .fx-spark, .fx-float, .fx-wave { animation-play-state: paused; animation-iteration-count: infinite; animation-direction: alternate; animation-timing-function: ease-in-out; }
+.fx-orb { animation-name: fx-orb-drift; animation-duration: 13s; }
+.fx-spark { animation-name: fx-spark-drift; animation-duration: 11s; }
+.fx-wave { animation-name: fx-wave-breathe; animation-duration: 18s; }
+.fx-float { animation-name: fx-float; animation-duration: 7s; }
+.is-in-view .fx-orb, .is-in-view .fx-spark, .is-in-view .fx-wave, .is-in-view .fx-float { animation-play-state: running; }
+/* A float inside a reveal item only runs once that item is visible. */
+.is-in-view [data-fx-reveal]:not(.is-visible) .fx-float { animation-play-state: paused; }
+@keyframes fx-float { from { transform: translate3d(0, 5px, 0) rotate(-2deg); } to { transform: translate3d(0, -9px, 0) rotate(2deg); } }
+@keyframes fx-orb-drift { from { transform: translate3d(0, 0, 0) scale(.96); } to { transform: translate3d(18px, -32px, 0) scale(1.04); } }
+@keyframes fx-spark-drift { from { transform: translateY(0) rotate(25deg); } to { transform: translateY(-24px) rotate(75deg); } }
+@keyframes fx-wave-breathe { from { transform: translateX(-8px) scaleX(.99); } to { transform: translateX(8px) scaleX(1.02); } }
+@media (prefers-reduced-motion: reduce) {
+  .fx-orb, .fx-spark, .fx-float, .fx-wave { animation: none !important; }
+}

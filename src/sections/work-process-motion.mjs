@@ -1,7 +1,9 @@
-const clamp = (value, min = 0, max = 1) => Math.min(max, Math.max(min, value));
+import { clamp, createSectionMotion, createScrollLoop } from '../motion/core.mjs';
+import { revealOnView } from '../motion/reveal.mjs';
+import { card3D, fadeUp, popIn } from '../motion/presets.mjs';
 
-// One scheduled frame per scroll event; layout is measured only on resize.
-// Native scrolling, anchor navigation and readable static HTML remain the fallback.
+// Section-specific part only: route drawing, plane and active step.
+// Lifecycle, entrances and scheduling come from ../motion.
 export function initWorkProcessMotion(section) {
   if (!section) return () => {};
   const stage = section.querySelector('.work-process__stage');
@@ -12,15 +14,8 @@ export function initWorkProcessMotion(section) {
   const svg = section.querySelector('.work-process__route');
   if (!stage || !route || !cards.length) return () => {};
 
-  const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const narrow = window.matchMedia('(max-width: 767px)');
-  const animations = new Set();
-  const animationTargets = new WeakMap();
-  const revealed = new Set();
-  const pending = new Map();
-  let frame = 0;
-  let inView = !('IntersectionObserver' in window);
-  let disposed = false;
+  const motion = createSectionMotion(section);
+  const { preference, narrow } = motion;
   let centers = [];
   let length = 0;
   let active = -1;
@@ -48,8 +43,6 @@ export function initWorkProcessMotion(section) {
   }
 
   function update() {
-    frame = 0;
-    if (disposed || !inView || document.hidden) return;
     if (needsMeasure) measure();
     const rect = stage.getBoundingClientRect();
     const viewport = window.innerHeight;
@@ -87,126 +80,40 @@ export function initWorkProcessMotion(section) {
     }
   }
 
-  function schedule() {
-    if (!disposed && inView && !document.hidden && !frame) frame = requestAnimationFrame(update);
-  }
+  const loop = createScrollLoop(motion, update);
 
-  function animate(element, frames, options) {
-    const animation = element.animate(frames, options);
-    animationTargets.set(animation, element);
-    animations.add(animation);
-    animation.addEventListener('finish', () => animations.delete(animation), { once: true });
-    animation.addEventListener('cancel', () => animations.delete(animation), { once: true });
-    return animation;
-  }
-
-  function reveal(card) {
-    if (revealed.has(card)) return;
-    revealed.add(card);
-    const prepared = pending.get(card);
-    if (!prepared) return;
-    pending.delete(card);
-    prepared.forEach(animation => animation.play());
-    const sweep = card.querySelector('.work-process__sweep');
-    animate(sweep, [{ transform: 'translateX(-160%) skewX(-24deg)', opacity: 0 }, { opacity: .65, offset: .35 }, { transform: 'translateX(220%) skewX(-24deg)', opacity: 0 }], { duration: 1150, delay: 200, easing: 'ease-in-out' });
-  }
-
-  const cardObserver = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      entry.target.classList.toggle('is-visible', entry.isIntersecting);
-      if (entry.isIntersecting) reveal(entry.target);
-    });
-  }, { threshold: .12, rootMargin: '0px 0px -4% 0px' }) : null;
-
-  // Without both APIs, leave all content visible and retain active-step feedback.
-  if (cardObserver && !preference.matches && typeof cards[0].animate === 'function') {
-    cards.forEach((card, index) => {
+  revealOnView(motion, cards, {
+    sweep: card => card.querySelector('.work-process__sweep'),
+    build(card, index) {
       const direction = index % 2 ? 1 : -1;
-      const mobile = narrow.matches;
-      const sequence = [];
-      const entrance = animate(card.querySelector('.work-process__surface'), [
-        { opacity: 0, transform: `translate3d(${direction * (mobile ? 18 : 65)}px,45px,-65px) rotateX(8deg) rotateY(${direction * 7}deg) rotateZ(${direction * 2}deg) scale(.94)`, filter: 'blur(5px)' },
-        { opacity: 1, transform: 'translate3d(0,-4px,0) rotateX(-1deg) rotateY(0deg) rotateZ(0deg) scale(1.007)', filter: 'blur(0px)', offset: .8 },
-        { opacity: 1, transform: 'none', filter: 'blur(0px)' },
-      ], { duration: 1050, easing: 'cubic-bezier(.2,.75,.25,1)', fill: 'backwards' });
-      entrance.pause();
-      sequence.push(entrance);
+      const entrance = card3D(direction, narrow.matches);
       const children = [card.querySelector('.work-process__number'), ...card.querySelectorAll('.work-process__copy > *'), card.querySelector('.work-process__art')];
-      children.forEach((element, order) => {
-        const art = element.classList.contains('work-process__art');
-        const animation = animate(element, art ? [
-          { opacity: 0, transform: `translate3d(${direction * -20}px,25px,-30px) rotate(-9deg) scale(.8)` },
-          { opacity: 1, transform: 'translate3d(0,-8px,20px) rotate(3deg) scale(1.06)', offset: .7 },
-          { opacity: 1, transform: 'none' },
-        ] : [{ opacity: 0, transform: 'translateY(14px)', filter: 'blur(2px)' }, { opacity: 1, transform: 'none', filter: 'blur(0px)' }], {
-          duration: art ? 1100 : 620, delay: 100 + order * 90, easing: 'cubic-bezier(.2,.8,.25,1)', fill: 'backwards',
-        });
-        animation.pause();
-        sequence.push(animation);
-      });
-      pending.set(card, sequence);
-      cardObserver.observe(card);
-    });
-  } else {
-    cards.forEach(card => cardObserver?.observe(card));
-  }
+      return [
+        { element: card.querySelector('.work-process__surface'), ...entrance },
+        ...children.map((element, order) => ({
+          element, ...(element.classList.contains('work-process__art') ? popIn(direction, order) : fadeUp(order)),
+        })),
+      ];
+    },
+  });
 
-  const sectionObserver = 'IntersectionObserver' in window ? new IntersectionObserver(([entry]) => {
-    inView = entry.isIntersecting;
-    visibility();
-  }, { rootMargin: '180px 0px' }) : null;
-  sectionObserver?.observe(section);
+  motion.onReduceMotion(() => {
+    cards.forEach(card => {
+      card.style.removeProperty('--card-y'); card.style.removeProperty('--card-tilt'); card.style.removeProperty('--image-y');
+    });
+    section.style.removeProperty('--ambient-y');
+  });
 
-  function resize() { needsMeasure = true; schedule(); }
-  function visibility() {
-    const running = inView && !document.hidden;
-    section.classList.toggle('is-in-view', running);
-    if (!running && frame) { cancelAnimationFrame(frame); frame = 0; }
-    // Pause entrances too, not just the CSS ambient motion.
-    animations.forEach(animation => {
-      if ([...pending.values()].some(sequence => sequence.includes(animation))) return;
-      if (running) animation.play(); else animation.pause();
-    });
-    schedule();
-  }
-  function reduceMotion() {
-    if (preference.matches) {
-      animations.forEach(animation => animation.cancel());
-      animations.clear(); pending.clear();
-      cards.forEach(card => {
-        card.style.removeProperty('--card-y'); card.style.removeProperty('--card-tilt'); card.style.removeProperty('--image-y');
-      });
-      section.style.removeProperty('--ambient-y');
-    }
-    schedule();
-  }
-  function focus(event) {
-    const card = event.target.closest('.work-process__step');
-    if (!card) return;
-    // Never make keyboard users wait for a prepared entrance.
-    animations.forEach(animation => {
-      if (card.contains(animationTargets.get(animation))) animation.cancel();
-    });
-    pending.delete(card); revealed.add(card);
-  }
+  const resize = () => { needsMeasure = true; loop.schedule(); };
   const resizeObserver = typeof ResizeObserver === 'function' ? new ResizeObserver(resize) : null;
   resizeObserver?.observe(stage);
-  window.addEventListener('scroll', schedule, { passive: true });
   window.addEventListener('resize', resize);
-  document.addEventListener('visibilitychange', visibility);
-  section.addEventListener('focusin', focus);
-  preference.addEventListener('change', reduceMotion);
-  document.fonts?.ready.then(() => { if (!disposed) resize(); });
-  schedule();
+  motion.onDispose(() => {
+    resizeObserver?.disconnect();
+    window.removeEventListener('resize', resize);
+  });
+  document.fonts?.ready.then(() => { if (!motion.disposed) resize(); });
+  loop.schedule();
 
-  return () => {
-    disposed = true;
-    if (frame) cancelAnimationFrame(frame);
-    sectionObserver?.disconnect(); cardObserver?.disconnect(); resizeObserver?.disconnect();
-    animations.forEach(animation => animation.cancel()); animations.clear(); pending.clear();
-    window.removeEventListener('scroll', schedule); window.removeEventListener('resize', resize);
-    document.removeEventListener('visibilitychange', visibility); section.removeEventListener('focusin', focus);
-    preference.removeEventListener('change', reduceMotion);
-    section.classList.remove('is-in-view');
-  };
+  return motion.dispose;
 }

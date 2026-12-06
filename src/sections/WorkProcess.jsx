@@ -1,5 +1,6 @@
 import React, { useLayoutEffect, useRef } from 'react';
 import { initWorkProcessMotion } from './work-process-motion.mjs';
+import '../motion/ambient.css';
 import './work-process.css';
 
 const steps = [
@@ -57,12 +58,12 @@ export default function WorkProcess() {
     <section ref={sectionRef} className="work-process" id="work-process" aria-labelledby="work-process-title">
       <div className="work-process__wash" aria-hidden="true" />
       <div className="work-process__ambience" aria-hidden="true">
-        <i className="work-process__orb work-process__orb--one" />
-        <i className="work-process__orb work-process__orb--two" />
-        <i className="work-process__orb work-process__orb--three" />
-        <svg className="work-process__waves" viewBox="0 0 1200 1800" preserveAspectRatio="none"><path d="M-100 60C650 300-300 540 300 850S1400 1200 800 1800" /><path d="M-140 95C610 335-340 575 260 885S1360 1235 760 1835" /></svg>
-        <i className="work-process__spark work-process__spark--one" />
-        <i className="work-process__spark work-process__spark--two" />
+        <i className="fx-orb work-process__orb work-process__orb--one" />
+        <i className="fx-orb work-process__orb work-process__orb--two" />
+        <i className="fx-orb work-process__orb work-process__orb--three" />
+        <svg className="fx-wave work-process__waves" viewBox="0 0 1200 1800" preserveAspectRatio="none"><path d="M-100 60C650 300-300 540 300 850S1400 1200 800 1800" /><path d="M-140 95C610 335-340 575 260 885S1360 1235 760 1835" /></svg>
+        <i className="fx-spark work-process__spark work-process__spark--one" />
+        <i className="fx-spark work-process__spark work-process__spark--two" />
       </div>
       <div className="work-process__inner">
         <header className="work-process__heading">
@@ -81,7 +82,7 @@ export default function WorkProcess() {
           </span>
           <ol className="work-process__steps" aria-label="Năm bước từ tiếp nhận yêu cầu đến bàn giao">
           {steps.map((step, index) => (
-            <li id={`process-step-${index + 1}`} tabIndex={-1} className={`work-process__step${index === 2 ? ' work-process__step--featured' : ''}`} key={step.title}>
+            <li id={`process-step-${index + 1}`} tabIndex={-1} data-fx-reveal className={`work-process__step${index === 2 ? ' work-process__step--featured' : ''}`} key={step.title}>
               <span className="work-process__node" aria-hidden="true" />
               <div className="work-process__card-motion">
               <article className="work-process__surface" aria-labelledby={`process-title-${index + 1}`}>
@@ -105,7 +106,7 @@ export default function WorkProcess() {
                   <circle cx="277" cy="229" r="7" className="work-process__scene-dot" />
                 </svg>
                 <div className="work-process__art">
-                  <div className="work-process__art-float">
+                  <div className="fx-float work-process__art-float">
                     <div className="work-process__sprite"><img src="image/work-process/illustrations.webp" alt="" width="2172" height="724" loading="lazy" decoding="async" style={{ '--art-index': index }} /></div>
                     <span className="work-process__art-orbit" />
                   </div>
