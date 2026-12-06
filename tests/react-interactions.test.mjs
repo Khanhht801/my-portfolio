@@ -23,6 +23,12 @@ try {
   await act(async () => { root.render(createElement(App)); });
   const toggle = document.getElementById('mobile-toggle');
   assert.ok(document.querySelector('#work') && document.querySelector('#contact'));
+  const process = document.querySelector('#work-process');
+  assert.ok(process, 'The work process is rendered in the main page');
+  const mainSections = [...document.querySelectorAll('main section[id]')].map(section => section.id);
+  assert.equal(mainSections[mainSections.indexOf('capabilities') + 1], 'work-process');
+  assert.equal(mainSections[mainSections.indexOf('work-process') + 1], 'testimonials');
+  assert.equal(process.querySelectorAll('ol > li').length, 5, 'All five process steps are readable without interaction');
   await act(async () => toggle.click());
   assert.equal(toggle.getAttribute('aria-expanded'), 'true');
   await act(async () => document.dispatchEvent(new window.KeyboardEvent('keydown', { key: 'Escape', bubbles: true })));

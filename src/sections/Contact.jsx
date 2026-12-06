@@ -9,7 +9,7 @@ export default function Contact() {
      - Không phụ thuộc JS ngoài .reveal-on-scroll.is-visible
 ============================================================ */}
 <section className="contact-section border-b border-[#292524] relative overflow-hidden py-16" id="contact">
-  <span className="section-corner-index" aria-hidden="true">06</span>
+  <span className="section-corner-index" aria-hidden="true">07</span>
   {/* Decorative shapes */}
   <div className="absolute -top-20 left-1/4 w-[400px] h-[400px] rounded-full bg-gradient-to-br from-[#007BFF]/15 via-[#93C5FD]/8 to-transparent blur-3xl pointer-events-none" aria-hidden="true" />
   <div className="absolute -bottom-20 right-1/4 w-[350px] h-[350px] rounded-full bg-gradient-to-tl from-[#F59E0B]/15 via-[#F97316]/8 to-transparent blur-3xl pointer-events-none" aria-hidden="true" />

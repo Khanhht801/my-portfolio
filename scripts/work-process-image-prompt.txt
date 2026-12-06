@@ -1,0 +1,25 @@
+Asset: image/work-process/illustrations.webp
+Generated with the built-in imagegen tool on 2026-12-06, then encoded as WebP
+(quality 85, alpha preserved). Original generated dimensions: 2172 x 724.
+Five equal-width cells are displayed individually through CSS positioning.
+The image is decorative; all process text and step order remain semantic HTML.
+
+Generation prompt:
+Create a production-ready UI illustration sprite sheet: one very wide horizontal
+image aspect ratio 5:1, transparent background, FIVE equally sized SQUARE cells
+in a single row, no gaps between cell boundaries. Each illustration must be
+strictly centered in its own 20 percent of canvas with at least 15 percent
+transparent padding inside each square, separate objects never crossing cell
+boundaries. Five cohesive premium soft 3D clay/glass illustrations for a
+Vietnamese developer work process section. Pastel blue #007BFF and periwinkle,
+white, subtle warm amber #FFA817 details, soft studio shading, clean rounded
+shapes, front three-quarter view.
+Cell1: a blue clipboard with three orange checkmarks paired with small blue chat bubble.
+Cell2: overlapping small white wireframe layout panels with blue image placeholder and orange magnifying glass.
+Cell3: blue open laptop with white angle bracket code symbol and small floating white browser panel, orange pointer cursor.
+Cell4: two rounded blue and white chat bubbles with two curved orange arrows suggesting feedback iteration.
+Cell5: warm amber parcel box with blue circular check badge.
+CONSISTENT icon sizes and camera angle across five cells. No text, no letters,
+no numbers, no labels, no watermark, no card backgrounds, no surrounding UI,
+no floor plane, transparent background. These are decorative isolated
+illustrations. Output exactly five scenes, one per equal square cell.

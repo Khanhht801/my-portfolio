@@ -16,6 +16,7 @@ export default function Testimonials() {
      - Ảnh chân dung dùng Unsplash random với ?sig= để tránh cache trùng
 ============================================================ */}
 <section className="testimonials-section relative overflow-hidden border-b border-[#E7E5E4]" id="testimonials">
+  <span className="section-corner-index" aria-hidden="true">06</span>
   <div className="testimonials-section__orb testimonials-section__orb--left" aria-hidden="true" />
   <div className="testimonials-section__orb testimonials-section__orb--right" aria-hidden="true" />
   <div className="max-w-site mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
