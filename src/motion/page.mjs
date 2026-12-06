@@ -47,7 +47,6 @@ export const sectionMotions = [
   },
   {
     section: '#contact',
-    reveal: [{ items: '.contact-meta', preset: 'fadeUp' }],
     ambient: [{ selector: ':scope > .absolute.rounded-full', cls: 'fx-orb' }],
   },
   {

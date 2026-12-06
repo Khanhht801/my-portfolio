@@ -26,7 +26,7 @@ export default function Contact() {
       <p className="text-justify text-xl sm:text-2xl text-[#44403C] font-normal mb-10 animate-booted" data-anim="animate__fadeInUp" data-delay="0.2">
         Bạn đang tuyển thực tập sinh, Junior Fullstack hoặc muốn trao đổi về dự án web? Hãy gửi email cho tôi.
       </p>
-      <div className="flex flex-wrap items-center justify-center gap-4 mb-14" data-stagger="">
+      <div className="flex flex-wrap items-center justify-center gap-4" data-stagger="">
         {/* Email */}
         <a className="contact-email btn-shimmer group animate-booted inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl bg-[#007BFF] text-white font-sans font-medium text-lg hover:bg-[#0056CC] active:bg-[#0056CC] shadow-md hover:shadow-lg transition-all focus:ring-2 focus:ring-[#007BFF]" data-anim="animate__fadeInUp" data-delay={0} href="https://mail.google.com/mail/?view=cm&fs=1&to=thanhkhanhhoang801@gmail.com" rel="noopener noreferrer" target="_blank">
           <span className="">Gửi email</span>
@@ -50,13 +50,6 @@ export default function Contact() {
           <span className="">Facebook</span>
           <span className="font-mono text-xs text-[#78716C] group-hover:text-[#007BFF] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
         </a>
-      </div>
-      <div className="contact-meta pt-8 border-t border-[#E7E5E4] w-full flex flex-col sm:flex-row sm:items-center justify-between text-xs font-mono text-[#78716C] gap-2">
-        <div className="flex items-center justify-center gap-2">
-          <span className="w-2 h-2 rounded-full bg-[#10B981] animate-pulse" />
-          <span className="">Đang mở nhận phỏng vấn cho các vị trí đợt 2026/2027</span>
-        </div>
-        <span className="">Múi giờ: GMT+7 (Giờ Đông Dương / Việt Nam)</span>
       </div>
     </div>
   </div>

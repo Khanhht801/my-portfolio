@@ -29,7 +29,7 @@
         Bạn đang tuyển thực tập sinh, Junior Fullstack hoặc muốn trao đổi về dự án web? Hãy gửi email cho tôi.
       </p>
 
-      <div class="flex flex-wrap items-center justify-center gap-4 mb-14" data-stagger>
+      <div class="flex flex-wrap items-center justify-center gap-4" data-stagger>
         <!-- Email -->
         <a class="contact-email btn-shimmer group animate-booted inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl bg-[#007BFF] text-white font-sans font-medium text-lg hover:bg-[#0056CC] active:bg-[#0056CC] shadow-md hover:shadow-lg transition-all focus:ring-2 focus:ring-[#007BFF]"
           data-anim="animate__fadeInUp" data-delay="0"
@@ -70,14 +70,6 @@
         </a>
       </div>
 
-      <div
-        class="contact-meta pt-8 border-t border-[#E7E5E4] w-full flex flex-col sm:flex-row sm:items-center justify-between text-xs font-mono text-[#78716C] gap-2">
-        <div class="flex items-center justify-center gap-2">
-          <span class="w-2 h-2 rounded-full bg-[#10B981] animate-pulse"></span>
-          <span class="">Đang mở nhận phỏng vấn cho các vị trí đợt 2026/2027</span>
-        </div>
-        <span class="">Múi giờ: GMT+7 (Giờ Đông Dương / Việt Nam)</span>
-      </div>
     </div>
   </div>
 </section>
