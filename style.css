@@ -2996,6 +2996,28 @@ article p.text-base {
   pointer-events: none;
 }
 
+.contact-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  width: 100%;
+  max-width: 760px;
+}
+
+.contact-actions > a {
+  justify-content: center;
+  min-height: 56px;
+  padding: 16px 12px;
+  font-size: 1rem;
+  white-space: nowrap;
+}
+
+.contact-actions > a svg { flex-shrink: 0; }
+
+@media (min-width: 768px) {
+  .contact-actions { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
 .contact-section .contact-email {
   background: var(--accent-orange);
   box-shadow: 0 10px 24px rgba(255, 138, 0, 0.2);
