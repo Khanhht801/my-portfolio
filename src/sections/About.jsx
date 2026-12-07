@@ -13,7 +13,7 @@ export default function About() {
 <section className="about-showcase relative overflow-hidden border-b border-[#E7E5E4]" id="about">
   <div className="about-showcase__orb about-showcase__orb--top" aria-hidden="true" />
   <div className="about-showcase__orb about-showcase__orb--bottom" aria-hidden="true" />
-  <span className="about-showcase__index section-corner-index" aria-hidden="true">02</span>
+  <span className="about-showcase__index section-corner-index" aria-hidden="true">03</span>
   <div className="max-w-site mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
     <header className="about-heading reveal-on-scroll is-visible">
       <div className="about-heading__meta">

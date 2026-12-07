@@ -12,7 +12,7 @@ export default function Capabilities() {
      duplicate các item để loop liền mạch)
 ============================================================ */}
 <section className="tech-section bg-[#FFFBF5] py-14 border-b border-[#E7E5E4] relative overflow-hidden" id="capabilities">
-  <span className="tech-section__index section-corner-index" aria-hidden="true">04</span>
+  <span className="tech-section__index section-corner-index" aria-hidden="true">05</span>
   <div className="absolute inset-0 opacity-[0.35] pointer-events-none" aria-hidden="true" style={{backgroundImage: 'radial-gradient(circle, #E7E5E4 1px, transparent 1px)', backgroundSize: '22px 22px'}}>
   </div>
   <div className="absolute top-10 left-10 w-[250px] h-[250px] rounded-full bg-gradient-to-br from-[#007BFF]/10 to-transparent blur-3xl pointer-events-none" aria-hidden="true" />

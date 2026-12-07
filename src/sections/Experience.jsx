@@ -10,7 +10,7 @@ export default function Experience() {
 ============================================================ */}
 <section className="journey-section relative overflow-hidden border-b border-[#E7E5E4]" id="experience">
   <div className="journey-section__orb journey-section__orb--blue" aria-hidden="true" />
-  <span className="journey-section__index section-corner-index" aria-hidden="true">03</span>
+  <span className="journey-section__index section-corner-index" aria-hidden="true">04</span>
   <div className="max-w-site mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
     <header className="journey-heading reveal-on-scroll is-visible">
       <h2 className="journey-heading__title section-heading-title animate-booted" data-anim="animate__fadeInUp">

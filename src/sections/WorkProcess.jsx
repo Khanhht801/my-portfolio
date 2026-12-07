@@ -67,7 +67,7 @@ export default function WorkProcess() {
       </div>
       <div className="work-process__inner">
         <header className="work-process__heading">
-          <p className="work-process__eyebrow"><ProcessIcon /> WORK PROCESS / 05</p>
+          <p className="work-process__eyebrow"><ProcessIcon /> WORK PROCESS / 06</p>
           <h2 className="section-heading-title" id="work-process-title">Quy trình <span>làm việc.</span></h2>
           <p>Từ yêu cầu đến sản phẩm hoàn chỉnh, qua năm bước rõ ràng.</p>
         </header>
