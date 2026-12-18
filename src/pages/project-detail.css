@@ -749,8 +749,10 @@ h1, h2, h3, h4 {
 .pd-gallery-card > img {
   display: block;
   width: 100%;
-  aspect-ratio: 960 / 520;
+  height: auto;
+  aspect-ratio: 1008 / 539;
   object-fit: cover;
+  object-position: top;
 }
 
 .pd-gallery-card__body {
@@ -785,6 +787,12 @@ h1, h2, h3, h4 {
 }
 
 /* 3-up Structured Highlight Cards */
+.pd-feature-rows + .pd-gallery-grid,
+.pd-feature-rows + .pd-highlights-grid,
+.pd-gallery-grid + .pd-highlights-grid {
+  margin-top: 2rem;
+}
+
 .pd-highlights-grid,
 .pd-tech-grid {
   display: grid;

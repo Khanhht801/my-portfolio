@@ -1,13 +1,23 @@
 const futurelearnHero = '../../image/futurelearn.webp';
 const futurelearnMath = '../../image/case-study/futurelearn-math-dashboard.webp';
 const futurelearnEnglish = '../../image/case-study/futurelearn-english-dashboard.webp';
-const learnspaceHero = '../../image/learnspace.webp';
-const learnspaceLibrary = '../../image/case-study/learnspace-library.webp';
-const learnspaceSaved = '../../image/case-study/learnspace-saved.webp';
-const learnspaceCommunity = '../../image/case-study/learnspace-community.webp';
+const futurelearnParents = '../../image/case-study/futurelearn-parents-live.webp';
+const futurelearnBadges = '../../image/case-study/futurelearn-badges-live.webp';
+
+const learnspaceHero = '../../image/case-study/learnspace-hero-live.webp';
+const learnspaceLibrary = '../../image/case-study/learnspace-library-live.webp';
+const learnspaceTopics = '../../image/case-study/learnspace-topics-live.webp';
+const learnspaceAbout = '../../image/case-study/learnspace-about-live.webp';
+const learnspaceSpirit = '../../image/case-study/learnspace-spirit-live.webp';
+
 const qlsvPreview = '../../image/case-study/qlsv-preview.svg';
 const operationsHero = '../../image/kn1.webp';
-const portfolioHero = '../../image/optimized/portfolio-current.webp';
+
+const portfolioHero = '../../image/case-study/portfolio-hero-live.webp';
+const portfolioProcess = '../../image/case-study/portfolio-process-live.webp';
+const portfolioTech = '../../image/case-study/portfolio-tech-live.webp';
+const portfolioExperience = '../../image/case-study/portfolio-experience-live.webp';
+
 export const brandLogo = '../../image/logo.webp';
 
 export const PROJECTS = [
@@ -56,12 +66,30 @@ export const PROJECTS = [
       },
       {
         icon: 'book',
-        title: 'Đảo tiếng Anh, Huy hiệu & Góc Phụ huynh',
-        text: 'Khám phá từ vựng theo chủ đề Động vật, Trái cây, Màu sắc tích hợp phát âm `en-US`, bộ sưu tập huy hiệu (Badges) tạo động lực học và trang Parents tổng hợp biểu đồ, số liệu cùng nhật ký hoạt động.',
+        title: 'Đảo tiếng Anh & Từ vựng trực quan',
+        text: 'Khám phá từ vựng qua các chủ đề Động vật, Trái cây và Màu sắc tích hợp phát âm chuẩn tiếng Anh (`useSpeech`), hiển thị rõ tiến độ từng chủ đề, từ đã học và mục tiêu hôm nay.',
         image: futurelearnEnglish,
         width: 1920,
         height: 1410,
         alt: 'Dashboard Đảo tiếng Anh với các chủ đề Động vật, Trái cây, Màu sắc, mục tiêu hôm nay và từ vựng đã học',
+      },
+      {
+        icon: 'layers',
+        title: 'Góc phụ huynh & Biểu đồ tiến bộ',
+        text: 'Trang `/dashboard/parents/` tổng hợp 4 chỉ số quan trọng trong tuần (bài học hoàn thành, độ chính xác, chuỗi ngày học liên tiếp, sao tích lũy), thanh tiến độ theo từng môn và biểu đồ tiến bộ 4 tuần gần đây.',
+        image: futurelearnParents,
+        width: 1008,
+        height: 640,
+        alt: 'Ảnh chụp thực tế trang Góc phụ huynh trên future-learn.khanhht.tech với 4 thẻ KPI, tiến độ theo môn và biểu đồ tiến bộ',
+      },
+      {
+        icon: 'spark',
+        title: 'Bộ sưu tập Huy hiệu & Động lực mỗi ngày',
+        text: 'Trang `/dashboard/badges/` gamify quá trình tự học với 6 huy hiệu 3D trực quan (Chăm chỉ, Siêu từ vựng, Khởi đầu tốt, Kiên trì 7 ngày, Ngôi sao Toán, Nhà thám hiểm), vòng tiến độ mục tiêu ngày và thanh gợi ý huy hiệu gần đạt.',
+        image: futurelearnBadges,
+        width: 1008,
+        height: 640,
+        alt: 'Ảnh chụp thực tế trang Huy hiệu nổi bật trên future-learn.khanhht.tech với lưới 6 huy hiệu 3D và vòng mục tiêu hôm nay',
       },
     ],
     techColumns: [
@@ -100,9 +128,9 @@ export const PROJECTS = [
       'Thư viện tài liệu lập trình miễn phí cho người tự học: khám phá danh mục, tìm kiếm tiếng Việt không dấu, lưu đồng bộ theo tài khoản, đọc/tải PDF qua Private Storage với signed URL có thời hạn và quy trình duyệt đóng góp cộng đồng.',
     barLabel: 'learn-space.khanhht.tech',
     heroImage: learnspaceHero,
-    heroWidth: 1200,
-    heroHeight: 675,
-    heroAlt: 'Giao diện trang chủ LearnSpace với linh vật chú gà và khu vực tìm kiếm tài liệu',
+    heroWidth: 1008,
+    heroHeight: 640,
+    heroAlt: 'Ảnh chụp thực tế trang chủ LearnSpace trên learn-space.khanhht.tech với khung tìm kiếm nhanh và linh vật chú gà',
     liveUrl: 'https://learn-space.khanhht.tech',
     liveLabel: 'Xem dự án trực tiếp',
     githubUrl: 'https://github.com/Khanhht801/LearnSpace',
@@ -129,30 +157,41 @@ export const PROJECTS = [
     galleryCards: [
       {
         icon: 'search',
-        title: 'Thư viện tài liệu',
-        text: 'Tìm kiếm không dấu, lọc theo chủ đề, sắp xếp và phân trang trực tiếp từ dữ liệu Supabase.',
+        title: 'Thư viện tài liệu (/courses)',
+        text: 'Tìm kiếm không dấu theo từ khóa, lọc theo chủ đề và sắp xếp mới nhất trực tiếp từ cơ sở dữ liệu Supabase.',
         image: learnspaceLibrary,
-        width: 960,
-        height: 520,
-        alt: 'Màn hình thư viện tài liệu LearnSpace với bộ lọc chủ đề',
+        width: 1008,
+        height: 539,
+        alt: 'Ảnh chụp thực tế trang Thư viện LearnSpace trên learn-space.khanhht.tech/courses',
+      },
+      {
+        icon: 'compass',
+        title: 'Khám phá chủ đề (/topics)',
+        text: 'Phân nhóm nội dung rõ ràng theo từng môn học và chủ đề để người tự học chọn nhanh điểm bắt đầu phù hợp.',
+        image: learnspaceTopics,
+        width: 1008,
+        height: 539,
+        alt: 'Ảnh chụp thực tế trang Khám phá chủ đề LearnSpace trên learn-space.khanhht.tech/topics',
       },
       {
         icon: 'bookmark',
-        title: 'Tài liệu đã lưu & Đồng bộ',
-        text: 'Đồng bộ theo tài khoản giữa nhiều thiết bị, hỗ trợ di chuyển một lần danh sách đã lưu cũ trên trình duyệt.',
-        image: learnspaceSaved,
-        width: 960,
-        height: 520,
-        alt: 'Màn hình tài liệu đã lưu của người dùng trên LearnSpace',
+        title: 'Giới thiệu & Lưu học tiếp (/about)',
+        text: 'Trình bày thông điệp rõ ràng, dẫn lối khám phá thư viện và đồng bộ danh sách tài liệu đã lưu giữa các thiết bị.',
+        image: learnspaceAbout,
+        width: 1008,
+        height: 539,
+        alt: 'Ảnh chụp thực tế trang Giới thiệu LearnSpace trên learn-space.khanhht.tech/about',
       },
+    ],
+    visualFeatures: [
       {
         icon: 'share',
-        title: 'Đóng góp & Kiểm duyệt',
-        text: 'Thành viên gửi PDF tối đa 10 MB theo dõi trạng thái; quản trị viên duyệt, từ chối, ẩn hoặc xử lý báo cáo.',
-        image: learnspaceCommunity,
-        width: 960,
-        height: 520,
-        alt: 'Màn hình gửi và duyệt tài liệu cộng đồng trên LearnSpace',
+        title: 'Tinh thần cộng đồng & Quy trình đóng góp minh bạch',
+        text: 'Thành viên đăng nhập có thể đóng góp tài liệu PDF tối đa 10 MB và theo dõi trạng thái duyệt; quản trị viên kiểm tra, xuất bản hoặc xử lý báo cáo để giữ kho tri thức luôn gọn gàng, tin cậy.',
+        image: learnspaceSpirit,
+        width: 1008,
+        height: 539,
+        alt: 'Ảnh chụp thực tế phân khu Tinh thần LearnSpace trên learn-space.khanhht.tech',
       },
     ],
     techColumns: [
@@ -339,9 +378,9 @@ export const PROJECTS = [
       'Website cá nhân xây dựng theo kiến trúc Multi-Page App bằng React 19, Vite 8 và Tailwind CSS — phong cách Light Editorial tươi sáng, tích hợp prerender HTML tĩnh, Technical SEO JSON-LD, motion tự xây bằng Web Animations API và 10 bộ kiểm thử tự động.',
     barLabel: 'khanhht.tech · github.com/Khanhht801/my-portfolio',
     heroImage: portfolioHero,
-    heroWidth: 1200,
-    heroHeight: 675,
-    heroAlt: 'Giao diện trang Portfolio cá nhân Khanhht với phong cách Light Editorial sáng và điểm nhấn xanh cam',
+    heroWidth: 1008,
+    heroHeight: 640,
+    heroAlt: 'Ảnh chụp thực tế Hero Portfolio cá nhân Khanhht trên khanhht.tech với nền sáng tươi, badge kính mờ và chân dung',
     liveUrl: 'https://khanhht.tech',
     liveLabel: 'Mở khanhht.tech',
     githubUrl: 'https://github.com/Khanhht801/my-portfolio',
@@ -357,6 +396,35 @@ export const PROJECTS = [
       'Thiết kế hệ thống giao diện sáng (Light Editorial) với bộ 3 font tiếng Việt (`Hanken Grotesk`, `Be Vietnam Pro`, `JetBrains Mono`), ảnh WebP đa kích thước (`srcSet`/`sizes`) và trang chi tiết riêng cho từng dự án.',
       'Tự xây dựng thư viện chuyển động gọn nhẹ bằng Web Animations API (`src/motion/`): Work Process scroll-linked SVG, Hero parallax đa tầng, pointer spotlight, magnetic CTA và tạm dừng khi ra khỏi viewport.',
       'Cài đặt pipeline Vite MPA + `prerender.mjs` + `technical-seo.mjs` (canonical, Open Graph, Twitter Card, `ProfilePage`/`Person` JSON-LD, `sitemap.xml`, `robots.txt`, `404.html`) và 10 bộ kiểm thử tự động.',
+    ],
+    visualFeatures: [
+      {
+        icon: 'spark',
+        title: 'Quy trình làm việc sống động (Scroll-Linked Motion)',
+        text: 'Phân khu Quy trình làm việc kết hợp thẻ kính mờ nền sáng, đường bay máy bay giấy tự vẽ theo vị trí cuộn trang và 5 minh họa 3D trực quan cho từng giai đoạn từ Tiếp nhận đến Bàn giao.',
+        image: portfolioProcess,
+        width: 1008,
+        height: 640,
+        alt: 'Ảnh chụp thực tế phân khu Quy trình làm việc trên khanhht.tech với thẻ kính mờ, đường bay máy bay giấy và minh họa 3D',
+      },
+      {
+        icon: 'layers',
+        title: 'Ngăn xếp công nghệ nền sáng & Dải marquee kính mờ',
+        text: 'Hai dải công nghệ chạy ngược chiều trên bề mặt kính sáng tinh gọn, tự dừng khi rê chuột hoặc focus bàn phím, kèm hiệu ứng nảy và hào quang màu thương hiệu cho từng công nghệ.',
+        image: portfolioTech,
+        width: 1008,
+        height: 640,
+        alt: 'Ảnh chụp thực tế phân khu Công nghệ sử dụng nền sáng trên khanhht.tech với hai dải icon Frontend và Backend',
+      },
+      {
+        icon: 'calendar',
+        title: 'Dòng thời gian kinh nghiệm & học tập có điểm nhấn cuộn',
+        text: 'Hành trình từ Cao đẳng Lạng Sơn đến kinh nghiệm quản trị website và dự án FutureLearn được trình bày bằng thẻ ngang gọn gàng, tự động làm sáng cột mốc đang đọc theo tiến trình cuộn.',
+        image: portfolioExperience,
+        width: 1008,
+        height: 640,
+        alt: 'Ảnh chụp thực tế phân khu Kinh nghiệm và học tập trên khanhht.tech với trục timeline và thẻ cột mốc',
+      },
     ],
     highlights: [
       {
