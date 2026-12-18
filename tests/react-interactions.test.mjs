@@ -98,6 +98,29 @@ try {
   assert.ok(document.querySelector('dialog[open] #learn-case-title'));
   await act(async () => document.querySelector('dialog').click());
   assert.equal(document.activeElement, learnButton);
+  for (const [attr, titleId, expectedHeading, expectedGithub] of [
+    ['data-open-qlsv', '#qlsv-case-title', /Quản lý điểm sinh viên/, 'https://github.com/Khanhht801/QuanLySinhVien'],
+    ['data-open-operations', '#operations-case-title', /nội dung & tuyển sinh/, null],
+    ['data-open-portfolio', '#portfolio-case-title', /Portfolio cá nhân/, 'https://github.com/Khanhht801/my-portfolio'],
+  ]) {
+    const trigger = document.querySelector(`[${attr}]`);
+    assert.ok(trigger, `Missing trigger ${attr}`);
+    trigger.focus();
+    await act(async () => trigger.click());
+    assert.match(document.querySelector(`dialog[open] ${titleId}`).textContent, expectedHeading);
+    if (expectedGithub) {
+      assert.ok(document.querySelector(`dialog a[href="${expectedGithub}"]`), `Missing GitHub link ${expectedGithub}`);
+    }
+    await act(async () => document.querySelector('.case-dialog__close').click());
+    assert.equal(document.querySelector('dialog'), null);
+    assert.equal(document.activeElement, trigger);
+    const clonedTrigger = document.querySelector(`[data-project-marquee-clone] [${attr}]`);
+    assert.ok(clonedTrigger, `Missing cloned trigger ${attr}`);
+    await act(async () => clonedTrigger.click());
+    assert.ok(document.querySelector(`dialog[open] ${titleId}`));
+    await act(async () => document.querySelector('dialog').click());
+    assert.equal(document.querySelector('dialog'), null);
+  }
   console.log('React interactions, case study dialog and cloned project card checks passed.');
   await act(async () => root.unmount());
 } finally {

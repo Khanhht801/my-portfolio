@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f0f7ff"/>
+      <stop offset="55%" stop-color="#fffbf5"/>
+      <stop offset="100%" stop-color="#e8f3ff"/>
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b84ff"/>
+      <stop offset="100%" stop-color="#0056cc"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffaa2b"/>
+      <stop offset="100%" stop-color="#ff7a00"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#13233b" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1090" cy="90" r="190" fill="#38bdf8" fill-opacity="0.13"/>
+  <circle cx="110" cy="610" r="200" fill="#ff8a00" fill-opacity="0.11"/>
+
+  <!-- Desktop Window -->
+  <g filter="url(#shadow)">
+    <rect x="64" y="42" width="1072" height="591" rx="22" fill="#ffffff" stroke="#d5e4f5" stroke-width="2"/>
+    <!-- Titlebar -->
+    <path d="M64 64a22 22 0 0 1 22-22h1028a22 22 0 0 1 22 22v36H64V64Z" fill="#f4f8fd"/>
+    <line x1="64" y1="100" x2="1136" y2="100" stroke="#e2ecf7" stroke-width="1.5"/>
+    <circle cx="96" cy="71" r="7" fill="#f87171"/>
+    <circle cx="120" cy="71" r="7" fill="#fbbf24"/>
+    <circle cx="144" cy="71" r="7" fill="#34d399"/>
+    <text x="176" y="76" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#142a4c">Quản lý điểm sinh viên K10TIN — Học kỳ 5 (PyQt5 · SQLite)</text>
+    <rect x="976" y="57" width="136" height="28" rx="14" fill="#eaf4ff" stroke="#b9d9ff"/>
+    <text x="1044" y="76" text-anchor="middle" font-family="'Consolas', monospace" font-size="13" font-weight="700" fill="#0066e6">k10tin.sqlite3</text>
+  </g>
+
+  <!-- Sidebar -->
+  <rect x="64" y="100" width="212" height="533" fill="#f8fbff"/>
+  <line x1="276" y1="100" x2="276" y2="633" stroke="#e4edf7" stroke-width="1.5"/>
+  <rect x="86" y="124" width="168" height="44" rx="12" fill="url(#blueGrad)"/>
+  <text x="110" y="151" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Tổng hợp HK5</text>
+  <rect x="86" y="182" width="168" height="40" rx="10" fill="#ffffff" stroke="#e4edf7"/>
+  <text x="110" y="207" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#334155">Lập trình Python</text>
+  <rect x="86" y="232" width="168" height="40" rx="10" fill="#ffffff" stroke="#e4edf7"/>
+  <text x="110" y="257" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#334155">Web nâng cao</text>
+  <rect x="86" y="282" width="168" height="40" rx="10" fill="#ffffff" stroke="#e4edf7"/>
+  <text x="110" y="307" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#334155">AutoCAD</text>
+  <rect x="86" y="332" width="168" height="40" rx="10" fill="#ffffff" stroke="#e4edf7"/>
+  <text x="110" y="357" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#334155">Lắp ráp máy tính</text>
+  <rect x="86" y="382" width="168" height="40" rx="10" fill="#ffffff" stroke="#e4edf7"/>
+  <text x="110" y="407" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#334155">Chăm sóc KH</text>
+
+  <!-- Formula Card in Sidebar -->
+  <rect x="86" y="454" width="168" height="148" rx="14" fill="#fff7eb" stroke="#ffd299"/>
+  <text x="102" y="482" font-family="'Consolas', monospace" font-size="12" font-weight="700" fill="#d97000">CÔNG THỨC TBC</text>
+  <text x="102" y="512" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" fill="#142a4c">(TX + 2×ĐK + 3×CK)</text>
+  <line x1="102" y1="524" x2="236" y2="524" stroke="#ff8a00" stroke-width="2"/>
+  <text x="169" y="546" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" fill="#ff8a00">6</text>
+  <text x="102" y="578" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#64748b">ĐRL 0–100 độc lập</text>
+
+  <!-- KPI Cards -->
+  <rect x="304" y="124" width="194" height="92" rx="14" fill="#f7fbff" stroke="#d6e8ff"/>
+  <text x="322" y="152" font-family="'Consolas', monospace" font-size="12" font-weight="700" fill="#0066e6">XẾP LOẠI GIỎI</text>
+  <text x="322" y="190" font-family="'Segoe UI', Arial, sans-serif" font-size="30" font-weight="800" fill="#142a4c">8.5 – 10</text>
+
+  <rect x="514" y="124" width="194" height="92" rx="14" fill="#fff9f0" stroke="#ffd9a8"/>
+  <text x="532" y="152" font-family="'Consolas', monospace" font-size="12" font-weight="700" fill="#d97000">XUẤT BÁO CÁO</text>
+  <text x="532" y="190" font-family="'Segoe UI', Arial, sans-serif" font-size="26" font-weight="800" fill="#142a4c">.XLSX Excel</text>
+
+  <rect x="724" y="124" width="194" height="92" rx="14" fill="#f2fbf7" stroke="#bcebd4"/>
+  <text x="742" y="152" font-family="'Consolas', monospace" font-size="12" font-weight="700" fill="#059669">TÌM KIẾM</text>
+  <text x="742" y="190" font-family="'Segoe UI', Arial, sans-serif" font-size="24" font-weight="800" fill="#142a4c">Không dấu</text>
+
+  <rect x="934" y="124" width="178" height="92" rx="14" fill="url(#amberGrad)"/>
+  <text x="950" y="152" font-family="'Consolas', monospace" font-size="12" font-weight="700" fill="#fff7eb">ĐÓNG GÓI</text>
+  <text x="950" y="188" font-family="'Segoe UI', Arial, sans-serif" font-size="21" font-weight="800" fill="#ffffff">Windows .exe</text>
+
+  <!-- Data Table -->
+  <rect x="304" y="236" width="560" height="366" rx="16" fill="#ffffff" stroke="#dce7f5" stroke-width="1.5"/>
+  <rect x="304" y="236" width="560" height="46" rx="16" fill="#f4f8fd"/>
+  <text x="326" y="264" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#475569">MÃ SV</text>
+  <text x="418" y="264" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#475569">HỌ VÀ TÊN</text>
+  <text x="626" y="264" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#475569">TBC HK5</text>
+  <text x="716" y="264" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#475569">ĐRL</text>
+  <text x="780" y="264" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#475569">XẾP LOẠI</text>
+
+  <!-- Table Rows -->
+  <g font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#1e293b">
+    <line x1="304" y1="282" x2="864" y2="282" stroke="#edf2f7"/>
+    <text x="326" y="318" font-family="'Consolas', monospace" font-weight="700" fill="#0066e6">K1001</text>
+    <text x="418" y="318" font-weight="600">Hoàng Thanh Khánh</text>
+    <text x="640" y="318" font-weight="800">9.1</text>
+    <text x="720" y="318">95</text>
+    <rect x="774" y="299" width="70" height="26" rx="13" fill="#e6f9f0"/><text x="809" y="317" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">Giỏi</text>
+
+    <line x1="304" y1="342" x2="864" y2="342" stroke="#edf2f7"/>
+    <text x="326" y="378" font-family="'Consolas', monospace" font-weight="700" fill="#0066e6">K1002</text>
+    <text x="418" y="378" font-weight="600">Nguyễn Minh Anh</text>
+    <text x="640" y="378" font-weight="800">8.6</text>
+    <text x="720" y="378">90</text>
+    <rect x="774" y="359" width="70" height="26" rx="13" fill="#e6f9f0"/><text x="809" y="377" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">Giỏi</text>
+
+    <line x1="304" y1="402" x2="864" y2="402" stroke="#edf2f7"/>
+    <text x="326" y="438" font-family="'Consolas', monospace" font-weight="700" fill="#0066e6">K1003</text>
+    <text x="418" y="438" font-weight="600">Trần Quốc Bảo</text>
+    <text x="640" y="438" font-weight="800">7.8</text>
+    <text x="720" y="438">84</text>
+    <rect x="774" y="419" width="70" height="26" rx="13" fill="#eaf4ff"/><text x="809" y="437" text-anchor="middle" font-size="12" font-weight="700" fill="#0066e6">Khá</text>
+
+    <line x1="304" y1="462" x2="864" y2="462" stroke="#edf2f7"/>
+    <text x="326" y="498" font-family="'Consolas', monospace" font-weight="700" fill="#0066e6">K1004</text>
+    <text x="418" y="498" font-weight="600">Lê Thị Thu Hà</text>
+    <text x="640" y="498" font-weight="800">7.4</text>
+    <text x="720" y="498">88</text>
+    <rect x="774" y="479" width="70" height="26" rx="13" fill="#eaf4ff"/><text x="809" y="497" text-anchor="middle" font-size="12" font-weight="700" fill="#0066e6">Khá</text>
+
+    <line x1="304" y1="522" x2="864" y2="522" stroke="#edf2f7"/>
+    <text x="326" y="558" font-family="'Consolas', monospace" font-weight="700" fill="#0066e6">K1005</text>
+    <text x="418" y="558" font-weight="600">Phạm Gia Huy</text>
+    <text x="640" y="558" font-weight="800">6.5</text>
+    <text x="720" y="558">78</text>
+    <rect x="774" y="539" width="70" height="26" rx="13" fill="#fff4e5"/><text x="809" y="557" text-anchor="middle" font-size="12" font-weight="700" fill="#d97000">TB</text>
+  </g>
+
+  <!-- Right Chart Panel -->
+  <rect x="884" y="236" width="228" height="366" rx="16" fill="#f8fbff" stroke="#dce7f5" stroke-width="1.5"/>
+  <text x="908" y="272" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" fill="#142a4c">Biểu đồ xếp loại</text>
+  <circle cx="998" cy="396" r="76" stroke="#e2ecf7" stroke-width="26"/>
+  <circle cx="998" cy="396" r="76" stroke="#007bff" stroke-width="26" stroke-dasharray="220 480" stroke-linecap="round" transform="rotate(-90 998 396)"/>
+  <circle cx="998" cy="396" r="76" stroke="#ff8a00" stroke-width="26" stroke-dasharray="145 480" stroke-dashoffset="-232" stroke-linecap="round" transform="rotate(-90 998 396)"/>
+  <circle cx="998" cy="396" r="76" stroke="#10b981" stroke-width="26" stroke-dasharray="78 480" stroke-dashoffset="-388" stroke-linecap="round" transform="rotate(-90 998 396)"/>
+  <text x="998" y="392" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="800" fill="#142a4c">5 môn</text>
+  <text x="998" y="414" text-anchor="middle" font-family="'Consolas', monospace" font-size="12" fill="#64748b">SQLite Live</text>
+
+  <g font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#334155">
+    <circle cx="916" cy="516" r="6" fill="#007bff"/><text x="932" y="520">Giỏi · 8.5 – 10</text>
+    <circle cx="916" cy="544" r="6" fill="#ff8a00"/><text x="932" y="548">Khá · 7.0 – 8.4</text>
+    <circle cx="916" cy="572" r="6" fill="#10b981"/><text x="932" y="576">Trung bình · 5.5+</text>
+  </g>
+</svg>

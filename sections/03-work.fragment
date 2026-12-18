@@ -13,7 +13,7 @@
         <span class="project-gallery__eyebrow"><i aria-hidden="true"></i>SELECTED WORK / 05</span>
         <h2 class="section-heading-title">Dự án <span>tiêu biểu.</span></h2>
       </div>
-      <p>Các dự án web tôi đã thực hiện, kèm case study và bản demo.</p>
+      <p>Các dự án thực tế tôi đã thực hiện, kèm trang chi tiết case study, bản demo và mã nguồn GitHub.</p>
     </header>
 
     <div class="project-gallery__viewport" data-project-viewport>
@@ -30,7 +30,7 @@
           <div class="project-tile__badges"><span>ACADEMIC</span><span>2026</span></div>
         </figure>
         <div class="project-tile__body">
-          <div class="project-tile__meta"><span>FULLSTACK</span><span>WEB APPLICATION</span></div>
+          <div class="project-tile__meta"><span>FULLSTACK</span><span>REACT · TYPESCRIPT · SUPABASE</span></div>
           <h3>Future<span class="project-title-accent">Learn</span></h3>
           <p>Nền tảng học tiếng Anh và Toán cho trẻ mầm non, tiểu học, giúp phụ huynh theo dõi tiến độ học tập của con.</p>
           <div class="project-tile__footer">
@@ -73,23 +73,28 @@
       </li>
 
       <!-- PROJECT 03 -->
-      <li class="project-tile project-tile--dark">
+      <li class="project-tile">
         <figure class="project-tile__media">
           <img
-            src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
-            alt="Thanh toán trực tuyến đại diện cho dự án thương mại điện tử"
+            src="image/case-study/qlsv-preview.svg"
+            alt="Giao diện ứng dụng Quản lý điểm sinh viên K10TIN bằng Python và PyQt5"
             width="1200" height="675" loading="lazy"
             onerror="this.onerror=null;this.src='image/logo.webp';">
           <span class="project-tile__number" aria-hidden="true">03</span>
-          <div class="project-tile__badges"><span>CASE STUDY</span><span>2026</span></div>
+          <div class="project-tile__badges"><span>DESKTOP APP</span><span>2026</span></div>
         </figure>
         <div class="project-tile__body">
-          <div class="project-tile__meta"><span>ANALYTICS</span><span>REACT · TYPESCRIPT · REDIS</span></div>
-          <h3>Thương mại điện tử <span class="project-title-accent">&amp;</span> phân tích</h3>
-          <p>Tổng hợp đơn hàng, tồn kho và hiệu suất bán hàng đa kênh vào một dashboard quản trị.</p>
+          <div class="project-tile__meta"><span>PYTHON · PYQT5</span><span>SQLITE · EXCEL</span></div>
+          <h3>Quản lý điểm <span class="project-title-accent">sinh viên</span></h3>
+          <p>Ứng dụng PyQt5 &amp; SQLite quản lý điểm 5 môn, điểm rèn luyện, tìm kiếm không dấu, vẽ biểu đồ và xuất Excel.</p>
           <div class="project-tile__footer">
-            <span>Fullstack Developer</span>
-            <span class="project-tile__soon" aria-label="Source code đang cập nhật">Source code · Sắp có</span>
+            <span>Python Developer</span>
+            <div class="project-tile__actions">
+              <button type="button" data-open-qlsv="" aria-label="Xem case study Quản lý điểm sinh viên">Case study</button>
+              <a href="https://github.com/Khanhht801/QuanLySinhVien" target="_blank" rel="noopener noreferrer" aria-label="Xem mã nguồn GitHub Quản lý điểm sinh viên">
+                GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
+              </a>
+            </div>
           </div>
         </div>
       </li>
@@ -98,8 +103,8 @@
       <li class="project-tile">
         <figure class="project-tile__media">
           <img
-            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
-            alt="Không gian làm việc đại diện cho dự án vận hành website"
+            src="image/kn1.webp"
+            alt="Không gian làm việc vận hành website nội dung và tuyển sinh"
             width="1200" height="675" loading="lazy"
             onerror="this.onerror=null;this.src='image/logo.webp';">
           <span class="project-tile__number" aria-hidden="true">04</span>
@@ -108,10 +113,15 @@
         <div class="project-tile__body">
           <div class="project-tile__meta"><span>CMS</span><span>CONTENT · SEO · ANALYTICS</span></div>
           <h3>Website <span class="project-title-accent">nội dung &amp; tuyển sinh</span></h3>
-          <p>Quản lý nội dung khóa học, cập nhật thông tin và hỗ trợ vận hành các kênh trực tuyến.</p>
+          <p>Quản lý nội dung khóa học, thiết kế ấn phẩm và đồng bộ vận hành các kênh trực tuyến tại Xứ Lạng Education.</p>
           <div class="project-tile__footer">
             <span>Web Content &amp; Operations</span>
-            <span class="project-tile__soon" aria-label="Case study đang cập nhật">Case study · Sắp có</span>
+            <div class="project-tile__actions">
+              <button type="button" data-open-operations="" aria-label="Xem case study Website nội dung và tuyển sinh">Case study</button>
+              <a href="#experience" aria-label="Xem thêm trong phần kinh nghiệm">
+                Kinh nghiệm <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
+              </a>
+            </div>
           </div>
         </div>
       </li>
@@ -128,12 +138,17 @@
           <div class="project-tile__badges"><span>PERSONAL</span><span>2026</span></div>
         </figure>
         <div class="project-tile__body">
-          <div class="project-tile__meta"><span>FRONTEND</span><span>REACT · TAILWIND · JAVASCRIPT</span></div>
+          <div class="project-tile__meta"><span>FRONTEND</span><span>REACT · VITE · TAILWIND</span></div>
           <h3>Portfolio cá nhân Khanhht</h3>
-          <p>Website cá nhân bằng React và Tailwind CSS, giới thiệu dự án, kinh nghiệm và CV.</p>
+          <p>Website cá nhân bằng React 19, Vite và Tailwind CSS, tích hợp prerender, SEO JSON-LD và kiểm thử tự động.</p>
           <div class="project-tile__footer">
             <span>Designer &amp; Developer</span>
-            <a class="project-tile__current" href="#hero">Đang xem <span aria-hidden="true">↑</span></a>
+            <div class="project-tile__actions">
+              <button type="button" data-open-portfolio="" aria-label="Xem case study Portfolio cá nhân Khanhht">Case study</button>
+              <a href="https://github.com/Khanhht801/my-portfolio" target="_blank" rel="noopener noreferrer" aria-label="Xem mã nguồn GitHub Portfolio cá nhân">
+                GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
+              </a>
+            </div>
           </div>
         </div>
       </li>
