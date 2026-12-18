@@ -68,61 +68,40 @@ try {
   await act(async () => next.dispatchEvent(new window.KeyboardEvent('keydown', { key: 'ArrowLeft', bubbles: true })));
   assert.equal(slider.querySelector('[data-dot-index="0"]').getAttribute('aria-pressed'), 'true');
   assert.equal(document.activeElement, next, 'Arrow navigation preserves focus');
-  const caseButton = document.querySelector('[data-open-futurelearn]');
-  caseButton.focus();
-  await act(async () => caseButton.click());
-  assert.equal(document.querySelector('dialog[open] #case-title').textContent, 'Học tập vui hơn cùng FutureLearn.');
-  assert.equal(document.body.style.overflow, 'hidden');
-  await act(async () => document.querySelector('.case-dialog__close').click());
-  assert.equal(document.querySelector('dialog'), null);
-  assert.equal(document.activeElement, caseButton);
-  assert.equal(document.body.style.overflow, '');
-  const clonedButton = document.querySelector('[data-project-marquee-clone] [data-open-futurelearn]');
-  assert.ok(clonedButton);
-  await act(async () => clonedButton.click());
-  assert.ok(document.querySelector('dialog[open]'));
-  await act(async () => document.querySelector('dialog').click());
-  assert.equal(document.querySelector('dialog'), null);
-  const learnButton = document.querySelector('[data-open-learnspace]');
-  learnButton.focus();
-  await act(async () => learnButton.click());
-  assert.match(document.querySelector('dialog[open] #learn-case-title').textContent, /LearnSpace/);
-  assert.equal(document.body.style.overflow, 'hidden');
-  assert.equal(document.querySelector('dialog a[href="https://learn-space.khanhht.tech"]').textContent.trim(), 'Xem dự án ↗');
-  await act(async () => document.querySelector('.case-dialog__close').click());
-  assert.equal(document.activeElement, learnButton);
-  assert.equal(document.body.style.overflow, '');
-  const clonedLearnButton = document.querySelector('[data-project-marquee-clone] [data-open-learnspace]');
-  assert.ok(clonedLearnButton);
-  await act(async () => clonedLearnButton.click());
-  assert.ok(document.querySelector('dialog[open] #learn-case-title'));
-  await act(async () => document.querySelector('dialog').click());
-  assert.equal(document.activeElement, learnButton);
-  for (const [attr, titleId, expectedHeading, expectedGithub] of [
-    ['data-open-qlsv', '#qlsv-case-title', /Quản lý điểm sinh viên/, 'https://github.com/Khanhht801/QuanLySinhVien'],
-    ['data-open-operations', '#operations-case-title', /nội dung & tuyển sinh/, null],
-    ['data-open-portfolio', '#portfolio-case-title', /Portfolio cá nhân/, 'https://github.com/Khanhht801/my-portfolio'],
-  ]) {
-    const trigger = document.querySelector(`[${attr}]`);
-    assert.ok(trigger, `Missing trigger ${attr}`);
-    trigger.focus();
-    await act(async () => trigger.click());
-    assert.match(document.querySelector(`dialog[open] ${titleId}`).textContent, expectedHeading);
-    if (expectedGithub) {
-      assert.ok(document.querySelector(`dialog a[href="${expectedGithub}"]`), `Missing GitHub link ${expectedGithub}`);
-    }
-    await act(async () => document.querySelector('.case-dialog__close').click());
-    assert.equal(document.querySelector('dialog'), null);
-    assert.equal(document.activeElement, trigger);
-    const clonedTrigger = document.querySelector(`[data-project-marquee-clone] [${attr}]`);
-    assert.ok(clonedTrigger, `Missing cloned trigger ${attr}`);
-    await act(async () => clonedTrigger.click());
-    assert.ok(document.querySelector(`dialog[open] ${titleId}`));
-    await act(async () => document.querySelector('dialog').click());
-    assert.equal(document.querySelector('dialog'), null);
+  const { default: ProjectDetailPage } = await server.ssrLoadModule('/src/pages/ProjectDetailPage.jsx');
+  const expectedProjectPages = [
+    ['projects/futurelearn/', 'futurelearn', /FutureLearn/, 'https://github.com/Khanhht801/future-learn', 'https://future-learn.khanhht.tech'],
+    ['projects/learnspace/', 'learnspace', /LearnSpace/, 'https://github.com/Khanhht801/LearnSpace', 'https://learn-space.khanhht.tech'],
+    ['projects/quan-ly-sinh-vien/', 'quan-ly-sinh-vien', /Quản lý điểm sinh viên/, 'https://github.com/Khanhht801/QuanLySinhVien', null],
+    ['projects/noi-dung-tuyen-sinh/', 'noi-dung-tuyen-sinh', /nội dung & tuyển sinh/, null, null],
+    ['projects/portfolio-khanhht/', 'portfolio-khanhht', /Portfolio cá nhân/, 'https://github.com/Khanhht801/my-portfolio', 'https://khanhht.tech'],
+  ];
+  for (const [href] of expectedProjectPages) {
+    assert.ok(document.querySelector(`#work a.project-tile__case-link[href="${href}"]`), `Missing standalone link ${href}`);
+    assert.ok(document.querySelector(`[data-project-marquee-clone] a.project-tile__case-link[href="${href}"]`), `Missing cloned standalone link ${href}`);
   }
-  console.log('React interactions, case study dialog and cloned project card checks passed.');
   await act(async () => root.unmount());
+
+  // Render each standalone project detail page and verify heading, navigation and links.
+  for (const [, slug, expectedHeading, expectedGithub, expectedLive] of expectedProjectPages) {
+    const pageRoot = createRoot(document.getElementById('root'));
+    await act(async () => { pageRoot.render(createElement(ProjectDetailPage, { slug })); });
+    assert.equal(document.querySelectorAll('main h1').length, 1, `${slug} has one main h1`);
+    assert.match(document.querySelector('h1').textContent, expectedHeading);
+    assert.ok(document.querySelector('a[href="../../#work"]'), `${slug} links back to work section`);
+    assert.equal(document.querySelectorAll('.pd-pager__card').length, 2, `${slug} renders prev/next project switcher`);
+    if (expectedGithub) {
+      assert.ok(document.querySelector(`a[href="${expectedGithub}"]`), `${slug} links to GitHub repo`);
+    }
+    if (expectedLive) {
+      assert.ok(document.querySelector(`a[href="${expectedLive}"]`), `${slug} links to live site`);
+    }
+    for (const img of document.querySelectorAll('img')) {
+      assert.ok(img.hasAttribute('alt'), `${slug} image has alt text`);
+    }
+    await act(async () => pageRoot.unmount());
+  }
+  console.log('React interactions and standalone project detail page checks passed.');
 } finally {
   dom.window.close();
   await server.close();

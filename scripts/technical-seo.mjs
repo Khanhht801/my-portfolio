@@ -19,9 +19,22 @@ const portfolioProfile = {
   knowsAbout: ['React', 'Next.js', 'PHP', 'Python', 'MySQL'],
 };
 
-// The only document is the portfolio home page; its cover is also the fallback.
-// Add a real page's own image here when that document exists.
-const pages = [{ entry: 'index.html', path: '/', image: defaultShareImage, profile: portfolioProfile }];
+// Portfolio home page + standalone project detail pages.
+const projectSlugs = [
+  'futurelearn',
+  'learnspace',
+  'quan-ly-sinh-vien',
+  'noi-dung-tuyen-sinh',
+  'portfolio-khanhht',
+];
+const pages = [
+  { entry: 'index.html', path: '/', image: defaultShareImage, profile: portfolioProfile },
+  ...projectSlugs.map((slug) => ({
+    entry: `projects/${slug}/index.html`,
+    path: `/projects/${slug}/`,
+    image: defaultShareImage,
+  })),
+];
 
 function readDomain(root) {
   let domain;
@@ -180,13 +193,19 @@ export function technicalSeo({ command, mode }) {
       serveCrawlFiles(server, crawlFiles([], null));
       // Vite preview can serve a production build: keep its response noindex.
       server.middlewares.use((req, res, next) => {
-        const path = req.url?.split('?')[0];
-        if (!['/', '/index.html'].includes(path)) return next();
+        const reqPath = req.url?.split('?')[0];
+        const matched = pages.find(
+          (item) =>
+            reqPath === item.path ||
+            reqPath === `/${item.entry}` ||
+            (item.path !== '/' && reqPath === item.path.slice(0, -1)),
+        );
+        if (!matched) return next();
         try {
-          const html = readFileSync(resolve(outDir, 'index.html'), 'utf8');
+          const html = readFileSync(resolve(outDir, matched.entry), 'utf8');
           res.statusCode = 200;
           res.setHeader('Content-Type', 'text/html; charset=utf-8');
-          res.end(req.method === 'HEAD' ? undefined : pageHtml(html, null));
+          res.end(req.method === 'HEAD' ? undefined : pageHtml(html, null, matched.image));
         } catch (error) { next(error); }
       });
     },

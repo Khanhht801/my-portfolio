@@ -2,7 +2,7 @@
      03. COMPACT PROJECT GALLERY
      - Tự động chạy ngang khi section đi vào viewport
      - Pause khi hover/focus card; loop liền mạch bằng một bộ card clone
-     - Images are replaceable through each <img src="...">
+     - Mỗi dự án liên kết trực tiếp tới trang chi tiết riêng (/projects/<slug>/)
 ============================================================ -->
 <section class="project-gallery" id="work" data-project-marquee>
   <div class="project-gallery__sticky">
@@ -13,7 +13,7 @@
         <span class="project-gallery__eyebrow"><i aria-hidden="true"></i>SELECTED WORK / 05</span>
         <h2 class="section-heading-title">Dự án <span>tiêu biểu.</span></h2>
       </div>
-      <p>Các dự án thực tế tôi đã thực hiện, kèm trang chi tiết case study, bản demo và mã nguồn GitHub.</p>
+      <p>Các dự án thực tế tôi đã thực hiện, mỗi dự án có trang chi tiết riêng kèm bản demo và mã nguồn GitHub.</p>
     </header>
 
     <div class="project-gallery__viewport" data-project-viewport>
@@ -36,7 +36,7 @@
           <div class="project-tile__footer">
             <span>Fullstack Developer</span>
             <div class="project-tile__actions">
-              <button type="button" data-open-futurelearn="" aria-label="Xem case study FutureLearn">Case study</button>
+              <a class="project-tile__case-link" href="projects/futurelearn/" aria-label="Xem trang chi tiết dự án FutureLearn">Chi tiết</a>
               <a href="https://future-learn.khanhht.tech" target="_blank" rel="noopener noreferrer" aria-label="Xem dự án FutureLearn">
                 Xem dự án <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
               </a>
@@ -63,7 +63,7 @@
           <div class="project-tile__footer">
             <span>Fullstack Developer</span>
             <div class="project-tile__actions">
-              <button type="button" data-open-learnspace="" aria-label="Xem case study LearnSpace">Case study</button>
+              <a class="project-tile__case-link" href="projects/learnspace/" aria-label="Xem trang chi tiết dự án LearnSpace">Chi tiết</a>
               <a href="https://learn-space.khanhht.tech" target="_blank" rel="noopener noreferrer" aria-label="Xem dự án LearnSpace">
                 Xem dự án <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
               </a>
@@ -90,7 +90,7 @@
           <div class="project-tile__footer">
             <span>Python Developer</span>
             <div class="project-tile__actions">
-              <button type="button" data-open-qlsv="" aria-label="Xem case study Quản lý điểm sinh viên">Case study</button>
+              <a class="project-tile__case-link" href="projects/quan-ly-sinh-vien/" aria-label="Xem trang chi tiết dự án Quản lý điểm sinh viên">Chi tiết</a>
               <a href="https://github.com/Khanhht801/QuanLySinhVien" target="_blank" rel="noopener noreferrer" aria-label="Xem mã nguồn GitHub Quản lý điểm sinh viên">
                 GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
               </a>
@@ -117,7 +117,7 @@
           <div class="project-tile__footer">
             <span>Web Content &amp; Operations</span>
             <div class="project-tile__actions">
-              <button type="button" data-open-operations="" aria-label="Xem case study Website nội dung và tuyển sinh">Case study</button>
+              <a class="project-tile__case-link" href="projects/noi-dung-tuyen-sinh/" aria-label="Xem trang chi tiết dự án Website nội dung và tuyển sinh">Chi tiết</a>
               <a href="#experience" aria-label="Xem thêm trong phần kinh nghiệm">
                 Kinh nghiệm <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
               </a>
@@ -144,7 +144,7 @@
           <div class="project-tile__footer">
             <span>Designer &amp; Developer</span>
             <div class="project-tile__actions">
-              <button type="button" data-open-portfolio="" aria-label="Xem case study Portfolio cá nhân Khanhht">Case study</button>
+              <a class="project-tile__case-link" href="projects/portfolio-khanhht/" aria-label="Xem trang chi tiết dự án Portfolio cá nhân Khanhht">Chi tiết</a>
               <a href="https://github.com/Khanhht801/my-portfolio" target="_blank" rel="noopener noreferrer" aria-label="Xem mã nguồn GitHub Portfolio cá nhân">
                 GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
               </a>

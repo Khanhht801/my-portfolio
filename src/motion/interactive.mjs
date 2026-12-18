@@ -10,6 +10,15 @@ export function initInteractiveMotion(root = document) {
   const finePointer = window.matchMedia?.('(pointer: fine)');
   const disposers = [];
 
+  // Ensure cross-page hash links (e.g. returning from /projects/<slug>/ to /#work)
+  // land directly on the target section even when mounted dynamically in dev mode.
+  if (root === document && window.location?.hash?.length > 1 && (window.scrollY || 0) === 0) {
+    const hashTarget = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
+    if (hashTarget && typeof hashTarget.scrollIntoView === 'function') {
+      requestAnimationFrame(() => hashTarget.scrollIntoView({ behavior: 'auto', block: 'start' }));
+    }
+  }
+
   // 1. Experience active milestone highlight (works for touch & desktop, even with reduced motion)
   const experience = root.querySelector('#experience');
   if (experience && 'IntersectionObserver' in window) {

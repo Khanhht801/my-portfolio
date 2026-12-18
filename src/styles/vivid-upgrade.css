@@ -414,15 +414,26 @@
   transform: translateX(3px);
 }
 
-.project-gallery .project-tile__actions button {
+.project-gallery .project-tile__actions button,
+.project-gallery .project-tile__actions a.project-tile__case-link {
+  border: 1.5px solid var(--accent-orange);
+  background: transparent;
+  color: var(--accent-orange);
   font-weight: 700;
-  border-width: 1.5px;
+  box-shadow: none;
 }
 
-.project-gallery .project-tile__actions button:hover {
+.project-gallery .project-tile__actions button:hover,
+.project-gallery .project-tile__actions a.project-tile__case-link:hover {
   transform: translateY(-1px);
   background: linear-gradient(135deg, #fff7eb, #ffedd5);
+  color: #d97000;
   box-shadow: 0 8px 18px -6px rgba(255, 138, 0, 0.3);
+}
+
+.project-gallery .project-tile__actions a.project-tile__case-link:focus-visible {
+  outline: 2px solid var(--accent-orange);
+  outline-offset: 2px;
 }
 
 /* ============================================================

@@ -94,7 +94,18 @@ try {
     }
   };
   checkProperties(schema);
-  assert.deepEqual(locs(await readFile(join(productionDir, 'sitemap.xml'), 'utf8')), [canonical]);
+  const expectedSitemapUrls = [
+    canonical,
+    `${canonical}projects/futurelearn/`,
+    `${canonical}projects/learnspace/`,
+    `${canonical}projects/quan-ly-sinh-vien/`,
+    `${canonical}projects/noi-dung-tuyen-sinh/`,
+    `${canonical}projects/portfolio-khanhht/`,
+  ];
+  assert.deepEqual(locs(await readFile(join(productionDir, 'sitemap.xml'), 'utf8')), expectedSitemapUrls);
+  const projectPageDoc = parse(await readFile(join(productionDir, 'projects/futurelearn/index.html'), 'utf8'));
+  assert.equal(projectPageDoc.querySelector('link[rel="canonical"]').href, `${canonical}projects/futurelearn/`);
+  checkSharing(projectPageDoc, `${canonical}projects/futurelearn/`);
   const robots = await readFile(join(productionDir, 'robots.txt'), 'utf8');
   assert.ok(robots.includes(`Sitemap: ${canonical}sitemap.xml`));
   assert.doesNotMatch(robots, /noindex/i, 'Indexing instructions do not belong in robots.txt');
@@ -142,7 +153,7 @@ try {
   assert.equal(schema.mainEntity.image, new URL(portrait, canonical).href, 'Use the visible profile portrait, not the default OG card or an invented image');
   for (const [name, server] of [['preview', previewServer], ['dev', devServer]]) {
     const origin = `http://127.0.0.1:${server.httpServer.address().port}`;
-    for (const path of ['/', '/index.html']) {
+    for (const path of ['/', '/index.html', '/projects/futurelearn/', '/projects/quan-ly-sinh-vien/']) {
       const response = await fetch(`${origin}${path}`, { redirect: 'manual' });
       assert.equal(response.status, 200, `${name} ${path}`);
       assert.match(response.headers.get('x-robots-tag'), /noindex/);

@@ -1,49 +1,13 @@
-import React, { useEffect, useRef, useState } from 'react';
-import FutureLearnCaseStudy from './FutureLearnCaseStudy.jsx';
-import LearnSpaceCaseStudy from './LearnSpaceCaseStudy.jsx';
-import ProjectCaseStudyModal from './ProjectCaseStudyModal.jsx';
-import './case-study.css';
-
-const CASE_TRIGGERS = [
-  ['data-open-futurelearn', 'futurelearn'],
-  ['data-open-learnspace', 'learnspace'],
-  ['data-open-qlsv', 'qlsv'],
-  ['data-open-operations', 'operations'],
-  ['data-open-portfolio', 'portfolio'],
-];
-
-const CASE_SELECTOR = CASE_TRIGGERS.map(([attr]) => `[${attr}]`).join(', ');
+import React from 'react';
 
 export default function Work() {
-  const [caseOpen, setCaseOpen] = useState(null);
-  const triggerRef = useRef(null);
-
-  useEffect(() => {
-    const openCase = (event) => {
-      const trigger = event.target.closest(CASE_SELECTOR);
-      if (!trigger) return;
-      const match = CASE_TRIGGERS.find(([attr]) => trigger.hasAttribute(attr));
-      if (!match) return;
-      const [attr, type] = match;
-      triggerRef.current = trigger.closest('[data-project-marquee-clone]')
-        ? document.querySelector(`[${attr}]:not([tabindex="-1"])`) : trigger;
-      setCaseOpen(type);
-    };
-    document.addEventListener('click', openCase);
-    return () => document.removeEventListener('click', openCase);
-  }, []);
-
-  const closeCase = () => {
-    setCaseOpen(null);
-    triggerRef.current?.focus();
-  };
   return (
     <>
 {/* ============================================================
      03. COMPACT PROJECT GALLERY
      - Tự động chạy ngang khi section đi vào viewport
      - Pause khi hover/focus card; loop liền mạch bằng một bộ card clone
-     - Images are replaceable through each <img src="...">
+     - Mỗi dự án liên kết trực tiếp tới trang chi tiết riêng (/projects/<slug>/)
 ============================================================ */}
 <section className="project-gallery" id="work" data-project-marquee="">
   <div className="project-gallery__sticky">
@@ -54,7 +18,7 @@ export default function Work() {
           <span className="project-gallery__eyebrow"><i aria-hidden="true" />SELECTED WORK / 05</span>
           <h2 className="section-heading-title">Dự án <span>tiêu biểu.</span></h2>
         </div>
-        <p>Các dự án thực tế tôi đã thực hiện, kèm trang chi tiết case study, bản demo và mã nguồn GitHub.</p>
+        <p>Các dự án thực tế tôi đã thực hiện, mỗi dự án có trang chi tiết riêng kèm bản demo và mã nguồn GitHub.</p>
       </header>
       <div className="project-gallery__viewport" data-project-viewport="">
         <ul className="project-gallery__track" data-project-track="" aria-label="Danh sách dự án tiêu biểu">
@@ -72,7 +36,7 @@ export default function Work() {
               <div className="project-tile__footer">
                 <span>Fullstack Developer</span>
                 <div className="project-tile__actions">
-                  <button type="button" data-open-futurelearn="" aria-label="Xem case study FutureLearn">Case study</button>
+                  <a className="project-tile__case-link" href="projects/futurelearn/" aria-label="Xem trang chi tiết dự án FutureLearn">Chi tiết</a>
                   <a href="https://future-learn.khanhht.tech" target="_blank" rel="noopener noreferrer" aria-label="Xem dự án FutureLearn">
                     Xem dự án <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5" /></svg>
                   </a>
@@ -94,7 +58,7 @@ export default function Work() {
               <div className="project-tile__footer">
                 <span>Fullstack Developer</span>
                 <div className="project-tile__actions">
-                  <button type="button" data-open-learnspace="" aria-label="Xem case study LearnSpace">Case study</button>
+                  <a className="project-tile__case-link" href="projects/learnspace/" aria-label="Xem trang chi tiết dự án LearnSpace">Chi tiết</a>
                   <a href="https://learn-space.khanhht.tech" target="_blank" rel="noopener noreferrer" aria-label="Xem dự án LearnSpace">
                     Xem dự án <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5" /></svg>
                   </a>
@@ -116,7 +80,7 @@ export default function Work() {
               <div className="project-tile__footer">
                 <span>Python Developer</span>
                 <div className="project-tile__actions">
-                  <button type="button" data-open-qlsv="" aria-label="Xem case study Quản lý điểm sinh viên">Case study</button>
+                  <a className="project-tile__case-link" href="projects/quan-ly-sinh-vien/" aria-label="Xem trang chi tiết dự án Quản lý điểm sinh viên">Chi tiết</a>
                   <a href="https://github.com/Khanhht801/QuanLySinhVien" target="_blank" rel="noopener noreferrer" aria-label="Xem mã nguồn GitHub Quản lý điểm sinh viên">
                     GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5" /></svg>
                   </a>
@@ -138,7 +102,7 @@ export default function Work() {
               <div className="project-tile__footer">
                 <span>Web Content &amp; Operations</span>
                 <div className="project-tile__actions">
-                  <button type="button" data-open-operations="" aria-label="Xem case study Website nội dung và tuyển sinh">Case study</button>
+                  <a className="project-tile__case-link" href="projects/noi-dung-tuyen-sinh/" aria-label="Xem trang chi tiết dự án Website nội dung và tuyển sinh">Chi tiết</a>
                   <a href="#experience" aria-label="Xem thêm trong phần kinh nghiệm">
                     Kinh nghiệm <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5" /></svg>
                   </a>
@@ -160,7 +124,7 @@ export default function Work() {
               <div className="project-tile__footer">
                 <span>Designer &amp; Developer</span>
                 <div className="project-tile__actions">
-                  <button type="button" data-open-portfolio="" aria-label="Xem case study Portfolio cá nhân Khanhht">Case study</button>
+                  <a className="project-tile__case-link" href="projects/portfolio-khanhht/" aria-label="Xem trang chi tiết dự án Portfolio cá nhân Khanhht">Chi tiết</a>
                   <a href="https://github.com/Khanhht801/my-portfolio" target="_blank" rel="noopener noreferrer" aria-label="Xem mã nguồn GitHub Portfolio cá nhân">
                     GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5" /></svg>
                   </a>
@@ -179,11 +143,6 @@ export default function Work() {
     </div>
   </div>
 </section>
-{caseOpen === 'futurelearn' && <FutureLearnCaseStudy onClose={closeCase} />}
-{caseOpen === 'learnspace' && <LearnSpaceCaseStudy onClose={closeCase} />}
-{(caseOpen === 'qlsv' || caseOpen === 'operations' || caseOpen === 'portfolio') && (
-  <ProjectCaseStudyModal projectKey={caseOpen} onClose={closeCase} />
-)}
     </>
   );
 }

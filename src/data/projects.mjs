@@ -1,0 +1,407 @@
+const futurelearnHero = '../../image/futurelearn.webp';
+const futurelearnMath = '../../image/case-study/futurelearn-math-dashboard.webp';
+const futurelearnEnglish = '../../image/case-study/futurelearn-english-dashboard.webp';
+const learnspaceHero = '../../image/learnspace.webp';
+const learnspaceLibrary = '../../image/case-study/learnspace-library.webp';
+const learnspaceSaved = '../../image/case-study/learnspace-saved.webp';
+const learnspaceCommunity = '../../image/case-study/learnspace-community.webp';
+const qlsvPreview = '../../image/case-study/qlsv-preview.svg';
+const operationsHero = '../../image/kn1.webp';
+const portfolioHero = '../../image/optimized/portfolio-current.webp';
+export const brandLogo = '../../image/logo.webp';
+
+export const PROJECTS = [
+  {
+    slug: 'futurelearn',
+    index: '01',
+    eyebrow: 'ACADEMIC · EDTECH WEB APP',
+    titlePrefix: 'Học tập vui hơn cùng ',
+    titleAccent: 'FutureLearn.',
+    shortName: 'FutureLearn',
+    year: '2026',
+    role: 'Fullstack Developer',
+    stackSummary: 'React · TypeScript · Vite · Supabase',
+    summary:
+      'Nền tảng học tiếng Anh và Toán dành cho trẻ mầm non và tiểu học — kết hợp Landing page giới thiệu chương trình với hệ thống 9 trang Dashboard React + TypeScript đồng hành cùng phụ huynh theo dõi tiến độ học mỗi ngày.',
+    barLabel: 'future-learn.khanhht.tech',
+    heroImage: futurelearnHero,
+    heroWidth: 1881,
+    heroHeight: 1160,
+    heroAlt: 'Toàn cảnh giao diện FutureLearn với Hành tinh Toán, Đảo tiếng Anh và mục tiêu học tập',
+    liveUrl: 'https://future-learn.khanhht.tech',
+    liveLabel: 'Xem bản demo',
+    githubUrl: 'https://github.com/Khanhht801/future-learn',
+    accent: 'blue',
+    stats: [
+      { value: '9', label: 'HTML Entry Vite độc lập' },
+      { value: '7 nhóm', label: 'Trang Dashboard học tập' },
+      { value: '60 câu', label: '6 nhiệm vụ chặng Mercury' },
+    ],
+    problem:
+      'Trẻ nhỏ cần giao diện học Toán và tiếng Anh đủ trực quan, có tương tác kéo thả, phát âm chuẩn và phản hồi ngay lập tức; trong khi phụ huynh cần một góc nhìn tổng hợp rõ ràng để theo dõi thói quen và tiến độ học của con mà không phải cài ứng dụng phức tạp.',
+    contributions: [
+      'Xây dựng toàn bộ Landing page (header, giảng viên, chương trình, đánh giá, tư vấn) và 7 nhóm trang Dashboard: Home, Math, English, Badges, Parents, Vocabulary và Mercury.',
+      'Cấu hình Vite build 9 entry HTML riêng biệt kèm khung skeleton nội tuyến (`loading.html` / `loading.css`) hiển thị ngay trước khi JavaScript chạy, loại bỏ độ trễ Suspense.',
+      'Phát triển tương tác kéo thả hỗ trợ cả chuột, cảm ứng và bàn phím (`DraggableChoice`), tích hợp phát âm `en-US` qua Web Speech API (`useSpeech`) và dọn timer/observer tự động.',
+    ],
+    visualFeatures: [
+      {
+        icon: 'math',
+        title: 'Hành tinh Toán & Chặng Mercury',
+        text: 'Dashboard hiển thị lộ trình học theo từng chặng với các chủ đề Cộng và trừ, Hình học, thử thách nhanh và 6 nhiệm vụ Mercury (tô hình, nhóm, dãy số, so sánh, sắp xếp kèm gợi ý thông minh).',
+        image: futurelearnMath,
+        width: 1920,
+        height: 1410,
+        alt: 'Dashboard Hành tinh Toán với lộ trình học theo chặng, chủ đề Cộng và trừ, Hình học và thử thách nhanh',
+      },
+      {
+        icon: 'book',
+        title: 'Đảo tiếng Anh, Huy hiệu & Góc Phụ huynh',
+        text: 'Khám phá từ vựng theo chủ đề Động vật, Trái cây, Màu sắc tích hợp phát âm `en-US`, bộ sưu tập huy hiệu (Badges) tạo động lực học và trang Parents tổng hợp biểu đồ, số liệu cùng nhật ký hoạt động.',
+        image: futurelearnEnglish,
+        width: 1920,
+        height: 1410,
+        alt: 'Dashboard Đảo tiếng Anh với các chủ đề Động vật, Trái cây, Màu sắc, mục tiêu hôm nay và từ vựng đã học',
+      },
+    ],
+    techColumns: [
+      {
+        icon: 'screen',
+        title: 'Frontend & Kiến trúc Build',
+        items: ['React + TypeScript', 'Vite (9 HTML entries)', 'Inline Skeleton Loading', 'Responsive Layout'],
+      },
+      {
+        icon: 'spark',
+        title: 'Tương tác & Accessibility',
+        items: ['Web Speech API (en-US)', 'Drag & Drop + Keyboard', 'Accessible Dialog Focus', 'Reduced Motion'],
+      },
+      {
+        icon: 'database',
+        title: 'Dữ liệu & Kiểm thử',
+        items: ['Supabase JS', 'Vitest + jsdom', 'Testing Library', 'Playwright Cache Check'],
+      },
+    ],
+    lesson:
+      'Thiết kế sản phẩm giáo dục cho trẻ nhỏ đòi hỏi sự cân bằng giữa màu sắc sinh động, phản hồi tức thì và kiến trúc tải trang mượt mà để không làm đứt mạch tập trung của trẻ.',
+    nextStep:
+      'Kết nối biểu mẫu tư vấn trực tiếp với backend tiếp nhận và mở rộng thêm chủ đề học có lưu đồng bộ tiến độ dài hạn cho tài khoản phụ huynh.',
+  },
+  {
+    slug: 'learnspace',
+    index: '02',
+    eyebrow: 'EDUCATION · LEARNING LIBRARY',
+    titlePrefix: 'LearnSpace — ',
+    titleAccent: 'Kiến thức dễ tìm, học tập dễ hơn.',
+    shortName: 'LearnSpace',
+    year: '2026',
+    role: 'Fullstack Developer',
+    stackSummary: 'React · React Router · Supabase · Vercel',
+    summary:
+      'Thư viện tài liệu lập trình miễn phí cho người tự học: khám phá danh mục, tìm kiếm tiếng Việt không dấu, lưu đồng bộ theo tài khoản, đọc/tải PDF qua Private Storage với signed URL có thời hạn và quy trình duyệt đóng góp cộng đồng.',
+    barLabel: 'learn-space.khanhht.tech',
+    heroImage: learnspaceHero,
+    heroWidth: 1200,
+    heroHeight: 675,
+    heroAlt: 'Giao diện trang chủ LearnSpace với linh vật chú gà và khu vực tìm kiếm tài liệu',
+    liveUrl: 'https://learn-space.khanhht.tech',
+    liveLabel: 'Xem dự án trực tiếp',
+    githubUrl: 'https://github.com/Khanhht801/LearnSpace',
+    accent: 'crimson',
+    stats: [
+      { value: '≤ 10 MB', label: 'Đóng góp PDF chờ kiểm duyệt' },
+      { value: 'Private', label: 'Supabase Bucket + Signed URL' },
+      { value: 'Không dấu', label: 'Tìm kiếm, lọc & phân trang' },
+    ],
+    problem:
+      'Tài liệu học lập trình tiếng Việt thường nằm rải rác trên nhiều nền tảng, thiếu phân loại nhất quán, khó tìm kiếm khi gõ không dấu và dễ thất lạc danh sách đã lưu khi người học đổi thiết bị.',
+    contributions: [
+      'Xây dựng giao diện SPA bằng React, React Router, Embla Carousel và Lucide Icons; cấu hình `vercel.json` hỗ trợ mở trực tiếp và tải lại mọi route.',
+      'Thiết kế luồng dữ liệu với bảng `categories` & `document` trên Supabase: tìm kiếm không dấu, lọc, sắp xếp và phân trang trực tiếp ở phía cơ sở dữ liệu.',
+      'Triển khai xác thực email `/auth/confirm`, bảo vệ file bằng Private Storage (chỉ cấp signed URL cho tài khoản đăng nhập với tài liệu đã xuất bản), đồng bộ danh sách lưu và quy trình duyệt bài cộng đồng.',
+    ],
+    journey: [
+      { icon: 'compass', title: 'Khám phá', detail: 'Duyệt danh mục & chủ đề' },
+      { icon: 'search', title: 'Tìm kiếm', detail: 'Gõ không dấu, lọc & phân trang' },
+      { icon: 'user', title: 'Đăng nhập', detail: 'Xác thực email /auth/confirm' },
+      { icon: 'bookmark', title: 'Lưu & đọc', detail: 'Đồng bộ & mở PDF signed URL' },
+      { icon: 'share', title: 'Đóng góp', detail: 'Gửi PDF ≤ 10MB chờ duyệt' },
+    ],
+    galleryCards: [
+      {
+        icon: 'search',
+        title: 'Thư viện tài liệu',
+        text: 'Tìm kiếm không dấu, lọc theo chủ đề, sắp xếp và phân trang trực tiếp từ dữ liệu Supabase.',
+        image: learnspaceLibrary,
+        width: 960,
+        height: 520,
+        alt: 'Màn hình thư viện tài liệu LearnSpace với bộ lọc chủ đề',
+      },
+      {
+        icon: 'bookmark',
+        title: 'Tài liệu đã lưu & Đồng bộ',
+        text: 'Đồng bộ theo tài khoản giữa nhiều thiết bị, hỗ trợ di chuyển một lần danh sách đã lưu cũ trên trình duyệt.',
+        image: learnspaceSaved,
+        width: 960,
+        height: 520,
+        alt: 'Màn hình tài liệu đã lưu của người dùng trên LearnSpace',
+      },
+      {
+        icon: 'share',
+        title: 'Đóng góp & Kiểm duyệt',
+        text: 'Thành viên gửi PDF tối đa 10 MB theo dõi trạng thái; quản trị viên duyệt, từ chối, ẩn hoặc xử lý báo cáo.',
+        image: learnspaceCommunity,
+        width: 960,
+        height: 520,
+        alt: 'Màn hình gửi và duyệt tài liệu cộng đồng trên LearnSpace',
+      },
+    ],
+    techColumns: [
+      {
+        icon: 'screen',
+        title: 'Frontend & Điều hướng',
+        items: ['React + Vite', 'React Router DOM', 'Embla Carousel', 'Lucide React', 'Oxlint'],
+      },
+      {
+        icon: 'database',
+        title: 'Supabase & PLpgSQL',
+        items: ['PostgreSQL (categories/document)', 'Private Storage Bucket', 'Signed URLs có thời hạn', 'Data-side Pagination'],
+      },
+      {
+        icon: 'shield',
+        title: 'Xác thực & Kiểm duyệt',
+        items: ['Confirm Signup /auth/confirm', 'Ẩn tài liệu nháp khỏi API', 'Duyệt bài & xử lý báo cáo', 'Vercel SPA Rewrite'],
+      },
+    ],
+    lesson:
+      'Phân tách rạch ròi tài liệu nháp/xuất bản, thiết lập chính sách truy cập Storage và di chuyển an toàn dữ liệu lưu cục bộ sang tài khoản là bài học thực tế quan trọng nhất của dự án.',
+    nextStep:
+      'Bổ sung bước quét an toàn tệp PDF tự động, giới hạn chống spam theo tài khoản và chuẩn hóa trọn bộ migration khởi tạo cơ sở dữ liệu.',
+  },
+  {
+    slug: 'quan-ly-sinh-vien',
+    index: '03',
+    eyebrow: 'DESKTOP APP · PYTHON & SQLITE',
+    titlePrefix: 'Quản lý điểm sinh viên ',
+    titleAccent: 'K10TIN.',
+    shortName: 'Quản lý điểm SV',
+    year: '2026',
+    role: 'Python Desktop Developer',
+    stackSummary: 'Python · PyQt5 · SQLite · OpenPyXL',
+    summary:
+      'Ứng dụng desktop Python & PyQt5 sử dụng SQLite để quản lý điểm 5 môn Học kỳ 5, tính điểm trung bình chung theo công thức trọng số, xếp loại học lực, theo dõi điểm rèn luyện 0–100, vẽ biểu đồ tổng hợp và xuất Excel (.xlsx).',
+    barLabel: 'github.com/Khanhht801/QuanLySinhVien · k10tin.sqlite3',
+    heroImage: qlsvPreview,
+    heroWidth: 1200,
+    heroHeight: 675,
+    heroAlt: 'Giao diện tổng quan ứng dụng Quản lý điểm sinh viên K10TIN bằng PyQt5 và SQLite với bảng điểm và biểu đồ xếp loại',
+    githubUrl: 'https://github.com/Khanhht801/QuanLySinhVien',
+    accent: 'blue',
+    stats: [
+      { value: '5 môn', label: 'Công thức (TX + 2×ĐK + 3×CK)/6' },
+      { value: 'SQLite3', label: 'Giao dịch an toàn & sao lưu' },
+      { value: '.XLSX / .EXE', label: 'Xuất Excel lọc & bản Windows' },
+    ],
+    problem:
+      'Quản lý bảng điểm lớp bằng file rời dễ sai công thức trọng số, khó phát hiện sinh viên thiếu điểm thành phần, tìm kiếm tiếng Việt có dấu bất tiện và dễ vô tình sửa đè dữ liệu khi thao tác trên nhiều môn.',
+    contributions: [
+      'Thiết kế cơ chế chống sửa nhầm: màn hình đăng nhập `login.ui`, khóa chỉ-đọc khi chọn dòng và chỉ ghi vào SQLite sau khi người dùng bấm Sửa điểm → Xác nhận.',
+      'Cài đặt chuẩn công thức TBC `(TX + 2 × ĐK + 3 × CK) / 6` làm tròn nửa lên 1 chữ số thập phân, xếp loại 5 mức (Giỏi / Khá / TB / Yếu / Kém) và tách riêng Điểm rèn luyện (0–100).',
+      'Hỗ trợ đổi mã sinh viên vẫn giữ nguyên liên kết điểm, tìm kiếm tiếng Việt không dấu, vẽ biểu đồ tổng hợp, xuất `.xlsx` theo bộ lọc và đóng gói `.exe` lưu DB riêng tại `%LOCALAPPDATA%\\QLSV`.',
+    ],
+    journey: [
+      { icon: 'shield', title: 'Đăng nhập', detail: 'Mở form login.ui xác thực' },
+      { icon: 'user', title: 'Nhập / Chọn SV', detail: 'Gợi ý mã mới, khóa chỉ-đọc' },
+      { icon: 'code', title: 'Chấm 5 môn', detail: 'TX, ĐK, CK & Điểm rèn luyện' },
+      { icon: 'search', title: 'Tổng hợp', detail: 'Tìm không dấu & xem biểu đồ' },
+      { icon: 'database', title: 'Xuất báo cáo', detail: 'Lưu SQLite & xuất Excel .xlsx' },
+    ],
+    highlights: [
+      {
+        title: 'Công thức & Xếp loại chính xác',
+        text: 'Quản lý 5 môn Học kỳ 5 (Python, Web nâng cao, AutoCAD, Lắp ráp máy tính, CSKH), tự động đánh dấu "Chưa đủ điểm" khi thiếu môn và bảo toàn bản ghi học kỳ cũ.',
+      },
+      {
+        title: 'Biểu đồ & Xuất Excel theo bộ lọc',
+        text: 'Tab tổng hợp hiển thị điểm 5 môn, TBC học kỳ, điểm rèn luyện và biểu đồ phân bố xếp loại; nút Xuất Excel ở từng tab tạo file `.xlsx` khớp đúng danh sách đang lọc.',
+      },
+      {
+        title: 'Kiểm thử unittest & Đóng gói Windows',
+        text: 'Trang bị `test_application.py` và `test_login.py` kiểm tra công thức, giao dịch SQLite, đổi mã SV, tìm không dấu và xuất Excel; kèm công cụ `restore_ui.py` khôi phục giao diện.',
+      },
+    ],
+    techColumns: [
+      {
+        icon: 'screen',
+        title: 'Giao diện & Đóng gói',
+        items: ['PyQt5 5.15.9', 'Qt Designer (.ui)', 'SVG Resources (.qrc)', 'Windows .exe Build'],
+      },
+      {
+        icon: 'database',
+        title: 'Dữ liệu & Báo cáo',
+        items: ['SQLite3 Transactions', 'OpenPyXL (.xlsx)', 'Tìm kiếm không dấu', 'LocalAppData Storage'],
+      },
+      {
+        icon: 'shield',
+        title: 'Kiến trúc & Kiểm thử',
+        items: ['grading.py & database.py', 'reports.py & dialogs.py', 'Python unittest', 'UI Backup / Restore'],
+      },
+    ],
+    lesson:
+      'Xây dựng ứng dụng desktop có người dùng thực tế giúp tôi rèn kỷ luật xử lý dữ liệu nghiệp vụ, tính toàn vẹn giao dịch cơ sở dữ liệu và viết kiểm thử tự động trước khi đóng gói phát hành.',
+    nextStep:
+      'Mở rộng cấu hình linh hoạt danh sách môn học theo tín chỉ cho nhiều học kỳ và thêm chế độ nhập danh sách sinh viên hàng loạt từ Excel.',
+  },
+  {
+    slug: 'noi-dung-tuyen-sinh',
+    index: '04',
+    eyebrow: 'OPERATIONS · MULTI-CHANNEL WEB',
+    titlePrefix: 'Website ',
+    titleAccent: 'nội dung & tuyển sinh.',
+    shortName: 'Nội dung & Tuyển sinh',
+    year: '2025 – Nay',
+    role: 'Web Content & Operations',
+    stackSummary: 'Website CMS · SEO · Canva · AI Tools',
+    summary:
+      'Vận hành nội dung website và hệ sinh thái kênh truyền thông trực tuyến tại Công ty TNHH MTV Xứ Lạng Education — kết nối thông tin khóa học, thiết kế ấn phẩm truyền thông và hỗ trợ tư vấn học viên.',
+    barLabel: 'Xứ Lạng Education · Vận hành Website & Đa kênh',
+    heroImage: operationsHero,
+    heroWidth: 1000,
+    heroHeight: 750,
+    heroAlt: 'Không gian làm việc vận hành website nội dung và tuyển sinh tại Xứ Lạng Education',
+    contactCta: true,
+    accent: 'amber',
+    stats: [
+      { value: '4 kênh', label: 'Website · Fanpage · Zalo OA · Maps' },
+      { value: 'T8/2025', label: 'Vận hành liên tục đến hiện tại' },
+      { value: 'Canva + AI', label: 'Quy trình thiết kế ấn phẩm nhanh' },
+    ],
+    problem:
+      'Thông tin khóa học, lịch khai giảng và ấn phẩm truyền thông cần được cập nhật đồng nhất, rõ ràng và kịp thời trên nhiều điểm chạm trực tuyến để phụ huynh và học viên dễ dàng tra cứu, liên hệ tư vấn.',
+    contributions: [
+      'Cập nhật, biên tập nội dung khóa học và tin tức trên website công ty đảm bảo bố cục sạch, dễ đọc trên di động và tối ưu SEO cơ bản.',
+      'Thiết kế, chỉnh sửa hình ảnh và ấn phẩm truyền thông bằng Canva kết hợp các công cụ AI giúp tăng tốc độ sản xuất nội dung.',
+      'Đồng bộ thông tin trên Website, Facebook Fanpage, Zalo OA và Google Maps; trực tiếp tư vấn, chăm sóc khách hàng và tổng hợp tài liệu vận hành.',
+    ],
+    journey: [
+      { icon: 'compass', title: 'Tiếp nhận', detail: 'Lịch khóa học & thông điệp' },
+      { icon: 'spark', title: 'Thiết kế', detail: 'Ấn phẩm bằng Canva & AI' },
+      { icon: 'screen', title: 'Xuất bản Web', detail: 'Biên tập & kiểm tra hiển thị' },
+      { icon: 'share', title: 'Đồng bộ kênh', detail: 'Fanpage, Zalo OA, Google Maps' },
+      { icon: 'user', title: 'Chăm sóc KH', detail: 'Tư vấn & cải thiện nội dung' },
+    ],
+    highlights: [
+      {
+        title: 'Đồng bộ thông tin trên 4 kênh số',
+        text: 'Giữ thông tin khóa học, lịch học và hình ảnh nhất quán giữa Website, Fanpage, Zalo OA và Google Maps, giảm sai lệch thông tin khi khách hàng tra cứu.',
+      },
+      {
+        title: 'Sản xuất ấn phẩm trực quan nhanh gọn',
+        text: 'Ứng dụng Canva kết hợp các công cụ AI để thiết kế banner, ảnh minh họa bài viết và ấn phẩm tuyển sinh đảm bảo tính thẩm mỹ và đúng tiến độ.',
+      },
+      {
+        title: 'Tối ưu trình bày từ phản hồi thật',
+        text: 'Từ các câu hỏi thực tế của phụ huynh và học viên, chủ động điều chỉnh bố cục bài đăng trên website giúp thông tin quan trọng dễ nắm bắt ngay lần đầu.',
+      },
+    ],
+    techColumns: [
+      {
+        icon: 'screen',
+        title: 'Website & Nội dung',
+        items: ['Quản trị nội dung Web', 'Biên tập khóa học', 'On-page SEO cơ bản', 'Kiểm tra hiển thị Mobile'],
+      },
+      {
+        icon: 'spark',
+        title: 'Thiết kế & Kênh số',
+        items: ['Canva Design', 'AI Creative Tools', 'Facebook Fanpage', 'Zalo OA & Google Maps'],
+      },
+      {
+        icon: 'database',
+        title: 'Vận hành & Dịch vụ',
+        items: ['Tư vấn khách hàng', 'Quản lý tài liệu', 'Nhập liệu & tổng hợp', 'Phối hợp nhóm'],
+      },
+    ],
+    lesson:
+      'Trải nghiệm vận hành thực tế giúp tôi nhìn website từ góc độ người dùng cuối và đội ngũ vận hành: sản phẩm tốt phải vừa chuẩn kỹ thuật, vừa dễ cập nhật và truyền tải thông tin rõ ràng.',
+    nextStep:
+      'Kết hợp kinh nghiệm vận hành nội dung với kỹ năng lập trình Fullstack để xây dựng các công cụ tự động hóa và hệ thống quản trị website hiệu quả hơn.',
+  },
+  {
+    slug: 'portfolio-khanhht',
+    index: '05',
+    eyebrow: 'PERSONAL · REACT 19 & TECHNICAL SEO',
+    titlePrefix: 'Portfolio cá nhân ',
+    titleAccent: 'Khanhht.',
+    shortName: 'Portfolio Khanhht',
+    year: '2026',
+    role: 'Designer & Fullstack Developer',
+    stackSummary: 'React 19 · Vite 8 · Tailwind · WAAPI',
+    summary:
+      'Website cá nhân xây dựng theo kiến trúc Multi-Page App bằng React 19, Vite 8 và Tailwind CSS — phong cách Light Editorial tươi sáng, tích hợp prerender HTML tĩnh, Technical SEO JSON-LD, motion tự xây bằng Web Animations API và 10 bộ kiểm thử tự động.',
+    barLabel: 'khanhht.tech · github.com/Khanhht801/my-portfolio',
+    heroImage: portfolioHero,
+    heroWidth: 1200,
+    heroHeight: 675,
+    heroAlt: 'Giao diện trang Portfolio cá nhân Khanhht với phong cách Light Editorial sáng và điểm nhấn xanh cam',
+    liveUrl: 'https://khanhht.tech',
+    liveLabel: 'Mở khanhht.tech',
+    githubUrl: 'https://github.com/Khanhht801/my-portfolio',
+    accent: 'blue',
+    stats: [
+      { value: '6 trang', label: 'MPA prerender HTML tĩnh' },
+      { value: '10 suites', label: 'Kiểm thử tự động Node + JSDOM' },
+      { value: 'WAAPI', label: 'Motion mượt & Reduced Motion' },
+    ],
+    problem:
+      'Cần một portfolio cá nhân tải cực nhanh trên static hosting (GitHub Pages), chia sẻ link dự án trực tiếp với SEO hoàn chỉnh, thể hiện rõ gu thẩm mỹ sáng sủa cùng kỷ luật kỹ thuật trong từng chi tiết.',
+    contributions: [
+      'Thiết kế hệ thống giao diện sáng (Light Editorial) với bộ 3 font tiếng Việt (`Hanken Grotesk`, `Be Vietnam Pro`, `JetBrains Mono`), ảnh WebP đa kích thước (`srcSet`/`sizes`) và trang chi tiết riêng cho từng dự án.',
+      'Tự xây dựng thư viện chuyển động gọn nhẹ bằng Web Animations API (`src/motion/`): Work Process scroll-linked SVG, Hero parallax đa tầng, pointer spotlight, magnetic CTA và tạm dừng khi ra khỏi viewport.',
+      'Cài đặt pipeline Vite MPA + `prerender.mjs` + `technical-seo.mjs` (canonical, Open Graph, Twitter Card, `ProfilePage`/`Person` JSON-LD, `sitemap.xml`, `robots.txt`, `404.html`) và 10 bộ kiểm thử tự động.',
+    ],
+    highlights: [
+      {
+        title: 'Multi-Page Prerender & Technical SEO',
+        text: 'Mỗi dự án có URL độc lập `/projects/<slug>/` được prerender thành HTML tĩnh, sinh canonical, Open Graph, JSON-LD có kiểm thử chống thông tin chưa xác thực và tự động `noindex` cho bản preview.',
+      },
+      {
+        title: 'Motion sống động & Có kỷ luật',
+        text: 'Chuyển động chỉ dùng thuộc tính GPU (`transform`, `opacity`), tự tạm dừng khi tab ẩn hoặc section ngoài viewport, hỗ trợ đầy đủ bàn phím và tôn trọng `prefers-reduced-motion`.',
+      },
+      {
+        title: 'Kiểm thử hồi quy toàn diện',
+        text: '10 bộ test Node + JSDOM kiểm tra đồng bộ cấu trúc, tương tác slider/swipe/marquee, motion lifecycle, smoke deployment và HTTP status / metadata SEO thực tế.',
+      },
+    ],
+    techColumns: [
+      {
+        icon: 'screen',
+        title: 'Frontend & Thiết kế',
+        items: ['React 19', 'Tailwind CSS 3', 'Custom Design Tokens', 'Responsive WebP & SVG'],
+      },
+      {
+        icon: 'spark',
+        title: 'Motion & Accessibility',
+        items: ['Web Animations API', 'Scroll-Linked SVG Route', 'Pointer Parallax & Spotlight', 'WCAG Focus & Reduced Motion'],
+      },
+      {
+        icon: 'database',
+        title: 'Build, SEO & Testing',
+        items: ['Vite 8 MPA + Prerender', 'Technical SEO & JSON-LD', 'Node Test + JSDOM', 'GitHub Pages Static Deploy'],
+      },
+    ],
+    lesson:
+      'Xây dựng chính trang portfolio của mình theo tiêu chuẩn sản phẩm thật — từ kiến trúc đa trang, SEO, tối ưu ảnh đến kiểm thử tự động — giúp mọi nâng cấp đều an toàn và minh bạch.',
+    nextStep:
+      'Tiếp tục bổ sung các dự án Fullstack mới cùng số liệu đo lường hiệu năng thực tế và ghi chép kỹ thuật chuyên sâu.',
+  },
+];
+
+export const PROJECTS_BY_SLUG = Object.fromEntries(PROJECTS.map((project) => [project.slug, project]));
+
+export function getProjectNeighbors(slug) {
+  const index = PROJECTS.findIndex((project) => project.slug === slug);
+  if (index === -1) return { prev: null, next: null };
+  const prev = PROJECTS[(index - 1 + PROJECTS.length) % PROJECTS.length];
+  const next = PROJECTS[(index + 1) % PROJECTS.length];
+  return { prev, next };
+}
