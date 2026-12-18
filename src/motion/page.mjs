@@ -1,6 +1,7 @@
 import { createSectionMotion } from './core.mjs';
 import { revealOnView } from './reveal.mjs';
 import { card3D, fadeUp, scaleIn, slideIn } from './presets.mjs';
+import { initInteractiveMotion } from './interactive.mjs';
 
 // Declarative motion for the sections that use the shared util. Targets are
 // chosen so they never overlap the legacy `.animate-booted` / marquee entrances
@@ -65,6 +66,7 @@ const presets = {
 
 export function initPageMotion(root = document, config = sectionMotions) {
   const disposers = [];
+  if (config === sectionMotions) disposers.push(initInteractiveMotion(root));
   config.forEach(({ section: selector, reveal = [], ambient = [] }) => {
     const section = root.querySelector(selector);
     if (!section) return;

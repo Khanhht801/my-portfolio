@@ -1,0 +1,783 @@
+/* ============================================================
+   LUMINOUS LIGHT EDITORIAL — Visual & Tactile Motion Upgrade
+   - Keeps the signature bright light aesthetic (Porcelain + Sky + Warm Amber)
+   - Unifies glass depth, layered shadows, typography crispness & micro-motion
+   - Respects prefers-reduced-motion and preserves marquee accessibility
+   ============================================================ */
+
+:root {
+  --surface-light: #fcfdff;
+  --surface-warm-tint: #fffcf7;
+  --surface-glass: rgba(255, 255, 255, 0.86);
+  --surface-glass-strong: rgba(255, 255, 255, 0.94);
+  --ink-strong: #13233b;
+  --ink-body: #44536a;
+  --ink-muted: #6e7d94;
+  --blue-primary: #007bff;
+  --blue-deep: #005ad6;
+  --blue-sky: #38bdf8;
+  --blue-soft: #eaf4ff;
+  --amber-primary: #ff8a00;
+  --amber-bright: #ffb347;
+  --amber-soft: #fff4e4;
+  --shadow-card-rest:
+    0 1px 2px rgba(19, 35, 59, 0.04),
+    0 12px 32px -12px rgba(0, 102, 224, 0.11),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  --shadow-card-hover:
+    0 4px 10px rgba(19, 35, 59, 0.05),
+    0 24px 48px -16px rgba(0, 102, 224, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ============================================================
+   GLOBAL POLISH — Scroll progress, tactile press, spotlight base
+   ============================================================ */
+#scroll-progress {
+  height: 3.5px;
+  background: linear-gradient(90deg, #0066e6 0%, #38bdf8 35%, #ff8a00 72%, #ffb347 100%);
+  background-size: 200% 100%;
+  box-shadow: 0 0 14px rgba(0, 123, 255, 0.45), 0 0 6px rgba(255, 138, 0, 0.3);
+  animation: progressShimmer 6s linear infinite;
+}
+
+@keyframes progressShimmer {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+/* Tactile press feedback on primary clickable buttons */
+.btn-shimmer,
+.about-action,
+.contact-actions > a,
+.project-tile__actions a,
+.project-tile__actions button,
+.site-header__cta {
+  will-change: transform;
+  transition:
+    transform 240ms var(--ease-out-expo),
+    box-shadow 240ms var(--ease-out-expo),
+    background-color 200ms ease,
+    border-color 200ms ease,
+    color 200ms ease;
+}
+
+.btn-shimmer:active,
+.about-action:active,
+.contact-actions > a:active,
+.project-tile__actions a:active,
+.project-tile__actions button:active {
+  transform: scale(0.97) !important;
+}
+
+/* Shared pointer-tracking spotlight overlay (driven by --mx / --my in JS) */
+.fx-spotlight {
+  position: relative;
+}
+
+.fx-spotlight::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: var(--spot-opacity, 0);
+  background: radial-gradient(
+    280px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(0, 123, 255, 0.11),
+    rgba(255, 138, 0, 0.05) 45%,
+    transparent 75%
+  );
+  transition: opacity 280ms ease;
+}
+
+/* ============================================================
+   01. NAVBAR — Crisp luminous glass pill & lively active state
+   ============================================================ */
+.site-header {
+  background: rgba(255, 252, 248, 0.88);
+  -webkit-backdrop-filter: blur(12px) saturate(140%);
+  backdrop-filter: blur(12px) saturate(140%);
+}
+
+.site-header.is-scrolled {
+  border-color: rgba(255, 255, 255, 0.88);
+  background: rgba(255, 253, 250, 0.82);
+  box-shadow:
+    0 18px 42px -12px rgba(19, 35, 59, 0.14),
+    0 0 0 1px rgba(0, 123, 255, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.96);
+  -webkit-backdrop-filter: blur(22px) saturate(175%);
+  backdrop-filter: blur(22px) saturate(175%);
+}
+
+.site-brand:hover .site-brand__logo {
+  transform: scale(1.09) rotate(-4deg);
+  box-shadow: 0 6px 16px rgba(0, 123, 255, 0.28);
+}
+
+.site-nav-link {
+  color: var(--ink-strong);
+  font-weight: 600;
+}
+
+.site-nav-link:hover,
+.site-nav-link.nav-link-active {
+  background: rgba(0, 123, 255, 0.065);
+}
+
+.site-header__cta {
+  background: linear-gradient(135deg, #007bff 0%, #0062e6 100%);
+  box-shadow:
+    0 10px 24px -6px rgba(0, 123, 255, 0.42),
+    inset 0 1px 0 rgba(255, 255, 255, 0.32);
+}
+
+.site-header__cta:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 14px 28px -6px rgba(0, 123, 255, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.42);
+}
+
+/* ============================================================
+   02. HERO — Sunlit airy studio + living layered parallax
+   ============================================================ */
+.hero-section {
+  background-color: #fffcf8;
+  background-image:
+    radial-gradient(ellipse 56% 52% at 82% 24%, rgba(56, 189, 248, 0.14), transparent 65%),
+    radial-gradient(ellipse 46% 44% at 14% 78%, rgba(255, 166, 43, 0.12), transparent 64%),
+    radial-gradient(rgba(0, 123, 255, 0.06) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 24px 24px;
+}
+
+/* Harmonize "Xin chào!" badge with the bright editorial glass language */
+.hero-hello-badge {
+  border: 1px solid rgba(0, 123, 255, 0.22);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--ink-strong);
+  box-shadow:
+    0 6px 18px -6px rgba(0, 102, 224, 0.18),
+    inset 0 1px 0 #fff;
+  transform: rotate(-1.5deg);
+  transition: transform 280ms var(--ease-spring), box-shadow 240ms ease;
+}
+
+.hero-hello-badge:hover {
+  transform: rotate(0deg) translateY(-1px);
+  box-shadow: 0 10px 22px -6px rgba(255, 138, 0, 0.24);
+}
+
+.hero-hello-badge span {
+  border-radius: 2px;
+  background: linear-gradient(135deg, #007bff, #ff8a00);
+}
+
+/* Vibrant name & role gradient */
+.hero-name-accent {
+  background: linear-gradient(115deg, #0066e6 0%, #0088ff 48%, #22a6ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-section .animated-text-gradient {
+  background: linear-gradient(115deg, #ff7b00 0%, #ff9d1c 45%, #f59e0b 70%, #ff7b00 100%);
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gradientShift 5.5s ease infinite;
+}
+
+/* Living portrait composition with CSS-var parallax offsets */
+.hero-portrait-blob {
+  background: linear-gradient(140deg, #2b9bff 0%, #0077f6 52%, #0054c2 100%);
+  box-shadow:
+    0 32px 72px -14px rgba(0, 105, 230, 0.34),
+    inset 0 2px 24px rgba(255, 255, 255, 0.35);
+  transform: translate3d(calc(var(--px, 0px) * -0.55), calc(var(--py, 0px) * -0.55), 0) rotate(-5deg);
+  animation: heroBlobMorph 11s ease-in-out infinite;
+  will-change: transform, border-radius;
+}
+
+@keyframes heroBlobMorph {
+  0%, 100% {
+    border-radius: 43% 57% 48% 52% / 54% 40% 60% 46%;
+  }
+  33% {
+    border-radius: 50% 50% 42% 58% / 46% 52% 48% 54%;
+  }
+  66% {
+    border-radius: 40% 60% 54% 46% / 58% 44% 56% 42%;
+  }
+}
+
+.hero-portrait-ring {
+  transform: translate3d(calc(var(--px, 0px) * 0.45), calc(var(--py, 0px) * 0.45), 0) rotate(8deg);
+  animation: heroRingBreathe 14s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes heroRingBreathe {
+  from { border-radius: 48% 52% 44% 56% / 55% 46% 54% 45%; }
+  to   { border-radius: 54% 46% 52% 48% / 46% 56% 44% 54%; }
+}
+
+.hero-portrait-spark {
+  animation: heroSparkTwinkle 3.8s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes heroSparkTwinkle {
+  0%, 100% { transform: rotate(-12deg) scale(1); opacity: 0.92; }
+  50%      { transform: rotate(4deg) scale(1.18); opacity: 1; }
+}
+
+.hero-portrait-stage img {
+  transform: translate3d(calc(var(--px, 0px) * 0.25), calc(var(--py, 0px) * 0.2), 0);
+  transition: transform 280ms var(--ease-out-expo), filter 350ms ease;
+}
+
+.hero-portrait-stage:hover img {
+  transform: translate3d(calc(var(--px, 0px) * 0.25), calc(var(--py, 0px) * 0.2 - 3px), 0) scale(1.025);
+  filter: drop-shadow(0 28px 38px rgba(0, 82, 185, 0.22));
+}
+
+.hero-floating-badge {
+  background: linear-gradient(135deg, #0b84ff 0%, #0066e6 100%);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  box-shadow:
+    0 16px 32px -8px rgba(0, 91, 204, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.hero-badge-role {
+  animation: heroBadgeFloatA 5.8s ease-in-out infinite;
+  will-change: transform;
+}
+
+.hero-badge-status {
+  animation: heroBadgeFloatB 6.6s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes heroBadgeFloatA {
+  0%, 100% { transform: translate3d(calc(var(--px, 0px) * 0.85), calc(var(--py, 0px) * 0.85), 0) rotate(-7deg); }
+  50%      { transform: translate3d(calc(var(--px, 0px) * 0.85), calc(var(--py, 0px) * 0.85 - 7px), 0) rotate(-5.5deg); }
+}
+
+@keyframes heroBadgeFloatB {
+  0%, 100% { transform: translate3d(calc(var(--px, 0px) * -0.75), calc(var(--py, 0px) * -0.75), 0) rotate(7deg); }
+  50%      { transform: translate3d(calc(var(--px, 0px) * -0.75), calc(var(--py, 0px) * -0.75 + 7px), 0) rotate(5.5deg); }
+}
+
+/* Luminous shimmer pass across bottom expertise strip */
+.hero-skill-strip {
+  background: linear-gradient(95deg, #005ad6 0%, #0a84ff 48%, #0068e8 100%);
+  box-shadow: 0 -12px 32px rgba(0, 114, 245, 0.22);
+}
+
+.hero-skill-strip__inner {
+  position: relative;
+}
+
+.hero-skill-strip__inner span {
+  transition: transform 220ms var(--ease-spring), text-shadow 220ms ease;
+}
+
+.hero-skill-strip__inner span:hover {
+  transform: translateY(-2px);
+  text-shadow: 0 0 16px rgba(255, 255, 255, 0.55);
+}
+
+/* ============================================================
+   SOFTEN REPETITIVE CORNER ARCS — Keep airy depth, reduce clutter
+   ============================================================ */
+.about-showcase__orb--bottom,
+.journey-section::after,
+.tech-section::before,
+.tech-section::after,
+.testimonials-section::before,
+.testimonials-section::after,
+.contact-section::before,
+.contact-section::after {
+  opacity: 0.42;
+  filter: blur(18px);
+}
+
+.section-corner-index,
+.about-showcase__index.section-corner-index,
+.journey-section__index.section-corner-index,
+.testimonials-section__index.section-corner-index {
+  opacity: 0.65;
+}
+
+/* ============================================================
+   03. WORK / PROJECT GALLERY — Crisp glass tiles & vivid hover
+   ============================================================ */
+.project-gallery {
+  background:
+    radial-gradient(ellipse 48% 45% at 6% 12%, rgba(56, 189, 248, 0.14), transparent 62%),
+    radial-gradient(ellipse 44% 48% at 94% 88%, rgba(255, 166, 43, 0.12), transparent 62%),
+    #fafcff;
+}
+
+.project-tile {
+  border: 1px solid rgba(19, 35, 59, 0.085);
+  border-radius: 1.45rem;
+  background: var(--surface-glass-strong);
+  box-shadow: var(--shadow-card-rest);
+  transition:
+    transform 320ms var(--ease-out-expo),
+    box-shadow 320ms var(--ease-out-expo),
+    border-color 240ms ease;
+}
+
+.project-tile:hover {
+  transform: translateY(-7px);
+  border-color: rgba(0, 123, 255, 0.42);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.project-tile--blue {
+  border-color: rgba(0, 123, 255, 0.22);
+  background: linear-gradient(160deg, #f5faff 0%, #eaf4ff 100%);
+}
+
+/* Keep card 03 cohesive with bright theme while preserving its distinctive accent */
+.project-tile--dark {
+  border-color: rgba(14, 79, 145, 0.26);
+  background: linear-gradient(145deg, #163e63 0%, #0f2a44 100%);
+  box-shadow:
+    0 18px 40px -14px rgba(15, 42, 68, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.project-tile--dark.fx-spotlight::before {
+  background: radial-gradient(
+    280px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(96, 175, 255, 0.22),
+    rgba(255, 166, 43, 0.08) 48%,
+    transparent 76%
+  );
+}
+
+.project-tile__media img {
+  transition: transform 560ms var(--ease-out-expo), filter 380ms ease;
+}
+
+.project-tile:hover .project-tile__media img {
+  transform: scale(1.06);
+  filter: saturate(1.08) contrast(1.02);
+}
+
+.project-tile__number {
+  transition: transform 360ms var(--ease-out-expo), opacity 280ms ease;
+}
+
+.project-tile:hover .project-tile__number {
+  transform: translateY(-4px) scale(1.04);
+}
+
+.project-tile__badges span {
+  box-shadow: 0 6px 14px rgba(0, 48, 115, 0.2);
+  transition: transform 240ms var(--ease-spring);
+}
+
+.project-tile:hover .project-tile__badges span {
+  transform: translateY(-1px);
+}
+
+.project-tile__actions a {
+  background: linear-gradient(135deg, #0a84ff 0%, #0066e6 100%);
+  box-shadow: 0 8px 18px -6px rgba(0, 123, 255, 0.42);
+}
+
+.project-tile__actions a:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 22px -6px rgba(0, 123, 255, 0.52);
+}
+
+.project-tile__actions a svg {
+  transition: transform 220ms var(--ease-spring);
+}
+
+.project-tile__actions a:hover svg {
+  transform: translateX(3px);
+}
+
+.project-gallery .project-tile__actions button {
+  font-weight: 700;
+  border-width: 1.5px;
+}
+
+.project-gallery .project-tile__actions button:hover {
+  transform: translateY(-1px);
+  background: linear-gradient(135deg, #fff7eb, #ffedd5);
+  box-shadow: 0 8px 18px -6px rgba(255, 138, 0, 0.3);
+}
+
+/* ============================================================
+   04. ABOUT — Gallery frame depth, Ken Burns slide & bouncy values
+   ============================================================ */
+.about-showcase {
+  background-color: #fffdfa;
+  background-image:
+    radial-gradient(ellipse 46% 42% at 12% 18%, rgba(0, 123, 255, 0.09), transparent 62%),
+    radial-gradient(ellipse 42% 40% at 88% 82%, rgba(255, 158, 44, 0.1), transparent 60%),
+    radial-gradient(rgba(0, 123, 255, 0.06) 0.8px, transparent 0.8px);
+  background-size: 100% 100%, 100% 100%, 24px 24px;
+}
+
+.about-visual__backdrop {
+  transition: transform 500ms var(--ease-out-expo), box-shadow 500ms ease;
+}
+
+.about-visual:hover .about-visual__backdrop {
+  transform: rotate(6.5deg) translate(4px, -4px);
+  box-shadow: 0 40px 80px -14px rgba(0, 94, 204, 0.28);
+}
+
+.about-visual__sticker {
+  border-color: rgba(0, 123, 255, 0.18);
+  background: rgba(255, 255, 255, 0.94);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 12px 28px -8px rgba(0, 65, 150, 0.18);
+  animation: aboutStickerFloat 5.6s ease-in-out infinite;
+}
+
+@keyframes aboutStickerFloat {
+  0%, 100% { transform: rotate(5deg) translateY(0); }
+  50%      { transform: rotate(3.2deg) translateY(-6px); }
+}
+
+.about-slider__frame {
+  box-shadow:
+    0 28px 64px -18px rgba(19, 35, 59, 0.24),
+    0 0 0 1px rgba(0, 123, 255, 0.08);
+  transition: transform 360ms var(--ease-out-expo), box-shadow 360ms ease;
+}
+
+.about-slider__frame:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 34px 72px -18px rgba(0, 88, 204, 0.26),
+    0 0 0 1px rgba(0, 123, 255, 0.2);
+}
+
+/* Gentle cinematic zoom when each portrait slide becomes active */
+.about-slider__slides li img {
+  transform: scale(1.06);
+  transition: transform 2800ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.about-slider__slides li.opacity-100 img {
+  transform: scale(1);
+}
+
+/* Signature orange highlight shimmer */
+.about-story__quote .about-story__quote-highlight {
+  background: linear-gradient(120deg, #ff8a00 0%, #ffa326 52%, #ff7b00 100%);
+  box-shadow: 0 10px 26px -10px rgba(255, 138, 0, 0.45);
+}
+
+/* Interactive 3-column values strip */
+.about-values {
+  border-color: rgba(19, 35, 59, 0.12);
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.72);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  overflow: hidden;
+}
+
+.about-values li {
+  transition: background-color 240ms ease, transform 240ms var(--ease-out-expo);
+}
+
+.about-values li:hover {
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.about-values .about-values__icon {
+  transition: transform 320ms var(--ease-spring), box-shadow 260ms ease;
+}
+
+.about-values li:hover .about-values__icon {
+  transform: translateY(-2px) rotate(-6deg) scale(1.08);
+  box-shadow: 0 10px 20px -6px rgba(255, 138, 0, 0.28);
+}
+
+.about-values li:nth-child(2):hover .about-values__icon {
+  box-shadow: 0 10px 20px -6px rgba(0, 123, 255, 0.28);
+}
+
+/* ============================================================
+   05. EXPERIENCE — Scroll-lit milestones & luminous cards
+   ============================================================ */
+.journey-section {
+  background-color: #f9fcff;
+  background-image:
+    radial-gradient(ellipse 46% 42% at 88% 14%, rgba(56, 189, 248, 0.12), transparent 62%),
+    radial-gradient(ellipse 42% 46% at 8% 84%, rgba(255, 158, 44, 0.11), transparent 62%),
+    radial-gradient(rgba(0, 123, 255, 0.08) 0.75px, transparent 0.75px);
+  background-size: 100% 100%, 100% 100%, 24px 24px;
+}
+
+.journey-item__node {
+  transition:
+    transform 320ms var(--ease-spring),
+    border-color 280ms ease,
+    box-shadow 320ms ease;
+}
+
+.journey-item.is-active-milestone .journey-item__node {
+  transform: scale(1.16);
+  border-color: var(--amber-primary);
+  box-shadow: 0 0 0 7px rgba(255, 138, 0, 0.16), 0 6px 14px rgba(0, 123, 255, 0.2);
+}
+
+.journey-card {
+  border-color: rgba(0, 123, 255, 0.18);
+  background: var(--surface-glass-strong);
+  box-shadow: var(--shadow-card-rest);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  transition:
+    transform 320ms var(--ease-out-expo),
+    box-shadow 320ms var(--ease-out-expo),
+    border-color 240ms ease;
+}
+
+.journey-item.is-active-milestone .journey-card {
+  border-color: rgba(0, 123, 255, 0.36);
+  box-shadow:
+    0 18px 42px -16px rgba(0, 102, 224, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 1);
+}
+
+.journey-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(0, 123, 255, 0.48);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.journey-card__tags li {
+  transition: transform 220ms var(--ease-spring), border-color 200ms ease, color 200ms ease, background-color 200ms ease;
+}
+
+.journey-card__tags li:hover {
+  transform: translateY(-2px);
+  border-color: rgba(0, 123, 255, 0.42);
+  background: #f0f7ff;
+  color: #0062d6;
+}
+
+.journey-card__media {
+  box-shadow: 0 12px 28px -12px rgba(19, 35, 59, 0.22);
+}
+
+.journey-card__media img {
+  transition: transform 560ms var(--ease-out-expo), filter 380ms ease;
+}
+
+.journey-card:hover .journey-card__media img {
+  transform: scale(1.06);
+  filter: saturate(1.06);
+}
+
+/* ============================================================
+   06. CAPABILITIES (TECH STACK) — Bright glass ribbon & vivid brand glow
+   ============================================================ */
+.tech-section {
+  background:
+    radial-gradient(ellipse 52% 46% at 10% 18%, rgba(56, 189, 248, 0.14), transparent 62%),
+    radial-gradient(ellipse 46% 46% at 90% 82%, rgba(255, 166, 43, 0.13), transparent 60%),
+    linear-gradient(180deg, #fffdf9 0%, #f6faff 55%, #fffcf7 100%);
+}
+
+.tech-row-heading > div {
+  background: linear-gradient(135deg, #0a84ff 0%, #0066e6 100%);
+  box-shadow:
+    0 10px 24px -8px rgba(0, 123, 255, 0.38),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.tech-marquee {
+  border: 1px solid rgba(0, 123, 255, 0.12);
+  border-radius: 1.55rem;
+  background: rgba(255, 255, 255, 0.84);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  box-shadow:
+    0 20px 44px -18px rgba(0, 102, 224, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.98);
+}
+
+.tech-icon-card {
+  width: 3.85rem;
+  height: 3.85rem;
+  border-radius: 1.1rem;
+  border: 1px solid rgba(19, 35, 59, 0.08);
+  background: #ffffff;
+  box-shadow:
+    0 8px 20px -8px rgba(19, 35, 59, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 1);
+  transition:
+    transform 300ms var(--ease-spring),
+    border-color 220ms ease,
+    background-color 220ms ease,
+    box-shadow 260ms ease;
+}
+
+.tech-icon-logo {
+  transition: transform 300ms var(--ease-spring);
+}
+
+@media (hover: hover) {
+  .tech-stack-item:hover .tech-icon-card {
+    transform: translateY(-6px) rotate(-3deg) scale(1.06);
+    border-color: var(--tech-color, #007bff);
+    background: var(--tech-tint, #f5f9ff);
+    box-shadow:
+      0 16px 30px -10px color-mix(in srgb, var(--tech-color, #007bff) 42%, transparent),
+      0 4px 12px rgba(19, 35, 59, 0.08);
+  }
+
+  .tech-stack-item:hover .tech-icon-logo {
+    transform: scale(1.12) rotate(3deg);
+  }
+}
+
+/* ============================================================
+   07. TESTIMONIALS — Luminous glass cards + hover focus contrast
+   ============================================================ */
+.testimonials-section {
+  background-color: #fafdff;
+  background-image:
+    radial-gradient(ellipse 46% 42% at 18% 20%, rgba(56, 189, 248, 0.12), transparent 60%),
+    radial-gradient(ellipse 44% 42% at 82% 80%, rgba(255, 166, 43, 0.11), transparent 60%);
+}
+
+.testimonial-card {
+  border: 1px solid rgba(0, 123, 255, 0.12);
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: var(--shadow-card-rest);
+  transition:
+    transform 300ms var(--ease-out-expo),
+    box-shadow 300ms var(--ease-out-expo),
+    border-color 220ms ease,
+    opacity 240ms ease;
+}
+
+.testimonial-card__text::before {
+  background: linear-gradient(135deg, #007bff 0%, #38bdf8 60%, #ff8a00 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px) scale(1.015);
+  border-color: rgba(0, 123, 255, 0.42);
+  box-shadow:
+    0 22px 42px -16px rgba(0, 105, 230, 0.28),
+    0 4px 12px rgba(19, 35, 59, 0.06);
+}
+
+/* Gently de-emphasize sibling cards when reading one card in a column */
+@media (hover: hover) {
+  .testimonials-track:hover .testimonial-card:not(:hover) {
+    opacity: 0.78;
+  }
+}
+
+.testimonial-card__avatar {
+  transition: transform 280ms var(--ease-spring), box-shadow 240ms ease;
+}
+
+.testimonial-card:hover .testimonial-card__avatar {
+  transform: scale(1.08);
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.35);
+}
+
+/* ============================================================
+   08. CONTACT — Sunlit bright CTA stage + vivid hover feedback
+   ============================================================ */
+.contact-section {
+  background:
+    radial-gradient(ellipse 52% 48% at 15% 15%, rgba(56, 189, 248, 0.15), transparent 58%),
+    radial-gradient(ellipse 48% 48% at 86% 84%, rgba(255, 166, 43, 0.14), transparent 58%),
+    #fcfdff;
+}
+
+.contact-section .contact-email {
+  background: linear-gradient(135deg, #ff8a00 0%, #ff6f00 100%);
+  box-shadow:
+    0 14px 30px -8px rgba(255, 126, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.contact-section .contact-email:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #ff991f 0%, #ff7b00 100%);
+  box-shadow:
+    0 20px 36px -8px rgba(255, 126, 0, 0.54),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+.contact-section .contact-social {
+  border-color: rgba(19, 35, 59, 0.11);
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: var(--shadow-card-rest);
+}
+
+.contact-section .contact-social:hover {
+  transform: translateY(-3px);
+  border-color: rgba(0, 123, 255, 0.45);
+  background: #ffffff;
+  box-shadow: var(--shadow-card-hover);
+}
+
+.contact-section .contact-social svg {
+  transition: transform 280ms var(--ease-spring);
+}
+
+.contact-section .contact-social:hover svg {
+  transform: scale(1.14) rotate(-5deg);
+}
+
+/* ============================================================
+   ACCESSIBILITY — Respect prefers-reduced-motion cleanly
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  #scroll-progress,
+  .hero-section .animated-text-gradient,
+  .hero-portrait-blob,
+  .hero-portrait-ring,
+  .hero-portrait-spark,
+  .hero-badge-role,
+  .hero-badge-status,
+  .about-visual__sticker {
+    animation: none !important;
+  }
+
+  .hero-portrait-blob,
+  .hero-portrait-ring,
+  .hero-portrait-stage img,
+  .about-slider__slides li img {
+    transform: none !important;
+  }
+
+  .fx-spotlight::before {
+    display: none;
+  }
+}

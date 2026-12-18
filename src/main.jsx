@@ -6,6 +6,7 @@ import '../about.css';
 import '../experience.css';
 import '../section-headings.css';
 import '../testimonials.css';
+import './styles/vivid-upgrade.css';
 import App from './App.jsx';
 
 const root = document.getElementById('root');
