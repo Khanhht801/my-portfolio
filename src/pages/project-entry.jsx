@@ -1,5 +1,6 @@
 import React from 'react';
 import { createRoot, hydrateRoot } from 'react-dom/client';
+import '../motion/ambient.css';
 import ProjectDetailPage from './ProjectDetailPage.jsx';
 import './project-detail.css';
 
