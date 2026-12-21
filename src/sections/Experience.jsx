@@ -19,8 +19,41 @@ export default function Experience() {
     </header>
     <div className="journey-layout">
       <ol className="journey-timeline" aria-label="Các cột mốc kinh nghiệm và học tập">
-        {/* 01 · Work */}
-        <li className="journey-item journey-item--current reveal-on-scroll is-visible animate-booted" data-anim="animate__fadeInUp" data-delay={0}>
+        {/* 01 · Education */}
+        <li className="journey-item journey-item--education reveal-on-scroll is-visible animate-booted" data-anim="animate__fadeInUp" data-delay={0}>
+          <time className="journey-item__date" dateTime="2024-09">
+            <span>T9</span><strong>2024</strong><small>hiện tại</small>
+          </time>
+          <div className="journey-item__rail" aria-hidden="true"><span className="journey-item__node"><i /></span></div>
+          <article className="journey-card">
+            <div className="journey-card__topline">
+              <span className="journey-card__type"><svg className="journey-card__type-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v6c4 3 8 3 12 0v-6m4-2v8"/></svg>HỌC THUẬT</span>
+              <span className="journey-card__number">01 / 03</span>
+            </div>
+            <div className="journey-card__heading">
+              <h3>Chuyên ngành Tin học ứng dụng</h3>
+              <p>Trường Cao đẳng Lạng Sơn</p>
+            </div>
+            <div className="journey-card__content">
+              <div className="journey-card__details">
+                <ul className="journey-card__bullets">
+                  <li>Duy trì GPA <strong>3.7/4.0</strong>, định hướng tốt nghiệp loại Giỏi.</li>
+                  <li>Học phát triển web, cơ sở dữ liệu và xây dựng ứng dụng thực tế.</li>
+                  <li>Nhận Học bổng Khuyến khích Học tập Xuất sắc trong 3 học kỳ liên tiếp.</li>
+                </ul>
+                <ul className="journey-card__tags" aria-label="Kiến thức chuyên môn">
+                  <li>Frontend</li><li>Backend</li><li>Database</li><li>Git</li><li>Web Development</li>
+                </ul>
+              </div>
+              <figure className="journey-card__media">
+                <img src="image/kn3.webp" alt="Sinh viên học tập đại diện cho hành trình học thuật" width={1000} height={750} loading="lazy" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/logo.webp') event.currentTarget.src = 'image/logo.webp'; }} />
+                <figcaption><span />Academic journey</figcaption>
+              </figure>
+            </div>
+          </article>
+        </li>
+        {/* 02 · Work */}
+        <li className="journey-item journey-item--current reveal-on-scroll is-visible animate-booted" data-anim="animate__fadeInUp" data-delay="0.1">
           <time className="journey-item__date" dateTime="2025-08">
             <span>T8</span><strong>2025</strong><small>HIỆN TẠI</small>
           </time>
@@ -28,7 +61,7 @@ export default function Experience() {
           <article className="journey-card">
             <div className="journey-card__topline">
               <span className="journey-card__type"><svg className="journey-card__type-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12a24 24 0 0 0 18 0m-9 0v3"/></svg>KINH NGHIỆM LÀM VIỆC</span>
-              <span className="journey-card__number">01 / 03</span>
+              <span className="journey-card__number">02 / 03</span>
             </div>
             <div className="journey-card__heading">
               <h3>Nhân viên Văn phòng &amp; Quản lý <span className="journey-card__title-accent">Website</span></h3>
@@ -53,8 +86,8 @@ export default function Experience() {
             </div>
           </article>
         </li>
-        {/* 02 · Project */}
-        <li className="journey-item journey-item--project reveal-on-scroll is-visible animate-booted" data-anim="animate__fadeInUp" data-delay="0.1">
+        {/* 03 · Project */}
+        <li className="journey-item journey-item--project reveal-on-scroll is-visible animate-booted" data-anim="animate__fadeInUp" data-delay="0.2">
           <time className="journey-item__date" dateTime={2026}>
             <span>NĂM</span><strong>2026</strong><small>DỰ ÁN</small>
           </time>
@@ -62,7 +95,7 @@ export default function Experience() {
           <article className="journey-card">
             <div className="journey-card__topline">
               <span className="journey-card__type"><svg className="journey-card__type-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="13" rx="2"/><path d="m9 7-3 3 3 3m6-6 3 3-3 3M2 21h20l-2-5H4l-2 5Z"/></svg>DỰ ÁN HỌC THUẬT</span>
-              <span className="journey-card__number">02 / 03</span>
+              <span className="journey-card__number">03 / 03</span>
             </div>
             <div className="journey-card__heading">
               <h3>FutureLearn</h3>
@@ -83,39 +116,6 @@ export default function Experience() {
               <figure className="journey-card__media">
                 <img src="image/futurelearn.webp" alt="Giao diện nền tảng học tập FutureLearn" width={1000} height={750} loading="lazy" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/logo.webp') event.currentTarget.src = 'image/logo.webp'; }} />
                 <figcaption><span />FUTURELEARN</figcaption>
-              </figure>
-            </div>
-          </article>
-        </li>
-        {/* 03 · Education */}
-        <li className="journey-item journey-item--education reveal-on-scroll is-visible animate-booted" data-anim="animate__fadeInUp" data-delay="0.2">
-          <time className="journey-item__date" dateTime={2024}>
-            <span>T9</span><strong>2024</strong><small>hiện tại</small>
-          </time>
-          <div className="journey-item__rail" aria-hidden="true"><span className="journey-item__node"><i /></span></div>
-          <article className="journey-card">
-            <div className="journey-card__topline">
-              <span className="journey-card__type"><svg className="journey-card__type-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v6c4 3 8 3 12 0v-6m4-2v8"/></svg>HỌC THUẬT</span>
-              <span className="journey-card__number">03 / 03</span>
-            </div>
-            <div className="journey-card__heading">
-              <h3>Chuyên ngành Tin học ứng dụng</h3>
-              <p>Trường Cao đẳng Lạng Sơn</p>
-            </div>
-            <div className="journey-card__content">
-              <div className="journey-card__details">
-                <ul className="journey-card__bullets">
-                  <li>Duy trì GPA <strong>3.7/4.0</strong>, định hướng tốt nghiệp loại Giỏi.</li>
-                  <li>Học phát triển web, cơ sở dữ liệu và xây dựng ứng dụng thực tế.</li>
-                  <li>Nhận Học bổng Khuyến khích Học tập Xuất sắc trong 3 học kỳ liên tiếp.</li>
-                </ul>
-                <ul className="journey-card__tags" aria-label="Kiến thức chuyên môn">
-                  <li>Frontend</li><li>Backend</li><li>Database</li><li>Git</li><li>Web Development</li>
-                </ul>
-              </div>
-              <figure className="journey-card__media">
-                <img src="image/kn3.webp" alt="Sinh viên học tập đại diện cho hành trình học thuật" width={1000} height={750} loading="lazy" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/logo.webp') event.currentTarget.src = 'image/logo.webp'; }} />
-                <figcaption><span />Academic journey</figcaption>
               </figure>
             </div>
           </article>
