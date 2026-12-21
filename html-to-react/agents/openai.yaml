@@ -1,0 +1,4 @@
+interface:
+  display_name: "HTML to React"
+  short_description: "Match original HTML in React with adaptive CSS choices"
+  default_prompt: "Use $html-to-react to convert the supplied HTML into working React that matches the original appearance, responsive behavior, and interactions. Organize components, props, and state to fit the target project. Follow any requested CSS approach; otherwise choose CSS based on fidelity and project constraints, and verify the result against the source."
