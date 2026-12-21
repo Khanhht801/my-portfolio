@@ -40,7 +40,6 @@
   background: linear-gradient(90deg, #0066e6 0%, #38bdf8 35%, #ff8a00 72%, #ffb347 100%);
   background-size: 200% 100%;
   box-shadow: 0 0 14px rgba(0, 123, 255, 0.45), 0 0 6px rgba(255, 138, 0, 0.3);
-  animation: progressShimmer 6s linear infinite;
 }
 
 @keyframes progressShimmer {
@@ -55,7 +54,6 @@
 .project-tile__actions a,
 .project-tile__actions button,
 .site-header__cta {
-  will-change: transform;
   transition:
     transform 240ms var(--ease-out-expo),
     box-shadow 240ms var(--ease-out-expo),
@@ -98,20 +96,20 @@
    01. NAVBAR — Crisp luminous glass pill & lively active state
    ============================================================ */
 .site-header {
-  background: rgba(255, 252, 248, 0.88);
-  -webkit-backdrop-filter: blur(12px) saturate(140%);
-  backdrop-filter: blur(12px) saturate(140%);
+  background: rgba(255, 252, 248, 0.97);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
 }
 
 .site-header.is-scrolled {
   border-color: rgba(255, 255, 255, 0.88);
-  background: rgba(255, 253, 250, 0.82);
+  background: rgba(255, 253, 250, 0.97);
   box-shadow:
     0 18px 42px -12px rgba(19, 35, 59, 0.14),
     0 0 0 1px rgba(0, 123, 255, 0.08),
     inset 0 1px 0 rgba(255, 255, 255, 0.96);
-  -webkit-backdrop-filter: blur(22px) saturate(175%);
-  backdrop-filter: blur(22px) saturate(175%);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
 }
 
 .site-brand:hover .site-brand__logo {
@@ -202,8 +200,8 @@
     0 32px 72px -14px rgba(0, 105, 230, 0.34),
     inset 0 2px 24px rgba(255, 255, 255, 0.35);
   transform: translate3d(calc(var(--px, 0px) * -0.55), calc(var(--py, 0px) * -0.55), 0) rotate(-5deg);
-  animation: heroBlobMorph 11s ease-in-out infinite;
-  will-change: transform, border-radius;
+  /* Keep the organic silhouette static; pointer parallax supplies the motion. */
+  animation: none;
 }
 
 @keyframes heroBlobMorph {
@@ -220,8 +218,7 @@
 
 .hero-portrait-ring {
   transform: translate3d(calc(var(--px, 0px) * 0.45), calc(var(--py, 0px) * 0.45), 0) rotate(8deg);
-  animation: heroRingBreathe 14s ease-in-out infinite alternate;
-  will-change: transform;
+  animation: none;
 }
 
 @keyframes heroRingBreathe {

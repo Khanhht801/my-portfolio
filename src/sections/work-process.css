@@ -97,7 +97,7 @@
 .work-process__note-label { padding-left: .9rem; border-left: 1px solid #8fbcff; color: #25456b; font: 500 .65rem/2 'JetBrains Mono', monospace; }
 .work-process svg.work-process__note-flight { position: absolute; z-index: 0; left: 34%; bottom: 10px; width: 45%; height: 140px; pointer-events: none; }
 @supports (backdrop-filter: blur(1px)) {
-  .work-process__surface { background: linear-gradient(125deg, #ffffffa6, #f4f8ff99 50%, #d7e9ff80); backdrop-filter: blur(14px); }
+  .work-process__surface { background: linear-gradient(125deg, #fff, #f4f8ff 50%, #e6f1ff); }
 }
 @media (max-width: 1100px) and (min-width: 768px) {
   .work-process__surface, .work-process__step:nth-child(even) .work-process__surface { grid-template-columns: 3rem minmax(0, 1fr) minmax(190px, .8fr); padding: 1.5rem; gap: 1.25rem; min-height: clamp(240px, calc(70svh - 200px), 480px); }
@@ -109,7 +109,7 @@
   .work-process { padding-inline: 1rem; }
   .work-process__steps { padding-left: 35px; }
   .work-process__step { margin-bottom: 3rem; scroll-margin-top: 9rem; }
-  .work-process__surface, .work-process__step:nth-child(even) .work-process__surface { grid-template-columns: 2.6rem minmax(0, 1fr); gap: .8rem; padding: 1.25rem 1rem; min-height: 0; border-radius: 1.5rem; backdrop-filter: blur(7px); }
+  .work-process__surface, .work-process__step:nth-child(even) .work-process__surface { grid-template-columns: 2.6rem minmax(0, 1fr); gap: .8rem; padding: 1.25rem 1rem; min-height: 0; border-radius: 1.5rem; }
   .work-process__step .work-process__copy,
   .work-process__step:nth-child(even) .work-process__copy { grid-column: 2; grid-row: 1; }
   /* Mobile: minh họa thu nhỏ, đặt góc phải-trên thẻ, không chiếm thêm hàng và không đè chữ */

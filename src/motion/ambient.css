@@ -13,6 +13,15 @@
 @keyframes fx-orb-drift { from { transform: translate3d(0, 0, 0) scale(.96); } to { transform: translate3d(18px, -32px, 0) scale(1.04); } }
 @keyframes fx-spark-drift { from { transform: translateY(0) rotate(25deg); } to { transform: translateY(-24px) rotate(75deg); } }
 @keyframes fx-wave-breathe { from { transform: translateX(-8px) scaleX(.99); } to { transform: translateX(8px) scaleX(1.02); } }
+/* Gate legacy CSS loops as well as the shared fx-* decorations. Pausing keeps
+   their timeline intact when returning to a section or the browser tab. */
+[data-motion-active="false"],
+[data-motion-active="false"] [class],
+[data-motion-active="false"] [class]::before,
+[data-motion-active="false"] [class]::after {
+  animation-play-state: paused !important;
+  will-change: auto !important;
+}
 @media (prefers-reduced-motion: reduce) {
   .fx-orb, .fx-spark, .fx-float, .fx-wave { animation: none !important; }
 }

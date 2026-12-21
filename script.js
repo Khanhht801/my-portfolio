@@ -513,15 +513,24 @@ export const initApp = () => {
     }, { passive: false });
 
     let dotsFrame = 0;
-    const followProjectDots = () => {
-      updateProjectDots();
+    let lastDotsUpdate = -Infinity;
+    const followProjectDots = (now = 0) => {
+      // Indicators only change once per card; avoid querying animation state
+      // on every display frame while the user scrolls past the gallery.
+      if (now - lastDotsUpdate >= 100) {
+        updateProjectDots();
+        lastDotsUpdate = now;
+      }
       dotsFrame = requestAnimationFrame(followProjectDots);
     };
     const syncProjectPlayback = () => {
       const shouldPlay = isInViewport && !document.hidden;
       projectSection.classList.toggle('is-project-marquee-playing', shouldPlay);
       cancelAnimationFrame(dotsFrame);
-      if (shouldPlay) followProjectDots();
+      if (shouldPlay) {
+        lastDotsUpdate = -Infinity;
+        followProjectDots();
+      }
       scheduleMobileAutoplay();
     };
 

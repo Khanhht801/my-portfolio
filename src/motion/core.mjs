@@ -14,6 +14,8 @@ export function createSectionMotion(section, { rootMargin = '180px 0px' } = {}) 
   const disposers = new Set();
   let inView = !('IntersectionObserver' in window);
   let disposed = false;
+  const previousActivity = section.getAttribute('data-motion-active');
+  section.setAttribute('data-motion-active', String(inView && !document.hidden));
 
   const motion = {
     section, preference, narrow,
@@ -45,6 +47,7 @@ export function createSectionMotion(section, { rootMargin = '180px 0px' } = {}) 
 
   function activity() {
     const running = motion.running;
+    section.setAttribute('data-motion-active', String(running));
     section.classList.toggle('is-in-view', running);
     // Pause entrances too, not just the CSS ambient motion.
     animations.forEach(animation => {
@@ -80,6 +83,8 @@ export function createSectionMotion(section, { rootMargin = '180px 0px' } = {}) 
     document.removeEventListener('visibilitychange', activity);
     preference.removeEventListener('change', reduce);
     section.classList.remove('is-in-view');
+    if (previousActivity === null) section.removeAttribute('data-motion-active');
+    else section.setAttribute('data-motion-active', previousActivity);
   };
   return motion;
 }
