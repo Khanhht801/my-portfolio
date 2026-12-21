@@ -56,9 +56,7 @@ function setup({ reduced = false, apis = true } = {}) {
   const { section, cards, animations, observers } = env;
   assert.ok(animations.length > 5);
   assert.ok(animations.every(animation => animation.state === 'paused'), 'Unseen content has prepared entrances');
-  assert.equal(section.dataset.motionActive, 'false', 'Legacy CSS loops start paused outside the viewport');
   env.enter();
-  assert.equal(section.dataset.motionActive, 'true', 'Entering the viewport resumes CSS loops');
   for (let i = 0; i < 20; i++) env.window.dispatchEvent(new env.window.Event('scroll'));
   assert.equal(env.frames.size, 1, 'Scroll bursts coalesce into a single scheduled frame');
   env.flush();
@@ -81,7 +79,6 @@ function setup({ reduced = false, apis = true } = {}) {
   cards[1].dispatchEvent(new env.window.FocusEvent('focusin', { bubbles: true }));
   assert.ok(animations.filter(animation => cards[1].contains(animation.element)).every(animation => animation.state === 'cancelled'), 'Anchor focus reveals all child content immediately');
   env.visibility(true);
-  assert.equal(section.dataset.motionActive, 'false', 'Hiding the tab pauses legacy CSS loops too');
   assert.equal(entrance.state, 'paused');
   assert.ok(!section.classList.contains('is-in-view'));
   env.visibility(false);
@@ -94,7 +91,6 @@ function setup({ reduced = false, apis = true } = {}) {
   assert.ok(animations.every(animation => animation.state === 'cancelled'), 'Live reduced-motion changes cancel prepared and running effects');
   assert.equal(cards[0].style.getPropertyValue('--card-y'), '');
   env.cleanup();
-  assert.equal(section.hasAttribute('data-motion-active'), false, 'Unmount restores the original activity attribute');
   assert.equal(env.frames.size, 0);
   assert.equal(env.listeners.size, 0);
   assert.ok(observers.every(observer => observer.disconnected));

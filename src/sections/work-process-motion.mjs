@@ -17,7 +17,6 @@ export function initWorkProcessMotion(section) {
   const motion = createSectionMotion(section);
   const { preference, narrow } = motion;
   let centers = [];
-  let heights = [];
   let length = 0;
   let active = -1;
   let needsMeasure = true;
@@ -26,8 +25,7 @@ export function initWorkProcessMotion(section) {
     needsMeasure = false;
     const width = stage.clientWidth;
     const height = stage.offsetHeight;
-    heights = cards.map(card => card.offsetHeight);
-    centers = cards.map((card, index) => card.offsetTop + heights[index] / 2);
+    centers = cards.map(card => card.offsetTop + card.offsetHeight / 2);
     const x = narrow.matches ? 14.5 : 33;
     const points = centers.map(y => ({ x, y }));
     const d = points.reduce((path, point, index) => {
@@ -63,16 +61,14 @@ export function initWorkProcessMotion(section) {
     route.style.strokeDashoffset = preference.matches ? '0' : `${length * (1 - progress)}`;
     if (preference.matches) return;
 
-    // Touch scrolling needs no additional card parallax. On desktop only write
-    // to cards near the viewport, using geometry cached during measurement.
-    if (!narrow.matches) cards.forEach((card, index) => {
-      const center = centers[index] + rect.top;
-      if (center + heights[index] / 2 < -100 || center - heights[index] / 2 > viewport + 100) return;
+    const strength = narrow.matches ? .45 : 1;
+    cards.forEach((card, index) => {
       const relative = clamp((centers[index] + rect.top - viewport * .5) / viewport, -1, 1);
-      card.style.setProperty('--card-y', `${relative * 8}px`);
-      card.style.setProperty('--card-tilt', `${relative * -1}deg`);
-      card.style.setProperty('--image-y', `${relative * -16}px`);
+      card.style.setProperty('--card-y', `${relative * 13 * strength}px`);
+      card.style.setProperty('--card-tilt', `${relative * -2 * strength}deg`);
+      card.style.setProperty('--image-y', `${relative * -30 * strength}px`);
     });
+    section.style.setProperty('--ambient-y', `${(progress - .5) * -100 * strength}px`);
     if (length && typeof route.getPointAtLength === 'function') {
       const distance = length * progress;
       const point = route.getPointAtLength(distance);
@@ -101,23 +97,18 @@ export function initWorkProcessMotion(section) {
     },
   });
 
-  const resetParallax = () => {
+  motion.onReduceMotion(() => {
     cards.forEach(card => {
       card.style.removeProperty('--card-y'); card.style.removeProperty('--card-tilt'); card.style.removeProperty('--image-y');
     });
-  };
-  motion.onReduceMotion(resetParallax);
+    section.style.removeProperty('--ambient-y');
+  });
 
-  const resize = () => {
-    if (narrow.matches) resetParallax();
-    needsMeasure = true;
-    loop.schedule();
-  };
+  const resize = () => { needsMeasure = true; loop.schedule(); };
   const resizeObserver = typeof ResizeObserver === 'function' ? new ResizeObserver(resize) : null;
   resizeObserver?.observe(stage);
   window.addEventListener('resize', resize);
   motion.onDispose(() => {
-    resetParallax();
     resizeObserver?.disconnect();
     window.removeEventListener('resize', resize);
   });
