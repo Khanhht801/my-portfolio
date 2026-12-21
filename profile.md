@@ -93,9 +93,9 @@ Mình thích biến một yêu cầu mơ hồ thành sản phẩm dễ dùng: **
 
 | Thời gian | Vị trí | Điểm nhấn |
 | :---: | --- | --- |
-| **2025 → nay** | 💼 Nhân viên Văn phòng & Quản lý Website<br /><sub>Công ty TNHH MTV Xứ Lạng Education</sub> | Cập nhật nội dung website và kênh online · thiết kế ấn phẩm bằng Canva và công cụ AI · chăm sóc khách hàng · hỗ trợ vận hành |
+| **T9/2024 → hiện tại** | 🎓 Tin học ứng dụng<br /><sub>Trường Cao đẳng Lạng Sơn</sub> | GPA 3.7/4.0 · định hướng tốt nghiệp loại Giỏi · học bổng 3 học kỳ liên tiếp |
+| **T8/2025 → hiện tại** | 💼 Nhân viên Văn phòng & Quản lý Website<br /><sub>Công ty TNHH MTV Xứ Lạng Education</sub> | Cập nhật nội dung website và kênh online · thiết kế ấn phẩm bằng Canva và công cụ AI · chăm sóc khách hàng · hỗ trợ vận hành |
 | **2026** | 🧪 FutureLearn — Dự án học thuật<br /><sub>Khoa Điện & CNTT · Cao đẳng Lạng Sơn</sub> | Vai trò Fullstack Developer · thiết kế lộ trình học theo từng chặng cho trẻ nhỏ |
-| **2024 → nay** | 🎓 Tin học ứng dụng<br /><sub>Trường Cao đẳng Lạng Sơn</sub> | GPA 3.7/4.0 · định hướng tốt nghiệp loại Giỏi · học bổng 3 học kỳ liên tiếp |
 
 ## 🧭 Quy trình làm việc
 
