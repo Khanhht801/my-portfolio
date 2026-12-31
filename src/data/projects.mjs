@@ -278,6 +278,15 @@ export const PROJECTS = [
         height: 720,
         alt: 'Ảnh chụp hộp chi tiết Phú Quốc trên DreamTrip với ảnh bờ biển, mô tả và nút tìm hiểu tour',
       },
+      {
+        icon: 'search',
+        title: 'Tìm kiếm hành trình',
+        text: 'Bắt đầu chuyến đi từ thanh tìm kiếm trên trang chủ. Nhập tên điểm đến có hoặc không dấu để tìm hành trình phù hợp và tiếp tục khám phá tour.',
+        image: dreamtripHero,
+        width: 1220,
+        height: 720,
+        alt: 'Ảnh chụp trang chủ DreamTrip với thanh tìm kiếm điểm đến trên nền cảnh quan hoa và hồ nước',
+      },
     ],
     visualFeatures: [
       {
