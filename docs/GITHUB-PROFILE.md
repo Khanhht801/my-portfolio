@@ -13,6 +13,14 @@ Repository hiện tại là `Khanhht801/my-portfolio`. Để README xuất hiệ
 
 Không cần chép source React, package.json hay workflow deploy-pages sang repository profile. Việc sửa trong workspace này chưa thay đổi profile đang hiển thị trên GitHub.
 
+### Khi mục “Hành trình” vẫn hiển thị nội dung cũ
+
+GitHub hiển thị profile từ `README.md` ở thư mục gốc của repository `Khanhht801/Khanhht801`. File `profile.md` trong dự án này là bản nội dung riêng; hiện không có bước tự động chép nó vào `README.md`. Khi sửa mục “Hành trình” trong `profile.md`, cần cập nhật cùng mục trong `README.md`, giữ các phần banner và liên hệ đang có của README.
+
+Sau đó chép `README.md` đã cập nhật sang repository `Khanhht801/Khanhht801` và commit/push lên nhánh mặc định của repository đó. Chỉ push lên `my-portfolio` hoặc chạy workflow `Build and deploy portfolio to GitHub Pages` sẽ không cập nhật README ở repository profile. Workflow `Refresh GitHub profile analytics` chỉ cập nhật ảnh thống kê, không đồng bộ nội dung Markdown.
+
+Để xác định đúng phiên bản, mở trực tiếp `README.md` trên nhánh mặc định của `Khanhht801/Khanhht801` và kiểm tra bảng có thứ tự **T9/2024 → hiện tại**, **T8/2025 → hiện tại**, **2026**. Nếu file từ xa vẫn có `2025 → nay` ở hàng đầu thì nội dung README mới chưa được đưa đến đúng nơi.
+
 Sau khi chép, mở **Actions → Refresh GitHub profile analytics → Run workflow** trên nhánh mặc định. Workflow chạy hằng ngày lúc **08:23 giờ Việt Nam (01:23 UTC)**. Lịch có thể bị GitHub trì hoãn; workflow định kỳ chỉ chạy từ nhánh mặc định, và GitHub có thể vô hiệu lịch sau thời gian dài repository công khai không hoạt động. Nếu branch protection chặn bot ghi trực tiếp, chạy script cục bộ và đưa assets qua pull request theo quy định repository. Workflow dùng `GITHUB_TOKEN` có quyền `contents: write`, không cần tạo PAT.
 
 ## Nội dung và nhận diện
