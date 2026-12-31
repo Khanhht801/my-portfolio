@@ -13,7 +13,7 @@
         <span class="project-gallery__eyebrow"><i aria-hidden="true"></i>SELECTED WORK / 05</span>
         <h2 class="section-heading-title">Dự án <span>tiêu biểu.</span></h2>
       </div>
-      <p>Các dự án thực tế tôi đã thực hiện, mỗi dự án có trang chi tiết riêng kèm bản demo và mã nguồn GitHub.</p>
+      <p>Các dự án thực tế tôi đã thực hiện, mỗi dự án có trang chi tiết riêng để khám phá tính năng và trải nghiệm sản phẩm.</p>
     </header>
 
     <div class="project-gallery__viewport" data-project-viewport>
@@ -145,8 +145,8 @@
             <span>Designer &amp; Developer</span>
             <div class="project-tile__actions">
               <a class="project-tile__case-link" href="projects/portfolio-khanhht/" aria-label="Xem trang chi tiết dự án Portfolio cá nhân Khanhht">Chi tiết</a>
-              <a href="https://github.com/Khanhht801/my-portfolio" target="_blank" rel="noopener noreferrer" aria-label="Xem mã nguồn GitHub Portfolio cá nhân">
-                GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
+              <a href="https://khanhht.tech" target="_blank" rel="noopener noreferrer" aria-label="Xem portfolio cá nhân Khanhht">
+                Xem dự án <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
               </a>
             </div>
           </div>

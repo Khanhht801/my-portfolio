@@ -18,7 +18,7 @@ export default function Work() {
           <span className="project-gallery__eyebrow"><i aria-hidden="true" />SELECTED WORK / 05</span>
           <h2 className="section-heading-title">Dự án <span>tiêu biểu.</span></h2>
         </div>
-        <p>Các dự án thực tế tôi đã thực hiện, mỗi dự án có trang chi tiết riêng kèm bản demo và mã nguồn GitHub.</p>
+        <p>Các dự án thực tế tôi đã thực hiện, mỗi dự án có trang chi tiết riêng để khám phá tính năng và trải nghiệm sản phẩm.</p>
       </header>
       <div className="project-gallery__viewport" data-project-viewport="">
         <ul className="project-gallery__track" data-project-track="" aria-label="Danh sách dự án tiêu biểu">
@@ -125,8 +125,8 @@ export default function Work() {
                 <span>Designer &amp; Developer</span>
                 <div className="project-tile__actions">
                   <a className="project-tile__case-link" href="projects/portfolio-khanhht/" aria-label="Xem trang chi tiết dự án Portfolio cá nhân Khanhht">Chi tiết</a>
-                  <a href="https://github.com/Khanhht801/my-portfolio" target="_blank" rel="noopener noreferrer" aria-label="Xem mã nguồn GitHub Portfolio cá nhân">
-                    GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5" /></svg>
+                  <a href="https://khanhht.tech" target="_blank" rel="noopener noreferrer" aria-label="Xem portfolio cá nhân Khanhht">
+                    Xem dự án <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5" /></svg>
                   </a>
                 </div>
               </div>

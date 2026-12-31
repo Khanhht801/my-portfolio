@@ -43,7 +43,6 @@ export const PROJECTS = [
     heroAlt: 'Toàn cảnh giao diện FutureLearn với Hành tinh Toán, Đảo tiếng Anh và mục tiêu học tập',
     liveUrl: 'https://future-learn.khanhht.tech',
     liveLabel: 'Xem bản demo',
-    githubUrl: 'https://github.com/Khanhht801/future-learn',
     accent: 'blue',
     stats: [
       { value: '9', label: 'HTML Entry Vite độc lập' },
@@ -136,7 +135,6 @@ export const PROJECTS = [
     heroAlt: 'Ảnh chụp thực tế trang chủ LearnSpace trên learn-space.khanhht.tech với khung tìm kiếm nhanh và linh vật chú gà',
     liveUrl: 'https://learn-space.khanhht.tech',
     liveLabel: 'Xem dự án trực tiếp',
-    githubUrl: 'https://github.com/Khanhht801/LearnSpace',
     accent: 'crimson',
     stats: [
       { value: '≤ 10 MB', label: 'Đóng góp PDF chờ kiểm duyệt' },
@@ -238,7 +236,6 @@ export const PROJECTS = [
     heroAlt: 'Ảnh chụp trang chủ DreamTrip với khung cảnh hoa, hồ nước và thanh tìm kiếm hành trình Việt Nam',
     liveUrl: 'https://dreamtrip.khanhht.tech/',
     liveLabel: 'Khám phá DreamTrip',
-    githubUrl: 'https://github.com/Khanhht801/DreamTrip',
     accent: 'blue',
     stats: [
       { value: '7', label: 'Điểm đến trong bộ sưu tập' },
@@ -407,14 +404,13 @@ export const PROJECTS = [
     stackSummary: 'React 19 · Vite 8 · Tailwind · WAAPI',
     summary:
       'Website cá nhân xây dựng theo kiến trúc Multi-Page App bằng React 19, Vite 8 và Tailwind CSS — phong cách Light Editorial tươi sáng, tích hợp prerender HTML tĩnh, Technical SEO JSON-LD, motion tự xây bằng Web Animations API và 10 bộ kiểm thử tự động.',
-    barLabel: 'khanhht.tech · github.com/Khanhht801/my-portfolio',
+    barLabel: 'khanhht.tech',
     heroImage: portfolioHero,
     heroWidth: 1008,
     heroHeight: 640,
     heroAlt: 'Ảnh chụp thực tế Hero Portfolio cá nhân Khanhht trên khanhht.tech với nền sáng tươi, badge kính mờ và chân dung',
     liveUrl: 'https://khanhht.tech',
     liveLabel: 'Mở khanhht.tech',
-    githubUrl: 'https://github.com/Khanhht801/my-portfolio',
     accent: 'blue',
     stats: [
       { value: '6 trang', label: 'MPA prerender HTML tĩnh' },

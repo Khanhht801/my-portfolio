@@ -70,29 +70,29 @@ try {
   assert.equal(document.activeElement, next, 'Arrow navigation preserves focus');
   const { default: ProjectDetailPage } = await server.ssrLoadModule('/src/pages/ProjectDetailPage.jsx');
   const expectedProjectPages = [
-    ['projects/futurelearn/', 'futurelearn', /FutureLearn/, 'https://github.com/Khanhht801/future-learn', 'https://future-learn.khanhht.tech'],
-    ['projects/learnspace/', 'learnspace', /LearnSpace/, 'https://github.com/Khanhht801/LearnSpace', 'https://learn-space.khanhht.tech'],
-    ['projects/dreamtrip/', 'dreamtrip', /DreamTrip/, 'https://github.com/Khanhht801/DreamTrip', 'https://dreamtrip.khanhht.tech/'],
-    ['projects/noi-dung-tuyen-sinh/', 'noi-dung-tuyen-sinh', /nội dung & tuyển sinh/, null, null],
-    ['projects/portfolio-khanhht/', 'portfolio-khanhht', /Portfolio cá nhân/, 'https://github.com/Khanhht801/my-portfolio', 'https://khanhht.tech'],
+    ['projects/futurelearn/', 'futurelearn', /FutureLearn/, 'https://future-learn.khanhht.tech'],
+    ['projects/learnspace/', 'learnspace', /LearnSpace/, 'https://learn-space.khanhht.tech'],
+    ['projects/dreamtrip/', 'dreamtrip', /DreamTrip/, 'https://dreamtrip.khanhht.tech/'],
+    ['projects/noi-dung-tuyen-sinh/', 'noi-dung-tuyen-sinh', /nội dung & tuyển sinh/, null],
+    ['projects/portfolio-khanhht/', 'portfolio-khanhht', /Portfolio cá nhân/, 'https://khanhht.tech'],
   ];
   for (const [href] of expectedProjectPages) {
     assert.ok(document.querySelector(`#work a.project-tile__case-link[href="${href}"]`), `Missing standalone link ${href}`);
     assert.ok(document.querySelector(`[data-project-marquee-clone] a.project-tile__case-link[href="${href}"]`), `Missing cloned standalone link ${href}`);
   }
+  assert.equal(document.querySelector('#work a[href^="https://github.com/Khanhht801/"]'), null, 'Project cards must not expose source links');
   await act(async () => root.unmount());
 
   // Render each standalone project detail page and verify heading, navigation and links.
-  for (const [, slug, expectedHeading, expectedGithub, expectedLive] of expectedProjectPages) {
+  for (const [, slug, expectedHeading, expectedLive] of expectedProjectPages) {
     const pageRoot = createRoot(document.getElementById('root'));
     await act(async () => { pageRoot.render(createElement(ProjectDetailPage, { slug })); });
     assert.equal(document.querySelectorAll('main h1').length, 1, `${slug} has one main h1`);
     assert.match(document.querySelector('h1').textContent, expectedHeading);
     assert.ok(document.querySelector('a[href="../../#work"]'), `${slug} links back to work section`);
     assert.equal(document.querySelectorAll('.pd-pager__card').length, 2, `${slug} renders prev/next project switcher`);
-    if (expectedGithub) {
-      assert.ok(document.querySelector(`a[href="${expectedGithub}"]`), `${slug} links to GitHub repo`);
-    }
+    assert.equal(document.querySelector('a[href^="https://github.com/Khanhht801/"]'), null, `${slug} must not expose project source links`);
+    assert.ok(document.querySelector('.pd-hero__cta a[href="#highlights"]'), `${slug} links to its feature showcase`);
     if (expectedLive) {
       assert.ok(document.querySelector(`a[href="${expectedLive}"]`), `${slug} links to live site`);
     }
