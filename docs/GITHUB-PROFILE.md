@@ -15,7 +15,7 @@ Không cần chép source React, package.json hay workflow deploy-pages sang rep
 
 ### Khi mục “Hành trình” vẫn hiển thị nội dung cũ
 
-GitHub hiển thị profile từ `README.md` ở thư mục gốc của repository `Khanhht801/Khanhht801`. File `profile.md` trong dự án này là bản nội dung riêng; hiện không có bước tự động chép nó vào `README.md`. Khi sửa mục “Hành trình” trong `profile.md`, cần cập nhật cùng mục trong `README.md`, giữ các phần banner và liên hệ đang có của README.
+GitHub hiển thị profile từ `README.md` ở thư mục gốc của repository `Khanhht801/Khanhht801`. Trong dự án này, dùng `README.md` làm bản chính; `profile.md` là bản sao có cùng nội dung để tránh xuất bản nhầm phiên bản. Chưa có bước tự động đồng bộ hai file: sau khi sửa README, chạy `Copy-Item -LiteralPath README.md -Destination profile.md` từ thư mục dự án và kiểm tra lại trước khi commit.
 
 Sau đó chép `README.md` đã cập nhật sang repository `Khanhht801/Khanhht801` và commit/push lên nhánh mặc định của repository đó. Chỉ push lên `my-portfolio` hoặc chạy workflow `Build and deploy portfolio to GitHub Pages` sẽ không cập nhật README ở repository profile. Workflow `Refresh GitHub profile analytics` chỉ cập nhật ảnh thống kê, không đồng bộ nội dung Markdown.
 

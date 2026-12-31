@@ -95,6 +95,9 @@ Mình thích biến một yêu cầu mơ hồ thành sản phẩm dễ dùng: **
 </table>
 </div>
 
+- **[DreamTrip](https://dreamtrip.khanhht.tech/)** — Khám phá Việt Nam qua bộ sưu tập điểm đến, tìm kiếm hành trình và lịch trình theo ngày. Vai trò **Frontend Developer** · React · TypeScript · Tailwind CSS · Motion. [Xem chi tiết](https://khanhht.tech/projects/dreamtrip/).
+- **[Website nội dung & tuyển sinh](https://khanhht.tech/projects/noi-dung-tuyen-sinh/)** — Quản lý nội dung khóa học, thiết kế ấn phẩm và đồng bộ Website, Fanpage, Zalo OA, Google Maps tại Xứ Lạng Education. Vai trò **Web Content & Operations** · Website CMS · SEO · Canva · công cụ AI.
+
 ## 🗺️ Hành trình
 
 | Thời gian | Vị trí | Điểm nhấn |
