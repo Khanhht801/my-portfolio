@@ -23,7 +23,7 @@ const portfolioProfile = {
 const projectSlugs = [
   'futurelearn',
   'learnspace',
-  'quan-ly-sinh-vien',
+  'dreamtrip',
   'noi-dung-tuyen-sinh',
   'portfolio-khanhht',
 ];

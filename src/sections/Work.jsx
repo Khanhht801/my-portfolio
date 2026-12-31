@@ -69,20 +69,20 @@ export default function Work() {
           {/* PROJECT 03 */}
           <li className="project-tile">
             <figure className="project-tile__media">
-              <img src="image/case-study/qlsv-preview.svg" alt="Giao diện ứng dụng Quản lý điểm sinh viên K10TIN bằng Python và PyQt5" width={1200} height={675} loading="lazy" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/logo.webp') event.currentTarget.src = 'image/logo.webp'; }} />
+              <img src="image/case-study/dreamtrip-hero-live.webp" alt="Ảnh chụp trang chủ DreamTrip với cảnh quan và thanh tìm kiếm hành trình Việt Nam" width={1220} height={720} loading="lazy" onError={(event) => { if (event.currentTarget.getAttribute('src') !== 'image/logo.webp') event.currentTarget.src = 'image/logo.webp'; }} />
               <span className="project-tile__number" aria-hidden="true">03</span>
-              <div className="project-tile__badges"><span>DESKTOP APP</span><span>2026</span></div>
+              <div className="project-tile__badges"><span>TRAVEL</span><span>2026</span></div>
             </figure>
             <div className="project-tile__body">
-              <div className="project-tile__meta"><span>PYTHON · PYQT5</span><span>SQLITE · EXCEL</span></div>
-              <h3>Quản lý điểm <span className="project-title-accent">sinh viên</span></h3>
-              <p>Ứng dụng PyQt5 &amp; SQLite quản lý điểm 5 môn, điểm rèn luyện, tìm kiếm không dấu, vẽ biểu đồ và xuất Excel.</p>
+              <div className="project-tile__meta"><span>REACT · TYPESCRIPT</span><span>TAILWIND · MOTION</span></div>
+              <h3>Dream<span className="project-title-accent">Trip</span></h3>
+              <p>Khám phá Việt Nam qua bộ sưu tập điểm đến, tìm kiếm hành trình và lịch trình theo ngày trong giao diện giàu hình ảnh.</p>
               <div className="project-tile__footer">
-                <span>Python Developer</span>
+                <span>Frontend Developer</span>
                 <div className="project-tile__actions">
-                  <a className="project-tile__case-link" href="projects/quan-ly-sinh-vien/" aria-label="Xem trang chi tiết dự án Quản lý điểm sinh viên">Chi tiết</a>
-                  <a href="https://github.com/Khanhht801/QuanLySinhVien" target="_blank" rel="noopener noreferrer" aria-label="Xem mã nguồn GitHub Quản lý điểm sinh viên">
-                    GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5" /></svg>
+                  <a className="project-tile__case-link" href="projects/dreamtrip/" aria-label="Xem trang chi tiết dự án DreamTrip">Chi tiết</a>
+                  <a href="https://dreamtrip.khanhht.tech/" target="_blank" rel="noopener noreferrer" aria-label="Xem dự án DreamTrip">
+                    Xem dự án <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5" /></svg>
                   </a>
                 </div>
               </div>

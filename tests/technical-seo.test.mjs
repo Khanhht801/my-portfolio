@@ -98,7 +98,7 @@ try {
     canonical,
     `${canonical}projects/futurelearn/`,
     `${canonical}projects/learnspace/`,
-    `${canonical}projects/quan-ly-sinh-vien/`,
+    `${canonical}projects/dreamtrip/`,
     `${canonical}projects/noi-dung-tuyen-sinh/`,
     `${canonical}projects/portfolio-khanhht/`,
   ];
@@ -153,7 +153,7 @@ try {
   assert.equal(schema.mainEntity.image, new URL(portrait, canonical).href, 'Use the visible profile portrait, not the default OG card or an invented image');
   for (const [name, server] of [['preview', previewServer], ['dev', devServer]]) {
     const origin = `http://127.0.0.1:${server.httpServer.address().port}`;
-    for (const path of ['/', '/index.html', '/projects/futurelearn/', '/projects/quan-ly-sinh-vien/']) {
+    for (const path of ['/', '/index.html', '/projects/futurelearn/', '/projects/dreamtrip/']) {
       const response = await fetch(`${origin}${path}`, { redirect: 'manual' });
       assert.equal(response.status, 200, `${name} ${path}`);
       assert.match(response.headers.get('x-robots-tag'), /noindex/);

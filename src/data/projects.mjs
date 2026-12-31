@@ -10,7 +10,10 @@ const learnspaceTopics = '../../image/case-study/learnspace-topics-live.webp';
 const learnspaceAbout = '../../image/case-study/learnspace-about-live.webp';
 const learnspaceSpirit = '../../image/case-study/learnspace-spirit-live.webp';
 
-const qlsvPreview = '../../image/case-study/qlsv-preview.svg';
+const dreamtripHero = '../../image/case-study/dreamtrip-hero-live.webp';
+const dreamtripDestinations = '../../image/case-study/dreamtrip-destinations-live.webp';
+const dreamtripDetail = '../../image/case-study/dreamtrip-detail-live.webp';
+const dreamtripTours = '../../image/case-study/dreamtrip-tours-live.webp';
 const operationsHero = '../../image/kn1.webp';
 
 const portfolioHero = '../../image/case-study/portfolio-hero-live.webp';
@@ -217,78 +220,97 @@ export const PROJECTS = [
       'Bổ sung bước quét an toàn tệp PDF tự động, giới hạn chống spam theo tài khoản và chuẩn hóa trọn bộ migration khởi tạo cơ sở dữ liệu.',
   },
   {
-    slug: 'quan-ly-sinh-vien',
+    slug: 'dreamtrip',
     index: '03',
-    eyebrow: 'DESKTOP APP · PYTHON & SQLITE',
-    titlePrefix: 'Quản lý điểm sinh viên ',
-    titleAccent: 'K10TIN.',
-    shortName: 'Quản lý điểm SV',
+    eyebrow: 'TRAVEL · VIETNAM EXPLORER',
+    titlePrefix: 'Khám phá Việt Nam cùng ',
+    titleAccent: 'DreamTrip.',
+    shortName: 'DreamTrip',
     year: '2026',
-    role: 'Python Desktop Developer',
-    stackSummary: 'Python · PyQt5 · SQLite · OpenPyXL',
+    role: 'Frontend Developer',
+    stackSummary: 'React · TypeScript · Tailwind CSS · Motion',
     summary:
-      'Ứng dụng desktop Python & PyQt5 sử dụng SQLite để quản lý điểm 5 môn Học kỳ 5, tính điểm trung bình chung theo công thức trọng số, xếp loại học lực, theo dõi điểm rèn luyện 0–100, vẽ biểu đồ tổng hợp và xuất Excel (.xlsx).',
-    barLabel: 'github.com/Khanhht801/QuanLySinhVien · k10tin.sqlite3',
-    heroImage: qlsvPreview,
-    heroWidth: 1200,
-    heroHeight: 675,
-    heroAlt: 'Giao diện tổng quan ứng dụng Quản lý điểm sinh viên K10TIN bằng PyQt5 và SQLite với bảng điểm và biểu đồ xếp loại',
-    githubUrl: 'https://github.com/Khanhht801/QuanLySinhVien',
+      'Website khám phá du lịch Việt Nam với giao diện giàu hình ảnh, tìm kiếm hành trình không dấu, bộ lọc điểm đến và lịch trình theo ngày. Kết hợp chuyển động mượt, thư viện ảnh và biểu mẫu tư vấn để đưa người xem từ cảm hứng đến kế hoạch chuyến đi.',
+    barLabel: 'dreamtrip.khanhht.tech',
+    heroImage: dreamtripHero,
+    heroWidth: 1220,
+    heroHeight: 720,
+    heroAlt: 'Ảnh chụp trang chủ DreamTrip với khung cảnh hoa, hồ nước và thanh tìm kiếm hành trình Việt Nam',
+    liveUrl: 'https://dreamtrip.khanhht.tech/',
+    liveLabel: 'Khám phá DreamTrip',
+    githubUrl: 'https://github.com/Khanhht801/DreamTrip',
     accent: 'blue',
     stats: [
-      { value: '5 môn', label: 'Công thức (TX + 2×ĐK + 3×CK)/6' },
-      { value: 'SQLite3', label: 'Giao dịch an toàn & sao lưu' },
-      { value: '.XLSX / .EXE', label: 'Xuất Excel lọc & bản Windows' },
+      { value: '7', label: 'Điểm đến trong bộ sưu tập' },
+      { value: '2–5 ngày', label: 'Lịch trình ngắn & dài ngày' },
+      { value: 'Không dấu', label: 'Tìm kiếm hành trình tiếng Việt' },
     ],
     problem:
-      'Quản lý bảng điểm lớp bằng file rời dễ sai công thức trọng số, khó phát hiện sinh viên thiếu điểm thành phần, tìm kiếm tiếng Việt có dấu bất tiện và dễ vô tình sửa đè dữ liệu khi thao tác trên nhiều môn.',
+      'Người lên kế hoạch du lịch cần vừa có cảm hứng từ hình ảnh, vừa dễ so sánh điểm đến, số ngày và nhịp di chuyển. Thông tin hành trình, lưu trú và yêu cầu tư vấn cần được kết nối rõ ràng trong cùng một trải nghiệm.',
     contributions: [
-      'Thiết kế cơ chế chống sửa nhầm: màn hình đăng nhập `login.ui`, khóa chỉ-đọc khi chọn dòng và chỉ ghi vào SQLite sau khi người dùng bấm Sửa điểm → Xác nhận.',
-      'Cài đặt chuẩn công thức TBC `(TX + 2 × ĐK + 3 × CK) / 6` làm tròn nửa lên 1 chữ số thập phân, xếp loại 5 mức (Giỏi / Khá / TB / Yếu / Kém) và tách riêng Điểm rèn luyện (0–100).',
-      'Hỗ trợ đổi mã sinh viên vẫn giữ nguyên liên kết điểm, tìm kiếm tiếng Việt không dấu, vẽ biểu đồ tổng hợp, xuất `.xlsx` theo bộ lọc và đóng gói `.exe` lưu DB riêng tại `%LOCALAPPDATA%\\QLSV`.',
+      'Xây dựng giao diện React + TypeScript theo component, sử dụng Tailwind CSS và Lucide Icons cho hệ thống điều hướng, thẻ điểm đến, tab nội dung và biểu mẫu responsive.',
+      'Tổ chức dữ liệu hành trình dùng chung trong tours.ts, kết nối tìm kiếm tiếng Việt không dấu, lọc theo thời lượng, chọn tour và lịch trình từng ngày với thư viện ảnh điểm đến.',
+      'Kết hợp Motion và Lenis cho chuyển động theo cuộn, hỗ trợ reduced motion; triển khai hộp chi tiết điểm đến, luồng chọn hành trình và biểu mẫu tư vấn có kiểm tra dữ liệu trước khi gửi.',
     ],
     journey: [
-      { icon: 'shield', title: 'Đăng nhập', detail: 'Mở form login.ui xác thực' },
-      { icon: 'user', title: 'Nhập / Chọn SV', detail: 'Gợi ý mã mới, khóa chỉ-đọc' },
-      { icon: 'code', title: 'Chấm 5 môn', detail: 'TX, ĐK, CK & Điểm rèn luyện' },
-      { icon: 'search', title: 'Tổng hợp', detail: 'Tìm không dấu & xem biểu đồ' },
-      { icon: 'database', title: 'Xuất báo cáo', detail: 'Lưu SQLite & xuất Excel .xlsx' },
+      { icon: 'compass', title: 'Khám phá', detail: 'Lấy cảm hứng từ cảnh quan Việt Nam' },
+      { icon: 'search', title: 'Tìm kiếm', detail: 'Nhập điểm đến có hoặc không dấu' },
+      { icon: 'layers', title: 'Chọn tour', detail: 'Lọc hành trình theo số ngày' },
+      { icon: 'calendar', title: 'Xem lịch trình', detail: 'Tìm hiểu các chặng từng ngày' },
+      { icon: 'user', title: 'Nhận tư vấn', detail: 'Ghi rõ nhu cầu của nhóm' },
     ],
-    highlights: [
+    galleryCards: [
       {
-        title: 'Công thức & Xếp loại chính xác',
-        text: 'Quản lý 5 môn Học kỳ 5 (Python, Web nâng cao, AutoCAD, Lắp ráp máy tính, CSKH), tự động đánh dấu "Chưa đủ điểm" khi thiếu môn và bảo toàn bản ghi học kỳ cũ.',
+        icon: 'compass',
+        title: 'Bộ sưu tập điểm đến Việt Nam',
+        text: 'Khám phá 7 điểm đến qua thẻ ảnh lớn; lọc theo Di sản, Biển và sông nước hoặc Vùng cao để tìm phong cách chuyến đi phù hợp.',
+        image: dreamtripDestinations,
+        width: 1220,
+        height: 720,
+        alt: 'Ảnh chụp DreamTrip với bộ lọc điểm đến và cảnh quan Ninh Bình lúc hoàng hôn',
       },
       {
-        title: 'Biểu đồ & Xuất Excel theo bộ lọc',
-        text: 'Tab tổng hợp hiển thị điểm 5 môn, TBC học kỳ, điểm rèn luyện và biểu đồ phân bố xếp loại; nút Xuất Excel ở từng tab tạo file `.xlsx` khớp đúng danh sách đang lọc.',
+        icon: 'layers',
+        title: 'Chi tiết điểm đến',
+        text: 'Hộp chi tiết kết hợp ảnh cảnh quan, khu vực, thời lượng gợi ý và lưu ý theo điều kiện thực tế, kèm lối dẫn tìm hiểu tour.',
+        image: dreamtripDetail,
+        width: 1220,
+        height: 720,
+        alt: 'Ảnh chụp hộp chi tiết Phú Quốc trên DreamTrip với ảnh bờ biển, mô tả và nút tìm hiểu tour',
       },
+    ],
+    visualFeatures: [
       {
-        title: 'Kiểm thử unittest & Đóng gói Windows',
-        text: 'Trang bị `test_application.py` và `test_login.py` kiểm tra công thức, giao dịch SQLite, đổi mã SV, tìm không dấu và xuất Excel; kèm công cụ `restore_ui.py` khôi phục giao diện.',
+        icon: 'calendar',
+        title: 'Chọn hành trình theo nhịp riêng',
+        text: 'Lọc tour ngắn ngày 2–3 ngày hoặc dài ngày 4–5 ngày; xem ảnh, điểm khởi hành, mức vận động và lịch trình từng ngày trước khi gửi yêu cầu tư vấn. Các lịch trình hiện là gợi ý, chưa mở bán.',
+        image: dreamtripTours,
+        width: 1220,
+        height: 720,
+        alt: 'Ảnh chụp danh mục tour DreamTrip với bộ lọc thời lượng, danh sách hành trình và ảnh điểm đến',
       },
     ],
     techColumns: [
       {
         icon: 'screen',
-        title: 'Giao diện & Đóng gói',
-        items: ['PyQt5 5.15.9', 'Qt Designer (.ui)', 'SVG Resources (.qrc)', 'Windows .exe Build'],
+        title: 'Giao diện & Công cụ',
+        items: ['React 19 + TypeScript', 'Vite', 'Tailwind CSS 4', 'Lucide React'],
+      },
+      {
+        icon: 'spark',
+        title: 'Chuyển động & Trải nghiệm',
+        items: ['Motion for React', 'Lenis Smooth Scroll', 'Reduced Motion', 'Responsive Tabs & Gallery'],
       },
       {
         icon: 'database',
-        title: 'Dữ liệu & Báo cáo',
-        items: ['SQLite3 Transactions', 'OpenPyXL (.xlsx)', 'Tìm kiếm không dấu', 'LocalAppData Storage'],
-      },
-      {
-        icon: 'shield',
-        title: 'Kiến trúc & Kiểm thử',
-        items: ['grading.py & database.py', 'reports.py & dialogs.py', 'Python unittest', 'UI Backup / Restore'],
+        title: 'Dữ liệu & Tương tác',
+        items: ['Danh mục tour dùng chung', 'Tìm kiếm tiếng Việt không dấu', 'Lọc điểm đến & thời lượng', 'Form tư vấn + Google Apps Script'],
       },
     ],
     lesson:
-      'Xây dựng ứng dụng desktop có người dùng thực tế giúp tôi rèn kỷ luật xử lý dữ liệu nghiệp vụ, tính toàn vẹn giao dịch cơ sở dữ liệu và viết kiểm thử tự động trước khi đóng gói phát hành.',
+      'Một website du lịch cần biến hình ảnh đẹp thành thông tin có thể sử dụng: bộ lọc rõ ràng, lịch trình nhất quán và chuyển động vừa đủ để người xem vẫn dễ theo dõi nội dung.',
     nextStep:
-      'Mở rộng cấu hình linh hoạt danh sách môn học theo tín chỉ cho nhiều học kỳ và thêm chế độ nhập danh sách sinh viên hàng loạt từ Excel.',
+      'Bổ sung quản trị nội dung điểm đến, trạng thái tiếp nhận yêu cầu tư vấn ngay trên trang và đo hiệu năng thực tế trên thiết bị di động.',
   },
   {
     slug: 'noi-dung-tuyen-sinh',

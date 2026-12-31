@@ -14,7 +14,7 @@ export default defineConfig(({ command, mode }) => ({
         main: resolve(root, 'index.html'),
         futurelearn: resolve(root, 'projects/futurelearn/index.html'),
         learnspace: resolve(root, 'projects/learnspace/index.html'),
-        quanLySinhVien: resolve(root, 'projects/quan-ly-sinh-vien/index.html'),
+        dreamtrip: resolve(root, 'projects/dreamtrip/index.html'),
         noiDungTuyenSinh: resolve(root, 'projects/noi-dung-tuyen-sinh/index.html'),
         portfolioKhanhht: resolve(root, 'projects/portfolio-khanhht/index.html'),
       },

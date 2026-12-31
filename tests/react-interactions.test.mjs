@@ -72,7 +72,7 @@ try {
   const expectedProjectPages = [
     ['projects/futurelearn/', 'futurelearn', /FutureLearn/, 'https://github.com/Khanhht801/future-learn', 'https://future-learn.khanhht.tech'],
     ['projects/learnspace/', 'learnspace', /LearnSpace/, 'https://github.com/Khanhht801/LearnSpace', 'https://learn-space.khanhht.tech'],
-    ['projects/quan-ly-sinh-vien/', 'quan-ly-sinh-vien', /Quản lý điểm sinh viên/, 'https://github.com/Khanhht801/QuanLySinhVien', null],
+    ['projects/dreamtrip/', 'dreamtrip', /DreamTrip/, 'https://github.com/Khanhht801/DreamTrip', 'https://dreamtrip.khanhht.tech/'],
     ['projects/noi-dung-tuyen-sinh/', 'noi-dung-tuyen-sinh', /nội dung & tuyển sinh/, null, null],
     ['projects/portfolio-khanhht/', 'portfolio-khanhht', /Portfolio cá nhân/, 'https://github.com/Khanhht801/my-portfolio', 'https://khanhht.tech'],
   ];
